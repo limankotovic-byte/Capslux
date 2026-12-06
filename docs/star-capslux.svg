@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="76" viewBox="0 0 320 76">
+  <title>Star Capslux on GitHub</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#15352d"/><stop offset="1" stop-color="#071a17"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="1" y2="1">
+      <stop stop-color="#a3ffd3"/><stop offset="1" stop-color="#238c65"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#5dffb4" stop-opacity=".28"/><stop offset="1" stop-color="#5dffb4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="316" height="72" rx="22" fill="url(#bg)" stroke="url(#rim)" stroke-width="1.5"/>
+  <ellipse cx="42" cy="38" rx="36" ry="34" fill="url(#glow)"/>
+  <circle cx="42" cy="38" r="22" fill="#0c271f" stroke="#7bf8b8" stroke-width="1.5"/>
+  <path d="m42 23 4.4 9.1 10 1.4-7.2 7 1.7 10-8.9-4.7-8.9 4.7 1.7-10-7.2-7 10-1.4z" fill="#e1ffad" stroke="#a6f5a4" stroke-linejoin="round"/>
+  <path d="M20 22v-5m-2.5 2.5h5M63 53v-5m-2.5 2.5h5" stroke="#8dfac1" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="77" y="33" font-family="system-ui,Arial,sans-serif" font-size="18" font-weight="700" fill="#eafff3">Star Capslux</text>
+  <text x="77" y="52" font-family="system-ui,Arial,sans-serif" font-size="11.5" fill="#b2d8c7">A little star. A lot of purrs.</text>
+  <rect x="273" y="24" width="28" height="28" rx="10" fill="#1f4a38" stroke="#498a68"/>
+  <path d="m282 38 10 0m-4-4 4 4-4 4" fill="none" stroke="#d4ffe6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
