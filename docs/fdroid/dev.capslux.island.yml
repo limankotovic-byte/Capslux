@@ -1,0 +1,41 @@
+# Candidate fdroiddata metadata for v0.9.1; not submitted or validated.
+# The upstream certificate fingerprint is enforced by the tagged signing workflow.
+Categories:
+  - System
+  - Theming
+License: Apache-2.0
+SourceCode: https://github.com/limankotovic-byte/Capslux
+IssueTracker: https://github.com/limankotovic-byte/Capslux/issues
+Changelog: https://github.com/limankotovic-byte/Capslux/releases
+
+AutoName: Capslux
+
+RepoType: git
+Repo: https://github.com/limankotovic-byte/Capslux.git
+Binaries: https://github.com/limankotovic-byte/Capslux/releases/download/v%v/capslux-%v.apk
+AllowedAPKSigningKeys: 4be1b1e40d32dd96e0bd86361cca01df2301c3d603b90c0726e57e4d700ca8e4
+
+Builds:
+  - versionName: 0.9.1
+    versionCode: 15
+    commit: f8946e65d8b6e49641b00bc06fbd2b21347806f2
+    subdir: app
+    gradle:
+      - yes
+    gradleprops:
+      - kapsula.releasesRepository=limankotovic-byte/Capslux
+    build:
+      - cd ..
+      - gradle --no-daemon --no-build-cache --no-configuration-cache -Pkapsula.releasesRepository=limankotovic-byte/Capslux :app:assembleRelease
+      - python3 tools/collect-runtime-notices.py app/build/generated/openSource/release/assets/open-source/runtime-libraries.txt --output app/src/main/assets/open-source/upstream
+    output: build/outputs/apk/release/app-release-unsigned.apk
+    postbuild:
+      - cd ..
+      - python3 tools/audit-runtime-licenses.py app/build/outputs/apk/release/app-release-unsigned.apk
+
+# Enable automated recipe generation only after the initial build and checkupdates pass.
+AutoUpdateMode: None
+UpdateCheckMode: Tags ^v[0-9]+\.[0-9]+\.[0-9]+$
+UpdateCheckData: 'build-logic/src/main/kotlin/kapsula.android.application.gradle.kts|versionCode\s*=\s*(\d+)|.|versionName\s*=\s*"([^"]+)"'
+CurrentVersion: 0.9.1
+CurrentVersionCode: 15
