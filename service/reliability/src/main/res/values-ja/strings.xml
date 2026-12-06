@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reliability_channel_name">カプセルの状態</string>
+    <string name="reliability_channel_description">カプセルの状態とサービス復旧の通知</string>
+    <string name="reliability_service_title">カプセルは動作中です</string>
+    <string name="reliability_service_connected">ユーザー補助サービスに接続済み</string>
+    <string name="reliability_service_disconnected">ユーザー補助サービスが無効です。Kapslux を開いてください</string>
+    <string name="reliability_alert_title">カプセルが停止しました</string>
+    <string name="reliability_alert_text">Kapslux を開いてカプセルを画面に戻してください</string>
+    <string name="reliability_fix_enable_island">ホーム画面でカプセルを有効にしてください</string>
+    <string name="reliability_fix_enable_accessibility">Android の設定でユーザー補助サービスを有効にしてください</string>
+    <string name="reliability_fix_queued">確認を予約しました</string>
+    <string name="reliability_fix_not_scheduled">確認を予約できませんでした</string>
+    <string name="reliability_exit_unknown">原因不明</string>
+    <string name="reliability_exit_exit_self">アプリが自ら終了しました</string>
+    <string name="reliability_exit_signaled">システム信号による停止</string>
+    <string name="reliability_exit_low_memory">メモリ不足</string>
+    <string name="reliability_exit_crash">アプリのクラッシュ</string>
+    <string name="reliability_exit_crash_native">ネイティブコードのクラッシュ</string>
+    <string name="reliability_exit_anr">アプリが応答しませんでした</string>
+    <string name="reliability_exit_initialization_failure">起動失敗</string>
+    <string name="reliability_exit_permission_change">権限が変更されました</string>
+    <string name="reliability_exit_excessive_resource_usage">リソース使用量の超過</string>
+    <string name="reliability_exit_user_requested">ユーザーによる終了</string>
+    <string name="reliability_exit_user_stopped">ユーザーによる停止</string>
+    <string name="reliability_exit_dependency_died">依存サービスの停止</string>
+    <string name="reliability_exit_other">その他の理由</string>
+    <string name="reliability_exit_freezer">システムによる一時凍結</string>
+    <string name="reliability_exit_package_state_change">パッケージの状態変更</string>
+    <string name="reliability_exit_package_updated">アプリの更新</string>
+    <string name="reliability_exit_unknown_code">終了理由 %1$d</string>
+</resources>

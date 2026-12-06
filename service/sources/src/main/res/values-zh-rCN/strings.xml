@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sources_state_on">开启</string>
+    <string name="sources_state_off">关闭</string>
+    <string name="sources_state_disconnected">已断开</string>
+    <string name="sources_ringer_silent">静音</string>
+    <string name="sources_ringer_vibrate">振动</string>
+    <string name="sources_ringer_normal">正常</string>
+    <string name="sources_dnd_off">关闭</string>
+    <string name="sources_dnd_total_silence">完全静音</string>
+    <string name="sources_dnd_alarms_only">仅闹钟</string>
+    <string name="sources_dnd_priority_only">仅优先通知</string>
+    <string name="sources_sensor_camera">摄像头</string>
+    <string name="sources_sensor_microphone">麦克风</string>
+    <string name="sources_usb_mode_file_transfer">文件传输</string>
+    <string name="sources_usb_mode_photo_transfer">照片传输</string>
+    <string name="sources_usb_mode_tethering">USB 网络共享</string>
+    <string name="sources_usb_mode_midi">MIDI</string>
+    <string name="sources_usb_mode_accessory">配件</string>
+    <string name="sources_usb_mode_audio_source">音频源</string>
+    <string name="sources_usb_mode_network">网络</string>
+</resources>

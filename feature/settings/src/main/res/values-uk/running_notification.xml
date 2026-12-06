@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_running_notification_title">Сповіщення про роботу</string>
+    <string name="settings_running_notification_hint">Вимкніть цю категорію сповіщень у налаштуваннях Android, щоб приховати постійний статус. Капсула та сповіщення про збої залишаться активними.</string>
+</resources>

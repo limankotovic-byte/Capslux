@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_running_notification_title">Çalışma bildirimi</string>
+    <string name="settings_running_notification_hint">Kalıcı durum bildirimini gizlemek için Android ayarlarında bu bildirim kategorisini kapatın. Kapsül ve kurtarma bildirimleri etkin kalır.</string>
+</resources>

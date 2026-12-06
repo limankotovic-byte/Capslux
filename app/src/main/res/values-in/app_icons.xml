@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_icon_title">Ikon aplikasi</string>
+    <string name="app_icon_subtitle">Pilih ikon yang tampil di layar utama</string>
+    <string name="app_icon_current">Ikon saat ini</string>
+    <string name="app_icon_default">Default</string>
+    <string name="app_icon_gallery">Ikon tersedia</string>
+    <string name="app_icon_selected">✓ Dipilih</string>
+    <string name="app_icon_choose">Pilih</string>
+    <string name="app_icon_error">Ikon tidak dapat diubah. Coba lagi.</string>
+    <string name="app_icon_launcher_hint">Peluncur mungkin memperbarui ikon nanti. Jika perlu, tambahkan kembali ke layar utama. Setelan tema dan kapsul tidak berubah.</string>
+</resources>

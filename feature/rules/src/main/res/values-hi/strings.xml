@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rules_screen_title">नियम</string>
+    <string name="rules_screen_subtitle">ऐक्शन स्थिति पर निर्भर करता है</string>
+    <string name="rules_screen_hint">जेस्चर को नियम ऐक्शन देने पर ऊपर से पहला मेल खाने वाला नियम चलता है। नियम चलने की जानकारी लॉग में दर्ज होती है।</string>
+    <string name="rules_empty">अभी कोई नियम नहीं है। पहला नियम जोड़ें, जैसे «चार्जिंग हो रही है → फ़्लैशलाइट»।</string>
+    <string name="rules_add">नियम जोड़ें</string>
+    <string name="rules_editor_new_title">नया नियम</string>
+    <string name="rules_editor_title">नियम</string>
+    <string name="rules_editor_subtitle">नियम स्थिति के मुताबिक चलता है</string>
+    <string name="rules_editor_name_label">नाम (वैकल्पिक)</string>
+    <string name="rules_editor_conditions_hint">शर्तें «और» से जुड़ी होती हैं। बिना शर्त का नियम हमेशा चलता है, इसलिए उसे अंत में रखें।</string>
+    <string name="rules_editor_action_choose">ऐक्शन चुनें</string>
+    <string name="rules_editor_action">ऐक्शन: %1$s</string>
+    <string name="rules_editor_save">सेव करें</string>
+    <string name="rules_editor_delete">नियम हटाएँ</string>
+    <string name="rules_editor_remove_condition">शर्त हटाएँ</string>
+    <string name="rules_editor_add_app">ऐप</string>
+    <string name="rules_editor_add_time">समय</string>
+    <string name="rules_editor_add_state">स्थिति</string>
+    <string name="rules_editor_time_hint">समय 09:00-18:00 फ़ॉर्मैट में दें। खत्म होने का समय शुरू होने से पहले है तो नियम रात भर लागू होगा (22:00-06:00)।</string>
+    <string name="rules_editor_time_start">शुरुआत</string>
+    <string name="rules_editor_time_end">अंत</string>
+    <string name="rules_editor_done">हो गया</string>
+    <string name="rules_error_no_action">नियम के लिए ऐक्शन चुनें।</string>
+    <string name="rules_error_no_app">शर्त के लिए ऐप चुनें।</string>
+    <string name="rules_error_bad_time">शर्त का समय 09:00-18:00 फ़ॉर्मैट में होना चाहिए।</string>
+    <string name="rules_error_no_state">शर्त के लिए स्थिति चुनें।</string>
+    <string name="rules_otherwise">अन्यथा</string>
+    <string name="rules_otherwise_hint">जब कोई जेस्चर नियम मेल न खाए</string>
+    <string name="rules_use_shared">साझा नियम इस्तेमाल करें</string>
+    <string name="rules_error_need_condition">शर्त जोड़ें या अन्यथा वाला ऐक्शन सेट करें।</string>
+</resources>

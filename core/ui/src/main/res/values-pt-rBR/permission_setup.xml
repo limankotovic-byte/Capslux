@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_access_title">Permitir acesso de acessibilidade?</string>
+    <string name="setup_access_body">O Capslux usa a acessibilidade para desenhar a ilha sobre outros apps e identificar o app ativo e eventos de janela ou toque, permitindo ocultar ou recolher a ilha. O Android concede ao serviço a capacidade de acessar o conteúdo das janelas. Você pode recusar ou revogar o acesso nas configurações do Android. Prévia de notificações exige acesso separado às notificações.</string>
+    <string name="setup_access_accept">Concordo, abrir configurações</string>
+    <string name="setup_access_decline">Agora não</string>
+    <string name="setup_restricted_title">O Android não permite ativar o acesso?</string>
+    <string name="setup_restricted_body">Se o Android mostrar um aviso de configurações restritas, siga estas etapas apenas se confiar no app e na origem da instalação. Caso contrário, mantenha o acesso desativado.</string>
+    <string name="setup_background_title">Estabilidade em segundo plano (opcional)</string>
+    <string name="setup_app_info">Abrir informações do app</string>
+    <string name="setup_open_manually">Abra as configurações do Android e procure Capslux manualmente.</string>
+    <string name="setup_oem_xiaomi">MIUI / HyperOS: procure a inicialização automática em segundo plano em Apps ou Segurança. Se a ilha parar inesperadamente, considere selecionar Sem restrições nas configurações de bateria do app. Os nomes variam conforme a versão.</string>
+    <string name="setup_oem_coloros">ColorOS / realme UI / OxygenOS: se a ilha parar, procure Inicialização automática e Permitir atividade em segundo plano em Apps ou Uso da bateria. Os nomes variam conforme a versão.</string>
+    <string name="setup_oem_vivo">Funtouch OS / OriginOS: se a ilha parar, procure Inicialização automática no iManager ou em Apps e o consumo de energia em segundo plano nas configurações de bateria.</string>
+    <string name="setup_oem_samsung">One UI: se a ilha parar, abra Informações do app → Bateria e selecione Sem restrições, se disponível. Em Configurações → Bateria (ou Assistência do aparelho e bateria) → Limites de uso em segundo plano, remova o Capslux dos apps em suspensão e suspensão profunda. Se necessário, adicione-o aos apps que nunca entram em suspensão automática. Isso pode aumentar o consumo de bateria; os nomes variam conforme a versão.</string>
+    <string name="setup_oem_huawei">EMUI / MagicOS: se a ilha parar, procure Inicialização de apps em Bateria ou Apps e permita a atividade em segundo plano e a inicialização automática do Capslux, se disponíveis.</string>
+    <string name="setup_oem_transsion">HiOS / XOS / itel: se a ilha parar, verifique Informações do app → Bateria e procure Inicialização automática ou gerenciamento em segundo plano.</string>
+    <string name="setup_oem_generic">Android: se a ilha parar, verifique Informações do app → Bateria e uso em segundo plano. Alguns aparelhos têm configurações adicionais do fabricante. Altere apenas o necessário.</string>
+    <string name="setup_restricted_samsung_title">Samsung · Configurações restritas</string>
+    <string name="setup_restricted_step_open">1. Abra a página de informações do Capslux.</string>
+    <string name="setup_restricted_step_samsung">2. Toque no menu de três pontos (Mais opções) no canto superior direito, selecione Permitir configurações restritas e confirme com o bloqueio de tela, se solicitado.</string>
+    <string name="setup_restricted_step_generic">2. Abra o menu Mais (três pontos), selecione Permitir configurações restritas e confirme, se solicitado. O menu varia conforme o aparelho.</string>
+    <string name="setup_restricted_step_return">3. Volte ao Capslux e abra a permissão pendente abaixo. Ative o Capslux nas configurações do Android e retorne para verificar o status.</string>
+    <string name="setup_retry_accessibility">Abrir configurações de acessibilidade</string>
+    <string name="setup_retry_listener">Abrir acesso às notificações</string>
+    <string name="setup_restricted_missing">A opção não aparece? Primeiro tente abrir a permissão normalmente. Se o Android mostrar o aviso, mas a opção continuar ausente, use uma origem de instalação confiável ou entre em contato com o suporte. Mantenha o Play Protect ativado.</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alerts_group_enabled_count">Ativos: %1$d de %2$d</string>
+    <string name="alerts_duration_seconds">%1$d s</string>
+    <string name="alerts_disabled">Desativado</string>
+    <string name="alerts_permission_needed">Permissão necessária</string>
+    <string name="alerts_open_settings">Abrir configurações do alerta</string>
+    <string name="alerts_expand_group">Expandir grupo</string>
+    <string name="alerts_collapse_group">Recolher grupo</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_island">Kapsul</string>
+    <string name="nav_behavior">Perilaku</string>
+    <string name="nav_settings">Setelan</string>
+    <string name="nav_support">Dukung proyek</string>
+    <string name="nav_support_short">Dukungan</string>
+    <string name="nav_back">Kembali</string>
+    <string name="unknown_screen">Layar tidak ditemukan: %1$s</string>
+</resources>

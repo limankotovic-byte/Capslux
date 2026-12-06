@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_status_disabled">オフ</string>
+    <string name="home_status_permission_needed">権限が必要です</string>
+    <string name="home_status_active">オン</string>
+    <string name="home_preview_expanded">カードを展開中</string>
+    <string name="home_preview_collapsed_hint">プレビューをタップして展開</string>
+    <string name="home_alerts_section">通知</string>
+    <string name="home_alerts_hint">イベントを選んで外観と表示時間を調整できます。</string>
+    <string name="home_alerts_enabled_count">有効な通知：%2$d 件中 %1$d 件</string>
+    <string name="home_alerts_no_limit">すべての通知タイプを無料で利用できます。</string>
+    <string name="home_service_warning">カプセルを表示するにはユーザー補助サービスを有効にしてください。</string>
+    <string name="home_accessibility_banner">カプセルを使うにはユーザー補助サービスを有効にしてください。</string>
+    <string name="home_enable_service">有効にする</string>
+    <string name="home_media_subtitle">ジャケット、タイトル、進捗、再生操作</string>
+    <string name="home_group_battery">バッテリーと電源</string>
+    <string name="home_group_network">ネットワークと電波</string>
+    <string name="home_group_bluetooth_usb">Bluetooth と USB</string>
+    <string name="home_group_sound_screen">音と画面</string>
+    <string name="home_group_privacy">プライバシー</string>
+    <string name="home_group_apps">アプリ</string>
+    <string name="home_group_media">メディアと音楽</string>
+    <string name="home_back">戻る</string>
+    <string name="home_ongoing_title">ライブアクティビティ</string>
+    <string name="home_ongoing_description">ナビゲーション、通話、タイマーは通知が有効な間、カプセルに表示され続けます。</string>
+    <string name="home_ongoing_enabled">ライブアクティビティを表示</string>
+    <string name="home_ongoing_sample_title">案内中</string>
+    <string name="home_ongoing_sample_detail">400 m 先で曲がる</string>
+    <string name="home_ongoing_customize">ライブイベントをカスタマイズ</string>
+    <string name="home_ongoing_close">カテゴリを非表示</string>
+    <string name="home_ongoing_navigation">ナビゲーション</string>
+    <string name="home_ongoing_calls">通話中</string>
+    <string name="home_ongoing_timers">タイマーとストップウォッチ</string>
+    <string name="home_ongoing_other">その他の常駐通知</string>
+    <string name="home_ongoing_other_hint">任意で有効化できます。システムやバックグラウンドタスクも表示されることがあります。</string>
+    <string name="home_ongoing_transfer_hint">ファイル転送と音楽には引き続き専用の Halo とメディア連携を使用します。</string>
+    <string name="home_ongoing_running">現在：%1$s</string>
+    <string name="home_ongoing_idle">有効なライブイベントはありません。下のプレビューはデモです。</string>
+    <string name="home_ongoing_collapsed">折りたたみ</string>
+    <string name="home_ongoing_expanded">展開</string>
+    <string name="home_ongoing_accent">ライブカードのアクセント</string>
+    <string name="home_ongoing_accent_theme">テーマ</string>
+    <string name="home_ongoing_accent_blue">ブルー</string>
+    <string name="home_ongoing_accent_violet">バイオレット</string>
+    <string name="home_ongoing_accent_mint">ミント</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="halo_scene_when">Cuándo se muestra Halo</string>
+    <string name="halo_scene_idle">Luz discreta en reposo</string>
+    <string name="halo_scene_idle_hint">Un anillo estático cuando no hay eventos compatibles activos. Sin progreso ficticio ni animación continua.</string>
+    <string name="halo_scene_priority">¿Qué evento ocupa Halo?</string>
+    <string name="halo_scene_transfer">Transferencias primero</string>
+    <string name="halo_scene_music">Música primero</string>
+    <string name="halo_scene_reminder">Pulsos de recordatorio primero</string>
+    <string name="halo_scene_transfer_hint">Las descargas y transferencias conservan el anillo. En los demás casos, la música, la carga y los recordatorios siguen sus reglas normales.</string>
+    <string name="halo_scene_music_hint">La música puede tomar el relevo de las transferencias tras la transición inicial de la cápsula. Al pausarla, cede el anillo.</string>
+    <string name="halo_scene_reminder_hint">Un recordatorio no leído puede ocupar el anillo durante su breve pulso; después se reanuda la transferencia actual.</string>
+    <string name="halo_scene_event_advanced">Efectos avanzados por evento</string>
+    <string name="halo_scene_orbit_preview">Vista previa de Orbit</string>
+    <string name="halo_scene_advanced_colors">Paletas y degradados avanzados</string>
+    <string name="halo_scene_transition">Transición de cámara</string>
+    <string name="halo_scene_orbit">Orbit</string>
+    <string name="halo_scene_liquid">Liquid Morph</string>
+    <string name="halo_scene_legacy">Classic Fusion</string>
+    <string name="halo_scene_liquid_hint">El anillo existente crece hasta el borde de la cápsula y vuelve a la cámara cuando se cierra.</string>
+    <string name="halo_scene_legacy_hint">Usa los ajustes de fusión y fundido anteriores.</string>
+    <string name="halo_scene_transition_preview">Vista previa de transición en directo</string>
+    <string name="halo_scene_gallery_hint">Toca un anillo para animar su muestra.</string>
+    <string name="halo_scene_fit_camera">Seguir el contorno calibrado de la cámara</string>
+    <string name="halo_scene_fit_camera_hint">Usa el contorno de cámara de la cápsula sin separación. Desactívalo para ajustar manualmente el radio y la distancia. El brillo y el grosor siguen siendo ajustables.</string>
+    <string name="halo_scene_ripple">Ripple</string>
+    <string name="halo_scene_particles">Particles</string>
+    <string name="halo_scene_ripple_hint">Ondas suaves acompañan la transición de la cápsula y vuelven al objetivo.</string>
+    <string name="halo_scene_particles_hint">Fragmentos de luz se acercan a la cápsula y vuelven con su movimiento.</string>
+</resources>

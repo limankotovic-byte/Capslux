@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gold_diagnostics">自動診断</string>
+    <string name="gold_notification_access">通知へのアクセス：音楽と通知</string>
+    <string name="gold_notifications">アプリ通知</string>
+    <string name="gold_battery">バッテリー最適化の対象外</string>
+    <string name="gold_screenshots">画像アクセス：スクリーンショット</string>
+    <string name="gold_wifi">位置情報：Wi-Fi の詳細</string>
+    <string name="gold_power">バッテリーセーバー</string>
+    <string name="gold_animations">システムアニメーション</string>
+    <string name="gold_glass">システムぼかしの対応状況</string>
+    <string name="gold_ram">メモリの少ない端末</string>
+    <string name="gold_ok">正常</string>
+    <string name="gold_action">権限を確認</string>
+    <string name="gold_limited">制限あり</string>
+    <string name="gold_unknown">不明</string>
+    <string name="gold_open_settings">設定を開く</string>
+    <string name="gold_glass_fallback">システムぼかしが利用できない、または拒否された場合は光学ガラスを使用します。</string>
+    <string name="gold_power_fallback">バッテリーセーバー中は連続した装飾効果とシステムぼかしを抑えます。</string>
+    <string name="gold_report_title">プライベート診断レポートを確認</string>
+    <string name="gold_share">レポートを共有</string>
+    <string name="gold_report_privacy">技術的な状態、イベントコード、ログ件数のみ。メッセージ、識別子、生ログは含まれません。自動送信は行いません。</string>
+    <string name="gold_share_failed">共有メニューを開けませんでした。</string>
+</resources>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="104" viewBox="0 0 420 104" role="img" aria-labelledby="title">
+  <title id="title">Capslux</title>
+  <defs>
+    <linearGradient id="bioluminescence" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0" stop-color="#1599ce"/>
+      <stop offset=".42" stop-color="#16d7ef"/>
+      <stop offset=".72" stop-color="#6ff7ff"/>
+      <stop offset="1" stop-color="#24c6e5"/>
+    </linearGradient>
+  </defs>
+  <text x="210" y="76" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="82" font-weight="650" letter-spacing="-4" fill="url(#bioluminescence)" stroke="#07516a" stroke-width="1" paint-order="stroke fill">Capslux</text>
+</svg>

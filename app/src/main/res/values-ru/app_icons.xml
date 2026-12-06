@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_icon_title">Иконка приложения</string>
+    <string name="app_icon_subtitle">Выберите оформление значка на рабочем столе</string>
+    <string name="app_icon_current">Текущая иконка</string>
+    <string name="app_icon_default">По умолчанию</string>
+    <string name="app_icon_gallery">Доступные иконки</string>
+    <string name="app_icon_selected">✓ Выбрана</string>
+    <string name="app_icon_choose">Выбрать</string>
+    <string name="app_icon_error">Не удалось изменить иконку. Попробуйте ещё раз.</string>
+    <string name="app_icon_launcher_hint">Лаунчер может обновить значок с задержкой. При необходимости добавьте его на рабочий стол заново. Тема и настройки капсулы не меняются.</string>
+</resources>

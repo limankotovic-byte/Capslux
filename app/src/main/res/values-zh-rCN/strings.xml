@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">首页</string>
+    <string name="nav_island">胶囊</string>
+    <string name="nav_behavior">交互</string>
+    <string name="nav_settings">设置</string>
+    <string name="nav_support">支持项目</string>
+    <string name="nav_support_short">支持</string>
+    <string name="nav_back">返回</string>
+    <string name="unknown_screen">找不到页面：%1$s</string>
+</resources>

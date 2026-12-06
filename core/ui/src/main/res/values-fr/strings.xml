@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_action_open">Ouvrir</string>
+    <string name="core_back">Retour</string>
+    <string name="core_reset">Réinitialiser</string>
+    <string name="core_support_project">Soutenir le projet</string>
+    <string name="core_action_decrease">Diminuer</string>
+    <string name="core_action_increase">Augmenter</string>
+    <string name="core_center_button">Centrer</string>
+    <string name="core_center_island">Centrer la capsule</string>
+    <string name="core_shift_up">Déplacer la capsule vers le haut</string>
+    <string name="core_shift_left">Déplacer la capsule vers la gauche</string>
+    <string name="core_shift_right">Déplacer la capsule vers la droite</string>
+    <string name="core_shift_down">Déplacer la capsule vers le bas</string>
+    <string name="core_percent_value">%1$d %%</string>
+    <string name="core_sample_charging_title">Charge démarrée</string>
+    <string name="core_sample_battery_value">Batterie %1$s</string>
+    <string name="core_sample_volume_title">Volume</string>
+    <string name="core_section_background">Arrière-plan</string>
+    <string name="core_bg_opacity">Opacité de l’arrière-plan</string>
+    <string name="core_corner_radius">Rayon des angles</string>
+    <string name="core_shadow_intensity">Intensité de l’ombre</string>
+    <string name="core_section_outline">Contour</string>
+    <string name="core_outline_width">Épaisseur du contour</string>
+    <string name="core_outline_opacity">Opacité du contour</string>
+    <string name="core_icon_variant_description">Variante d’icône %1$d</string>
+    <string name="core_add_icon">Ajouter une icône</string>
+    <string name="core_fix">Corriger</string>
+    <string name="core_selected">sélectionné</string>
+    <string name="core_shortcut_title">Raccourci : %1$s</string>
+    <string name="core_shortcut_which_app">Choisir l’application du raccourci</string>
+    <string name="core_open_which_app">Choisir l’application à ouvrir</string>
+    <string name="core_no_apps_with_shortcuts">Aucune application avec un raccourci d’écran d’accueil n’a été trouvée.</string>
+    <string name="core_no_shortcuts">Cette application n’a pas de raccourci. Choisissez-en une autre ou l’action d’ouverture habituelle.</string>
+    <string name="core_search_apps">Rechercher des applications…</string>
+    <string name="core_search_actions">Rechercher des actions…</string>
+    <string name="core_search_nothing_found">Aucun résultat. Essayez un autre mot.</string>
+    <string name="core_search_nothing_found_category">Aucun résultat. Essayez un autre mot ou une autre catégorie.</string>
+    <string name="core_category_island">Capsule</string>
+    <string name="core_category_media">Médias</string>
+    <string name="core_category_apps">Applications</string>
+    <string name="core_back_to_actions">Retour aux actions</string>
+    <string name="core_a11y_preview_collapsed">Aperçu de la capsule : repliée</string>
+    <string name="core_a11y_preview_expanded">Aperçu de la capsule : déployée</string>
+    <string name="core_a11y_accent">Couleur d’accentuation %1$d sur %2$d</string>
+    <string name="core_a11y_expanded">Déployée</string>
+    <string name="core_a11y_collapsed">Repliée</string>
+    <string name="core_category_shortcuts">Raccourcis</string>
+    <string name="core_category_navigation">Navigation</string>
+    <string name="core_category_system">Système</string>
+    <string name="core_category_controls">Commandes</string>
+    <plurals name="core_unexpected_close_count">
+        <item quantity="one">Fermeture inattendue %1$d fois en 24 heures</item>
+        <item quantity="other">Fermeture inattendue %1$d fois en 24 heures</item>
+        <item quantity="many">Fermeture inattendue %1$d fois en 24 heures</item>
+    </plurals>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="halo_polish_presets">팔레트</string>
+    <string name="halo_polish_downloads">다운로드 및 전송</string>
+    <string name="halo_polish_legacy_transition">기존 전환 설정</string>
+    <string name="halo_polish_behavior">동작</string>
+    <string name="halo_polish_behavior_hint">우선순위, 표시 여부, 앱 및 리소스 사용량</string>
+    <string name="halo_polish_calls">통화</string>
+    <string name="halo_polish_result">완료 및 오류</string>
+    <string name="halo_polish_notice_effect">알림 효과</string>
+    <string name="halo_polish_download_effect">다운로드 효과</string>
+    <string name="halo_polish_transfer_effect">전송 효과</string>
+    <string name="halo_polish_call_effect">통화 효과</string>
+    <string name="halo_polish_charge_effect">충전 효과</string>
+    <string name="halo_polish_error_effect">오류 효과</string>
+    <string name="halo_polish_completion_effect">완료 효과</string>
+    <string name="halo_polish_music_effect">음악 효과</string>
+</resources>

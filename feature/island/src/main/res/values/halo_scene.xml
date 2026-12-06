@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="halo_scene_when">When Halo is visible</string>
+    <string name="halo_scene_idle">Quiet idle light</string>
+    <string name="halo_scene_idle_hint">A static ring when no eligible event is active. No fake progress or continuous animation.</string>
+    <string name="halo_scene_priority">Which event owns Halo?</string>
+    <string name="halo_scene_transfer">Transfers first</string>
+    <string name="halo_scene_music">Music first</string>
+    <string name="halo_scene_reminder">Reminder pulses first</string>
+    <string name="halo_scene_transfer_hint">Downloads and transfers keep the ring. Otherwise music, charging and reminders follow their normal rules.</string>
+    <string name="halo_scene_music_hint">Playing music can take over from transfers after the initial pill handoff. A paused player yields again.</string>
+    <string name="halo_scene_reminder_hint">An unread reminder can take the ring during its short pulse, then the current transfer resumes.</string>
+    <string name="halo_scene_event_advanced">Advanced per-event effects</string>
+    <string name="halo_scene_orbit_preview">Orbit transition preview</string>
+    <string name="halo_scene_advanced_colors">Advanced palettes and gradients</string>
+    <string name="halo_scene_transition">Camera transition</string>
+    <string name="halo_scene_orbit">Orbit</string>
+    <string name="halo_scene_liquid">Liquid Morph</string>
+    <string name="halo_scene_legacy">Classic fusion</string>
+    <string name="halo_scene_liquid_hint">An existing ring grows into the capsule rim and returns to the camera as it closes.</string>
+    <string name="halo_scene_legacy_hint">Use the previous fusion and fade settings.</string>
+    <string name="halo_scene_transition_preview">Live transition preview</string>
+    <string name="halo_scene_gallery_hint">Tap a ring to animate its sample.</string>
+    <string name="halo_scene_fit_camera">Follow calibrated camera contour</string>
+    <string name="halo_scene_fit_camera_hint">Use the capsule camera footprint with no gap. Turn off for manual radius and spacing. Glow and thickness stay adjustable.</string>
+    <string name="halo_scene_ripple">Ripple</string>
+    <string name="halo_scene_particles">Particles</string>
+    <string name="halo_scene_ripple_hint">Soft waves follow the capsule handoff, then return to the lens.</string>
+    <string name="halo_scene_particles_hint">Light fragments move toward the capsule and back with its motion.</string>
+</resources>

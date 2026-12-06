@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="support_title">Поддержать проект</string>
+    <string name="support_subtitle">СДЕЛАНО С ДУШОЙ</string>
+    <string name="support_intro">Capslux полностью бесплатен. Без рекламы, подписок и закрытых функций. Если приложение вам нравится, поддержать его развитие можно любым удобным способом.</string>
+    <string name="support_help_section">Немного поддержки</string>
+    <string name="support_bullet">— %1$s</string>
+    <string name="support_help_review">Рассказать друзьям о Capslux</string>
+    <string name="support_help_bug">Помочь сделать Capslux лучше</string>
+    <string name="support_help_translate">Помочь с переводом</string>
+    <string name="support_help_idea">Предложить идею или сообщить об ошибке</string>
+    <string name="support_help_star">Поставить звёздочку на GitHub</string>
+    <string name="support_hint">Спасибо, что вы здесь. Даже маленькая поддержка имеет значение.</string>
+    <string name="support_coffee">На чашечку кофе</string>
+    <string name="support_coffee_hint">Если хочется отблагодарить разработчика, можно угостить его кофе. Ссылки для добровольной поддержки появятся позже.</string>
+    <string name="support_share">Поделиться Capslux</string>
+    <string name="support_share_text">Capslux — бесплатная настраиваемая капсула вокруг камеры и Smart Halo.</string>
+</resources>

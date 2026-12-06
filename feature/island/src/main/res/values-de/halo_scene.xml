@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="halo_scene_when">Wann Halo sichtbar ist</string>
+    <string name="halo_scene_idle">Dezentes Licht im Leerlauf</string>
+    <string name="halo_scene_idle_hint">Statischer Ring, wenn kein geeignetes Ereignis aktiv ist. Kein vorgetäuschter Fortschritt und keine Daueranimation.</string>
+    <string name="halo_scene_priority">Welches Ereignis belegt Halo?</string>
+    <string name="halo_scene_transfer">Übertragungen zuerst</string>
+    <string name="halo_scene_music">Musik zuerst</string>
+    <string name="halo_scene_reminder">Erinnerungsimpulse zuerst</string>
+    <string name="halo_scene_transfer_hint">Downloads und Übertragungen behalten den Ring. Andernfalls gelten die normalen Regeln für Musik, Laden und Erinnerungen.</string>
+    <string name="halo_scene_music_hint">Laufende Musik kann den Ring nach der ersten Kapselübergabe von Übertragungen übernehmen. Beim Pausieren gibt sie ihn wieder frei.</string>
+    <string name="halo_scene_reminder_hint">Eine ungelesene Erinnerung kann den Ring während ihres kurzen Impulses übernehmen. Danach wird die aktuelle Übertragung wieder angezeigt.</string>
+    <string name="halo_scene_event_advanced">Erweiterte ereignisspezifische Effekte</string>
+    <string name="halo_scene_orbit_preview">Orbit-Übergangsvorschau</string>
+    <string name="halo_scene_advanced_colors">Erweiterte Paletten und Farbverläufe</string>
+    <string name="halo_scene_transition">Kameraübergang</string>
+    <string name="halo_scene_orbit">Orbit</string>
+    <string name="halo_scene_liquid">Liquid Morph</string>
+    <string name="halo_scene_legacy">Classic Fusion</string>
+    <string name="halo_scene_liquid_hint">Ein vorhandener Ring wächst zum Kapselrand und kehrt beim Schließen zur Kamera zurück.</string>
+    <string name="halo_scene_legacy_hint">Frühere Fusions- und Überblendeinstellungen verwenden.</string>
+    <string name="halo_scene_transition_preview">Live-Übergangsvorschau</string>
+    <string name="halo_scene_gallery_hint">Tippe auf einen Ring, um sein Beispiel zu animieren.</string>
+    <string name="halo_scene_fit_camera">Kalibrierter Kamerakontur folgen</string>
+    <string name="halo_scene_fit_camera_hint">Verwendet die Kamerakontur der Kapsel ohne Abstand. Deaktiviere dies für manuellen Radius und Abstand. Leuchtkraft und Dicke bleiben einstellbar.</string>
+    <string name="halo_scene_ripple">Ripple</string>
+    <string name="halo_scene_particles">Particles</string>
+    <string name="halo_scene_ripple_hint">Sanfte Wellen begleiten die Kapselübergabe und kehren dann zur Linse zurück.</string>
+    <string name="halo_scene_particles_hint">Lichtfragmente bewegen sich zur Kapsel und mit ihrer Bewegung zurück.</string>
+</resources>

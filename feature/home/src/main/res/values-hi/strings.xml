@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_status_disabled">बंद</string>
+    <string name="home_status_permission_needed">अनुमति ज़रूरी है</string>
+    <string name="home_status_active">चालू</string>
+    <string name="home_preview_expanded">कार्ड फैला हुआ है</string>
+    <string name="home_preview_collapsed_hint">फैलाने के लिए प्रीव्यू पर टैप करें</string>
+    <string name="home_alerts_section">अलर्ट</string>
+    <string name="home_alerts_hint">किसी इवेंट का रूप और दिखने का समय बदलने के लिए उसे चुनें।</string>
+    <string name="home_alerts_enabled_count">चालू अलर्ट: %2$d में से %1$d</string>
+    <string name="home_alerts_no_limit">सभी तरह के अलर्ट मुफ़्त उपलब्ध हैं।</string>
+    <string name="home_service_warning">कैप्सूल दिखाने के लिए सुलभता सेवा चालू करें।</string>
+    <string name="home_accessibility_banner">कैप्सूल इस्तेमाल करने के लिए सुलभता सेवा चालू करें।</string>
+    <string name="home_enable_service">चालू करें</string>
+    <string name="home_media_subtitle">कवर, शीर्षक, प्रगति और प्लेबैक कंट्रोल</string>
+    <string name="home_group_battery">बैटरी और पावर</string>
+    <string name="home_group_network">नेटवर्क और सिग्नल</string>
+    <string name="home_group_bluetooth_usb">Bluetooth और USB</string>
+    <string name="home_group_sound_screen">आवाज़ और डिस्प्ले</string>
+    <string name="home_group_privacy">निजता</string>
+    <string name="home_group_apps">ऐप्स</string>
+    <string name="home_group_media">मीडिया और संगीत</string>
+    <string name="home_back">वापस</string>
+    <string name="home_ongoing_title">लाइव गतिविधियाँ</string>
+    <string name="home_ongoing_description">नेविगेशन, कॉल और टाइमर की सूचनाएँ चालू रहने तक वे कैप्सूल में दिखते हैं।</string>
+    <string name="home_ongoing_enabled">लाइव गतिविधियाँ दिखाएँ</string>
+    <string name="home_ongoing_sample_title">रूट चालू है</string>
+    <string name="home_ongoing_sample_detail">अगला मोड़ 400 मीटर में</string>
+    <string name="home_ongoing_customize">लाइव इवेंट कस्टमाइज़ करें</string>
+    <string name="home_ongoing_close">कैटेगरी छिपाएँ</string>
+    <string name="home_ongoing_navigation">नेविगेशन</string>
+    <string name="home_ongoing_calls">चल रही कॉल</string>
+    <string name="home_ongoing_timers">टाइमर और स्टॉपवॉच</string>
+    <string name="home_ongoing_other">अन्य स्थायी सूचनाएँ</string>
+    <string name="home_ongoing_other_hint">वैकल्पिक। सिस्टम और बैकग्राउंड टास्क भी दिख सकते हैं।</string>
+    <string name="home_ongoing_transfer_hint">फ़ाइल ट्रांसफ़र और संगीत अपने खास Halo और मीडिया इंटीग्रेशन इस्तेमाल करते रहेंगे।</string>
+    <string name="home_ongoing_running">अभी: %1$s</string>
+    <string name="home_ongoing_idle">कोई सक्रिय लाइव इवेंट नहीं है। नीचे दिया प्रीव्यू एक डेमो है।</string>
+    <string name="home_ongoing_collapsed">सिमटा हुआ</string>
+    <string name="home_ongoing_expanded">फैला हुआ</string>
+    <string name="home_ongoing_accent">लाइव कार्ड का ऐक्सेंट</string>
+    <string name="home_ongoing_accent_theme">थीम</string>
+    <string name="home_ongoing_accent_blue">नीला</string>
+    <string name="home_ongoing_accent_violet">बैंगनी</string>
+    <string name="home_ongoing_accent_mint">मिंट</string>
+</resources>

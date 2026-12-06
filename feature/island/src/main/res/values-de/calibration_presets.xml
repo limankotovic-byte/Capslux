@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="island_position_defaults">Standardeinstellungen wiederherstellen</string>
+    <string name="island_position_preset_title">Kalibrierungsvorlage</string>
+    <string name="island_position_preset_hint">Speichere Kameraausrichtung und Kapselgröße. Die Vorlage wird in Einstellungssicherungen aufgenommen.</string>
+    <string name="island_position_preset_saved">Vorlage gespeichert. Beim Zurücksetzen bleibt sie erhalten.</string>
+    <string name="island_position_preset_save">Vorlage speichern</string>
+    <string name="island_position_preset_update">Vorlage aktualisieren</string>
+    <string name="island_position_preset_restore">Gespeicherte Vorlage anwenden</string>
+    <string name="island_position_preset_delete">Vorlage löschen</string>
+</resources>

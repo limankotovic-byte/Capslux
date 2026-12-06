@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="halo_scene_when">Halo कब दिखेगा</string>
+    <string name="halo_scene_idle">खाली होने पर हल्की रोशनी</string>
+    <string name="halo_scene_idle_hint">कोई योग्य इवेंट सक्रिय न हो तो स्थिर रिंग। न नकली प्रगति, न लगातार ऐनिमेशन।</string>
+    <string name="halo_scene_priority">Halo किस इवेंट को मिले?</string>
+    <string name="halo_scene_transfer">ट्रांसफ़र पहले</string>
+    <string name="halo_scene_music">संगीत पहले</string>
+    <string name="halo_scene_reminder">रिमाइंडर पल्स पहले</string>
+    <string name="halo_scene_transfer_hint">डाउनलोड और ट्रांसफ़र रिंग बनाए रखते हैं। बाकी समय संगीत, चार्जिंग और रिमाइंडर सामान्य नियमों के मुताबिक चलते हैं।</string>
+    <string name="halo_scene_music_hint">शुरुआती कैप्सूल ट्रांज़िशन के बाद बजता संगीत ट्रांसफ़र से रिंग ले सकता है। रुकने पर फिर छोड़ देता है।</string>
+    <string name="halo_scene_reminder_hint">अपठित रिमाइंडर थोड़ी देर पल्स के लिए रिंग ले सकता है, फिर मौजूदा ट्रांसफ़र लौटता है।</string>
+    <string name="halo_scene_event_advanced">इवेंट के एडवांस इफ़ेक्ट</string>
+    <string name="halo_scene_orbit_preview">Orbit ट्रांज़िशन प्रीव्यू</string>
+    <string name="halo_scene_advanced_colors">एडवांस पैलेट और ग्रेडिएंट</string>
+    <string name="halo_scene_transition">कैमरा ट्रांज़िशन</string>
+    <string name="halo_scene_orbit">Orbit</string>
+    <string name="halo_scene_liquid">Liquid Morph</string>
+    <string name="halo_scene_legacy">Classic Fusion</string>
+    <string name="halo_scene_liquid_hint">मौजूदा रिंग कैप्सूल के किनारे तक फैलती है और बंद होने पर कैमरे पर लौटती है।</string>
+    <string name="halo_scene_legacy_hint">पुरानी फ़्यूज़न और फ़ेड सेटिंग्स इस्तेमाल करें।</string>
+    <string name="halo_scene_transition_preview">लाइव ट्रांज़िशन प्रीव्यू</string>
+    <string name="halo_scene_gallery_hint">नमूना ऐनिमेशन चलाने के लिए रिंग पर टैप करें।</string>
+    <string name="halo_scene_fit_camera">कैलिब्रेट किए गए कैमरा आकार का अनुसरण करें</string>
+    <string name="halo_scene_fit_camera_hint">बिना गैप के कैप्सूल का कैमरा आकार इस्तेमाल करें। त्रिज्या और दूरी खुद तय करने के लिए बंद करें। चमक और मोटाई बदल सकते हैं।</string>
+    <string name="halo_scene_ripple">Ripple</string>
+    <string name="halo_scene_particles">Particles</string>
+    <string name="halo_scene_ripple_hint">हल्की लहरें कैप्सूल ट्रांज़िशन के साथ चलती हैं, फिर लेंस पर लौटती हैं।</string>
+    <string name="halo_scene_particles_hint">रोशनी के कण कैप्सूल की ओर बढ़ते हैं और उसकी गति के साथ वापस आते हैं।</string>
+</resources>

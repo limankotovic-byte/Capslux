@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="island_position_defaults">Pulihkan setelan bawaan</string>
+    <string name="island_position_preset_title">Prasetel kalibrasi</string>
+    <string name="island_position_preset_hint">Simpan penyelarasan kamera dan ukuran kapsul. Prasetel disertakan dalam cadangan pengaturan.</string>
+    <string name="island_position_preset_saved">Prasetel disimpan. Memulihkan setelan bawaan tidak menghapusnya.</string>
+    <string name="island_position_preset_save">Simpan prasetel</string>
+    <string name="island_position_preset_update">Perbarui prasetel</string>
+    <string name="island_position_preset_restore">Terapkan prasetel tersimpan</string>
+    <string name="island_position_preset_delete">Hapus prasetel</string>
+</resources>

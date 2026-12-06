@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="support_title">プロジェクトを応援</string>
+    <string name="support_subtitle">心を込めて</string>
+    <string name="support_intro">Capslux は完全無料です。広告もサブスクリプションも、機能制限もありません。気に入ったら、あなたに合った方法でプロジェクトを応援してください。</string>
+    <string name="support_help_section">ちょっとした応援</string>
+    <string name="support_bullet">— %1$s</string>
+    <string name="support_help_review">友だちに Capslux を紹介する</string>
+    <string name="support_help_bug">Capslux の改善に協力する</string>
+    <string name="support_help_translate">翻訳に協力する</string>
+    <string name="support_help_idea">アイデアや不具合を報告する</string>
+    <string name="support_help_star">GitHub でスターを付ける</string>
+    <string name="support_hint">使ってくださってありがとうございます。小さな応援も大きな励みになります。</string>
+    <string name="support_coffee">コーヒーを一杯</string>
+    <string name="support_coffee_hint">開発者へのお礼に、コーヒーを一杯おごることもできます。寄付リンクは後日追加予定です。</string>
+    <string name="support_share">Capslux を共有</string>
+    <string name="support_share_text">Capslux：自由にカスタマイズできる無料のカメラカプセルと Smart Halo。</string>
+</resources>

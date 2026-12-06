@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rules_screen_title">规则</string>
+    <string name="rules_screen_subtitle">根据情境执行操作</string>
+    <string name="rules_screen_hint">将「规则」操作分配给手势后，系统会从上到下执行第一条符合条件的规则。执行记录会写入日志。</string>
+    <string name="rules_empty">暂无规则。添加第一条规则，例如「正在充电 → 手电筒」。</string>
+    <string name="rules_add">添加规则</string>
+    <string name="rules_editor_new_title">新规则</string>
+    <string name="rules_editor_title">规则</string>
+    <string name="rules_editor_subtitle">根据情境执行规则</string>
+    <string name="rules_editor_name_label">名称（可选）</string>
+    <string name="rules_editor_conditions_hint">条件之间为「且」的关系。没有条件的规则始终执行，请将其放在最后。</string>
+    <string name="rules_editor_action_choose">选择操作</string>
+    <string name="rules_editor_action">操作：%1$s</string>
+    <string name="rules_editor_save">保存</string>
+    <string name="rules_editor_delete">删除规则</string>
+    <string name="rules_editor_remove_condition">删除条件</string>
+    <string name="rules_editor_add_app">应用</string>
+    <string name="rules_editor_add_time">时间</string>
+    <string name="rules_editor_add_state">状态</string>
+    <string name="rules_editor_time_hint">时间格式为 09:00-18:00。如果结束时间早于开始时间，规则将在夜间生效（22:00-06:00）。</string>
+    <string name="rules_editor_time_start">开始</string>
+    <string name="rules_editor_time_end">结束</string>
+    <string name="rules_editor_done">完成</string>
+    <string name="rules_error_no_action">请为规则选择操作。</string>
+    <string name="rules_error_no_app">请为条件选择应用。</string>
+    <string name="rules_error_bad_time">时间条件的格式应为 09:00-18:00。</string>
+    <string name="rules_error_no_state">请为条件选择状态。</string>
+    <string name="rules_otherwise">否则</string>
+    <string name="rules_otherwise_hint">没有匹配的手势规则时</string>
+    <string name="rules_use_shared">使用共享规则</string>
+    <string name="rules_error_need_condition">添加条件或设置「否则」操作。</string>
+</resources>

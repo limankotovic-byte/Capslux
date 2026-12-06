@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="island_position_waterdrop">水滴屏（居中）</string>
+    <string name="island_position_waterdrop_hint">固定在顶部中央，与屏幕边缘齐平。灵动岛对称展开，Halo 使用 V 形轮廓。</string>
+    <string name="halo_waterdrop_auto">水滴屏自动使用 V 形轮廓。圆形过渡设置为挖孔屏模式保留。</string>
+</resources>

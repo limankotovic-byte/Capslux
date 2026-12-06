@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="behavior_screen_title">Perilaku</string>
+    <string name="behavior_screen_subtitle">Ketukan dan gestur</string>
+    <string name="behavior_reset_gestures">Reset gestur</string>
+    <string name="behavior_taps_section">Ketukan dan gestur</string>
+    <string name="behavior_taps_hint">Pilih tindakan saat kapsul yang diciutkan diketuk.</string>
+    <string name="behavior_gesture_tap">Ketuk</string>
+    <string name="behavior_gesture_double_tap">Ketuk dua kali</string>
+    <string name="behavior_gesture_long_press">Tekan lama</string>
+    <string name="behavior_gesture_swipe_left">Usap ke kiri</string>
+    <string name="behavior_gesture_swipe_right">Usap ke kanan</string>
+    <string name="behavior_gesture_swipe_down">Usap ke bawah</string>
+    <string name="behavior_action_picker_title">Pilih tindakan gestur</string>
+    <string name="behavior_gesture_missing">Gestur tidak ditemukan</string>
+    <string name="behavior_back">Kembali</string>
+    <string name="behavior_rules_section">Aturan</string>
+    <string name="behavior_rules_row_title">Aturan</string>
+    <string name="behavior_rules_hint">Tetapkan Aturan ke gestur untuk memilih tindakan secara otomatis berdasarkan kondisi yang kamu tentukan.</string>
+    <string name="behavior_rules_empty">Belum ada aturan</string>
+    <string name="behavior_rules_subtitle">%1$d aturan · %2$d aktif</string>
+    <string name="behavior_widget_section">Widget</string>
+    <string name="behavior_widget_section_hint">Pilih widget untuk kartu yang diperluas.</string>
+    <string name="behavior_widget_title">Widget di kapsul</string>
+    <string name="behavior_widget_selected">Widget dipilih</string>
+    <string name="behavior_widget_not_selected">Belum ada widget dipilih</string>
+    <string name="behavior_widget_screen_subtitle">TAMPILKAN WIDGET PADA KARTU</string>
+    <string name="behavior_widget_screen_hint">Tetapkan Widget ke gestur. Widget yang dipilih muncul pada kartu setelah izin sistem dikonfirmasi.</string>
+    <string name="behavior_widget_current">Widget saat ini</string>
+    <string name="behavior_widget_remove">Hapus</string>
+    <string name="behavior_widget_providers_empty">Sistem tidak menyediakan widget</string>
+    <string name="behavior_widget_providers_hint">Widget terpasang: ketuk item untuk membuka dialog pengikatan sistem.</string>
+    <string name="behavior_widget_none">Belum dipilih</string>
+    <string name="behavior_widget_unavailable">Widget tidak tersedia</string>
+    <string name="behavior_assign_selected">Tetapkan tindakan ke gestur terpilih</string>
+    <string name="behavior_feedback_section">Umpan balik</string>
+    <string name="behavior_haptic">Umpan balik haptik</string>
+    <string name="behavior_haptic_hint">Getaran singkat saat tindakan dijalankan</string>
+    <string name="behavior_require_unlock">Wajib membuka kunci</string>
+    <string name="behavior_require_unlock_hint">Jangan jalankan gestur saat layar terkunci</string>
+</resources>

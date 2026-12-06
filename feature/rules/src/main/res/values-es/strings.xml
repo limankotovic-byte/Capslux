@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rules_screen_title">Reglas</string>
+    <string name="rules_screen_subtitle">LA ACCIÓN DEPENDE DE LA SITUACIÓN</string>
+    <string name="rules_screen_hint">Al asignar Reglas a un gesto, se ejecuta la primera regla que coincida, de arriba abajo. Las ejecuciones se anotan en el registro.</string>
+    <string name="rules_empty">Todavía no hay reglas. Añade la primera, por ejemplo, «si está cargando → Linterna».</string>
+    <string name="rules_add">Añadir regla</string>
+    <string name="rules_editor_new_title">Nueva regla</string>
+    <string name="rules_editor_title">Regla</string>
+    <string name="rules_editor_subtitle">LA REGLA DEPENDE DE LA SITUACIÓN</string>
+    <string name="rules_editor_name_label">Nombre (opcional)</string>
+    <string name="rules_editor_conditions_hint">Las condiciones se combinan con «y». Una regla sin condiciones siempre se ejecuta; déjala al final.</string>
+    <string name="rules_editor_action_choose">Elegir acción</string>
+    <string name="rules_editor_action">Acción: %1$s</string>
+    <string name="rules_editor_save">Guardar</string>
+    <string name="rules_editor_delete">Eliminar regla</string>
+    <string name="rules_editor_remove_condition">Eliminar condición</string>
+    <string name="rules_editor_add_app">App</string>
+    <string name="rules_editor_add_time">Hora</string>
+    <string name="rules_editor_add_state">Estado</string>
+    <string name="rules_editor_time_hint">Hora en formato 09:00-18:00. Si la hora final es anterior a la inicial, la regla abarca la noche (22:00-06:00).</string>
+    <string name="rules_editor_time_start">Inicio</string>
+    <string name="rules_editor_time_end">Fin</string>
+    <string name="rules_editor_done">Listo</string>
+    <string name="rules_error_no_action">Elige una acción para la regla.</string>
+    <string name="rules_error_no_app">Elige una app para la condición.</string>
+    <string name="rules_error_bad_time">La condición horaria debe tener el formato 09:00-18:00.</string>
+    <string name="rules_error_no_state">Elige un estado para la condición.</string>
+    <string name="rules_otherwise">Si no</string>
+    <string name="rules_otherwise_hint">Cuando no coincide ninguna regla del gesto</string>
+    <string name="rules_use_shared">Usar reglas compartidas</string>
+    <string name="rules_error_need_condition">Añade una condición o configura la acción alternativa.</string>
+</resources>

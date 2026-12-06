@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_welcome_title">屏幕上的 Capslux</string>
+    <string name="onboarding_welcome_description">Capslux 在摄像头附近的胶囊中显示充电、网络、音量和媒体信息。任何权限都可以跳过。</string>
+    <string name="onboarding_accessibility_title">无障碍服务</string>
+    <string name="onboarding_accessibility_description">开启无障碍服务，以便在其他应用上方显示胶囊。</string>
+    <string name="onboarding_listener_title">通知使用权</string>
+    <string name="onboarding_listener_description">用于音乐、实时事件和通知预览。通知内容仅保留在你的设备上。</string>
+    <string name="onboarding_notifications_title">Android 通知</string>
+    <string name="onboarding_notifications_description">即使不授予此权限，服务也会继续运行，但通知栏中不会显示服务通知。</string>
+    <string name="onboarding_battery_title">电池优化</string>
+    <string name="onboarding_battery_description">手机可能会为节省电量而停止后台服务。将 Capslux 排除在电池优化之外，有助于保持胶囊运行。</string>
+    <string name="onboarding_done_title">准备就绪</string>
+    <string name="onboarding_done_description">启用需要其他权限的提醒时，Capslux 会再请求相应权限。</string>
+    <string name="onboarding_progress">第 %1$d 步，共 %2$d 步</string>
+    <string name="onboarding_permissions_optional">权限将逐项请求。你可以跳过任何权限，稍后再设置。</string>
+    <string name="onboarding_permissions_location">随时可在「设置 → 权限」中查看和更改授权。</string>
+    <string name="onboarding_start">开始使用</string>
+    <string name="onboarding_granted">已授权</string>
+    <string name="onboarding_required">需要权限</string>
+    <string name="onboarding_refresh">刷新状态</string>
+    <string name="onboarding_skip">跳过</string>
+    <string name="onboarding_next">下一步</string>
+    <string name="onboarding_finish">完成</string>
+    <string name="onboarding_open_accessibility">打开无障碍设置</string>
+    <string name="onboarding_accessibility_hint">启用服务后，返回此处刷新状态。</string>
+    <string name="onboarding_open_listener">打开通知使用权设置</string>
+    <string name="onboarding_allow_notifications">允许通知</string>
+    <string name="onboarding_open_battery">打开应用列表</string>
+</resources>

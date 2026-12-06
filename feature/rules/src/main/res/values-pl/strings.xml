@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rules_screen_title">Reguły</string>
+    <string name="rules_screen_subtitle">DZIAŁANIE ZALEŻY OD SYTUACJI</string>
+    <string name="rules_screen_hint">Po przypisaniu Reguł do gestu wykonywana jest pierwsza pasująca reguła od góry. Wykonania są zapisywane w dzienniku.</string>
+    <string name="rules_empty">Nie ma jeszcze reguł. Dodaj pierwszą, np. «podczas ładowania → Latarka».</string>
+    <string name="rules_add">Dodaj regułę</string>
+    <string name="rules_editor_new_title">Nowa reguła</string>
+    <string name="rules_editor_title">Reguła</string>
+    <string name="rules_editor_subtitle">REGUŁA REAGUJE NA SYTUACJĘ</string>
+    <string name="rules_editor_name_label">Nazwa (opcjonalnie)</string>
+    <string name="rules_editor_conditions_hint">Warunki są połączone spójnikiem «i». Reguła bez warunków jest zawsze wykonywana, więc umieść ją na końcu.</string>
+    <string name="rules_editor_action_choose">Wybierz działanie</string>
+    <string name="rules_editor_action">Działanie: %1$s</string>
+    <string name="rules_editor_save">Zapisz</string>
+    <string name="rules_editor_delete">Usuń regułę</string>
+    <string name="rules_editor_remove_condition">Usuń warunek</string>
+    <string name="rules_editor_add_app">Aplikacja</string>
+    <string name="rules_editor_add_time">Czas</string>
+    <string name="rules_editor_add_state">Stan</string>
+    <string name="rules_editor_time_hint">Czas w formacie 09:00-18:00. Jeśli koniec jest wcześniejszy niż początek, reguła działa przez noc (22:00-06:00).</string>
+    <string name="rules_editor_time_start">Początek</string>
+    <string name="rules_editor_time_end">Koniec</string>
+    <string name="rules_editor_done">Gotowe</string>
+    <string name="rules_error_no_action">Wybierz działanie dla reguły.</string>
+    <string name="rules_error_no_app">Wybierz aplikację dla warunku.</string>
+    <string name="rules_error_bad_time">Czas warunku musi mieć format 09:00-18:00.</string>
+    <string name="rules_error_no_state">Wybierz stan dla warunku.</string>
+    <string name="rules_otherwise">W przeciwnym razie</string>
+    <string name="rules_otherwise_hint">Gdy żadna reguła gestu nie pasuje</string>
+    <string name="rules_use_shared">Użyj wspólnych reguł</string>
+    <string name="rules_error_need_condition">Dodaj warunek lub skonfiguruj działanie alternatywne.</string>
+</resources>

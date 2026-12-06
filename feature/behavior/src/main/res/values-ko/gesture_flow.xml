@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="behavior_flow_subtitle">더 간편하게 캡슐 제어하기</string>
+    <string name="behavior_flow_tap">탭</string>
+    <string name="behavior_flow_left">왼쪽으로 스와이프</string>
+    <string name="behavior_flow_right">오른쪽으로 스와이프</string>
+    <string name="behavior_flow_tutorial">캡슐, Halo 및 카메라는 제스처 할당을 공유합니다. 미리 볼 상태를 선택하세요. 길게 누르면 항상 알림 기록이 열립니다.</string>
+    <string name="behavior_flow_custom">사용자 지정 제스처</string>
+    <string name="behavior_flow_music">음악 제스처</string>
+    <string name="behavior_flow_music_hint">Halo가 꺼져 있고 캡슐에서 음악이 재생 중이면 스와이프로 곡을 변경합니다. 그 외에는 선택한 동작이 실행됩니다.</string>
+    <string name="behavior_flow_fallback">음악 재생 중이 아닐 때(또는 음악 제스처가 꺼져 있을 때)</string>
+    <string name="behavior_flow_dock_hint">Quick Dock의 바로가기를 선택하세요. 사용자 지정 가능한 제스처에 Quick Dock을 할당할 수 있습니다.</string>
+    <string name="behavior_flow_selected">선택됨</string>
+    <string name="behavior_gesture_triple_tap">세 번 탭</string>
+    <string name="behavior_camera_touch">카메라 터치</string>
+    <string name="behavior_camera_touch_hint">캡슐이 숨겨져 있어도 카메라 주변에서 제스처를 사용할 수 있습니다.</string>
+    <string name="behavior_history_fixed">알림 기록</string>
+    <string name="behavior_halo_swipes">Halo가 켜져 있습니다. 스와이프로 선택한 동작을 실행하고 링을 탭하여 미디어를 제어하세요.</string>
+    <string name="behavior_scene_capsule">캡슐</string>
+    <string name="behavior_scene_camera">카메라</string>
+    <string name="behavior_guide_state">1 · 카메라 상태 선택</string>
+    <string name="behavior_guide_gesture">2 · 제스처 선택</string>
+    <string name="behavior_dock_capacity">바로가기 %1$d/%2$d개</string>
+    <string name="behavior_dock_add">바로가기 추가</string>
+    <string name="behavior_short_tap">탭</string>
+    <string name="behavior_short_double">두 번 탭</string>
+    <string name="behavior_short_triple">세 번 탭</string>
+    <string name="behavior_short_hold">길게 누르기</string>
+    <string name="behavior_short_left">왼쪽</string>
+    <string name="behavior_short_right">오른쪽</string>
+    <string name="behavior_app_search">앱 검색</string>
+    <string name="behavior_apps_loading">앱 로드 중…</string>
+    <string name="behavior_apps_empty">일치하는 앱 없음</string>
+    <string name="behavior_app_window_title">앱 선택</string>
+</resources>

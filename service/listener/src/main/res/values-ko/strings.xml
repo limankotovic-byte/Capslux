@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="notification_listener_label">Capslux 미디어</string>
+    <string name="telegram_notification_title">Telegram</string>
+    <string name="telegram_notification_private">새 메시지</string>
+    <string name="ongoing_countdown_title">카운트다운</string>
+    <string name="ongoing_stopwatch_title">스톱워치</string>
+</resources>

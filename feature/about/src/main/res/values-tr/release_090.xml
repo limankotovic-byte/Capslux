@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_release_090_date">3 Aralık 2026</string>
+    <string name="about_090_languages">15 arayüz dili; ayarlarda ve kartlarda güncellenen çeviriler.</string>
+    <string name="about_090_themes">Tüm tematik ve animasyonlu temalar ile Sumi Noir, Bauhaus 1923 ve Paper Dimension sanat temaları. Animasyonlar optimize edildi.</string>
+    <string name="about_090_controls">Yenilenen hareketler ve Quick Dock, iyileştirilmiş kamera kalibrasyonu ve kompakt kapsül konumu, kaydedilebilir kalibrasyon ön ayarları.</string>
+    <string name="about_090_permissions">Uygulama simgesi seçimi, iyileştirilmiş ilk kurulum kılavuzu ve Android izin ayarlarına doğrudan erişim.</string>
+</resources>

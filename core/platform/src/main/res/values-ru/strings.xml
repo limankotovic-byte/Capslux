@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Названия оповещений: формулировки из 05 §1 (натурные дампы оригинала). -->
+<resources>
+    <string name="alerts_title_charging_started">Зарядка началась</string>
+    <string name="alerts_title_charging_stopped">Зарядка остановлена</string>
+    <string name="alerts_title_battery_full">Батарея заряжена</string>
+    <string name="alerts_title_battery_low">Низкий заряд</string>
+    <string name="alerts_title_power_save_changed">Энергосбережение</string>
+
+    <string name="alerts_title_wifi_connected">Wi-Fi подключен</string>
+    <string name="alerts_title_wifi_disconnected">Wi-Fi отключен</string>
+    <string name="alerts_title_airplane_enabled">Режим полета включен</string>
+    <string name="alerts_title_airplane_disabled">Режим полета выключен</string>
+    <string name="alerts_title_hotspot_enabled">Точка доступа включена</string>
+    <string name="alerts_title_hotspot_disabled">Точка доступа выключена</string>
+    <string name="alerts_title_vpn_connected">VPN включен</string>
+    <string name="alerts_title_vpn_disconnected">VPN выключен</string>
+    <string name="alerts_title_no_signal">Нет сигнала</string>
+
+    <string name="alerts_title_bluetooth_connected">Bluetooth подключен</string>
+    <string name="alerts_title_bluetooth_disconnected">Bluetooth отключен</string>
+    <string name="alerts_title_usb_connected">USB-устройство подключено</string>
+    <string name="alerts_title_usb_disconnected">USB-устройство отключено</string>
+    <string name="alerts_title_usb_mode_changed">Режим USB изменен</string>
+
+    <string name="alerts_title_volume_changed">Громкость изменена</string>
+    <string name="alerts_title_ringer_changed">Режим звонка изменен</string>
+    <string name="alerts_title_dnd_changed">Не беспокоить</string>
+    <string name="alerts_title_alarm_ringing">Звонит будильник</string>
+    <string name="alerts_title_flashlight_on">Фонарик включен</string>
+    <string name="alerts_title_brightness_changed">Яркость изменена</string>
+    <string name="alerts_title_rotation_locked">Блокировка поворота</string>
+
+    <string name="alerts_title_screenshot_taken">Скриншот сделан</string>
+    <string name="alerts_title_screen_recording">Запись экрана</string>
+    <string name="alerts_title_privacy_sensors">Микрофон или камера активны</string>
+    <string name="alerts_title_location_active">Геолокация активна</string>
+
+    <string name="alerts_title_app_installed">Приложение установлено</string>
+    <string name="alerts_title_app_removed">Приложение удалено</string>
+
+    <string name="alerts_title_media">Медиа</string>
+
+    <!-- Названия действий жеста: формулировки каталога (02 §5.1). -->
+    <string name="action_rules_title">Правила</string>
+    <string name="action_rules_subtitle">Разное действие по ситуации</string>
+    <string name="action_companion_swap_title">Поменять события местами</string>
+    <string name="action_companion_swap_subtitle">Смена мест с кружком</string>
+    <string name="action_widgets_title">Виджеты</string>
+    <string name="action_widgets_subtitle">Показать виджет в капсуле</string>
+    <string name="action_island_expand_title">Раскрыть капсулу</string>
+    <string name="action_island_expand_subtitle">Открыть раскрытую капсулу</string>
+    <string name="action_island_collapse_title">Свернуть капсулу</string>
+    <string name="action_island_collapse_subtitle">Вернуть капсулу к значкам</string>
+    <string name="action_none_title">Ничего</string>
+    <string name="action_none_subtitle">Игнорировать жест</string>
+    <string name="action_media_toggle_title">Пауза и воспроизведение</string>
+    <string name="action_media_toggle_subtitle">Остановить или продолжить</string>
+    <string name="action_media_next_title">Следующий трек</string>
+    <string name="action_media_next_subtitle">Перейти к следующему в очереди</string>
+    <string name="action_media_previous_title">Предыдущий трек</string>
+    <string name="action_media_previous_subtitle">Вернуться к прошлому треку</string>
+    <string name="action_media_seek_forward_title">Перемотка вперёд</string>
+    <string name="action_media_seek_forward_subtitle">Промотать трек вперёд</string>
+    <string name="action_media_seek_back_title">Перемотка назад</string>
+    <string name="action_media_seek_back_subtitle">Промотать трек назад</string>
+    <string name="action_volume_up_title">Громче</string>
+    <string name="action_volume_up_subtitle">Поднять громкость на шаг</string>
+    <string name="action_volume_down_title">Тише</string>
+    <string name="action_volume_down_subtitle">Снизить громкость на шаг</string>
+    <string name="action_volume_mute_title">Выключить звук</string>
+    <string name="action_volume_mute_subtitle">Тишина до повторного жеста</string>
+    <string name="action_open_app_title">Открыть приложение</string>
+    <string name="action_open_app_subtitle">Запустить выбранное приложение</string>
+    <string name="action_app_shortcut_title">Ярлык приложения</string>
+    <string name="action_app_shortcut_subtitle">Открыть ярлык из списка</string>
+    <string name="action_search_title">Поиск</string>
+    <string name="action_search_subtitle">Поиск в раскрытой карточке</string>
+    <string name="action_nav_back_title">Назад</string>
+    <string name="action_nav_back_subtitle">Системное действие «назад»</string>
+    <string name="action_nav_home_title">Домой</string>
+    <string name="action_nav_home_subtitle">Вернуться на главный экран</string>
+    <string name="action_nav_recents_title">Недавние</string>
+    <string name="action_nav_recents_subtitle">Список недавних приложений</string>
+    <string name="action_nav_shade_title">Шторка уведомлений</string>
+    <string name="action_nav_shade_subtitle">Опустить панель уведомлений</string>
+    <string name="action_nav_quick_settings_title">Быстрые настройки</string>
+    <string name="action_nav_quick_settings_subtitle">Открыть панель быстрых настроек</string>
+    <string name="action_lock_screen_title">Заблокировать экран</string>
+    <string name="action_lock_screen_subtitle">Погасить экран и заблокировать</string>
+    <string name="action_screenshot_title">Скриншот</string>
+    <string name="action_screenshot_subtitle">Снимок текущего экрана</string>
+    <string name="action_torch_title">Фонарик</string>
+    <string name="action_torch_subtitle">Включить или выключить вспышку</string>
+    <string name="action_wifi_title">Wi-Fi</string>
+    <string name="action_wifi_subtitle">Включить или выключить Wi-Fi</string>
+    <string name="action_bluetooth_title">Bluetooth</string>
+    <string name="action_bluetooth_subtitle">Включить или выключить Bluetooth</string>
+    <string name="action_settings_title">Настройки</string>
+    <string name="action_settings_subtitle">Открыть настройки kapslux</string>
+
+    <!-- Состояния устройства: формулировки каталога условий правила (05 §4.1). -->
+    <string name="rule_state_charging_title">Идёт зарядка</string>
+    <string name="rule_state_charging_subtitle">Устройство подключено к питанию</string>
+    <string name="rule_state_power_save_title">Энергосбережение</string>
+    <string name="rule_state_power_save_subtitle">Включён режим экономии заряда</string>
+    <string name="rule_state_silent_title">Без звука или вибрация</string>
+    <string name="rule_state_silent_subtitle">Режим звонка не «обычный»</string>
+    <string name="rule_state_screen_off_title">Экран погашен</string>
+    <string name="rule_state_screen_off_subtitle">Телефон в кармане или на столе</string>
+    <string name="rule_state_headphones_title">Наушники подключены</string>
+    <string name="rule_state_headphones_subtitle">Проводные или Bluetooth</string>
+    <string name="rule_state_battery_low_title">Низкий заряд</string>
+    <string name="rule_state_battery_low_subtitle">Батарея разряжена ниже четверти</string>
+
+    <!-- Формулировки правил (02 §5.1): «Всегда», «Если ... и ... → действие». -->
+    <string name="rules_text_always">Всегда</string>
+    <string name="rules_text_if">Если %1$s</string>
+    <string name="rules_text_and">" и "</string>
+    <string name="rules_text_app">приложение %1$s</string>
+    <string name="rules_text_time">время %1$s</string>
+    <string name="rules_text_rule">%1$s → %2$s</string>
+    <string name="alerts_title_nfc_enabled">NFC включён</string>
+    <string name="alerts_title_nfc_disabled">NFC выключен</string>
+    <string name="alerts_title_location_enabled">Геолокация включена</string>
+    <string name="alerts_title_location_disabled">Геолокация выключена</string>
+    <string name="alerts_title_mobile_data_enabled">Мобильные данные включены</string>
+    <string name="alerts_title_mobile_data_disabled">Мобильные данные выключены</string>
+    <string name="alerts_title_camera_active">Камера используется</string>
+    <string name="alerts_title_camera_inactive">Камера освобождена</string>
+</resources>

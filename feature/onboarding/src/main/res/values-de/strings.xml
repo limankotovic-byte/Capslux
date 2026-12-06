@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_welcome_title">Capslux auf deinem Bildschirm</string>
+    <string name="onboarding_welcome_description">Capslux zeigt Ladevorgänge, Netzwerk, Lautstärke und Medien in einer Kapsel neben der Kamera an. Du kannst jede Berechtigung überspringen.</string>
+    <string name="onboarding_accessibility_title">Bedienungshilfedienst</string>
+    <string name="onboarding_accessibility_description">Aktiviere den Bedienungshilfedienst, damit die Kapsel über anderen Apps angezeigt werden kann.</string>
+    <string name="onboarding_listener_title">Benachrichtigungszugriff</string>
+    <string name="onboarding_listener_description">Der Zugriff wird für Musik, Ereignisse und Benachrichtigungsvorschauen benötigt. Die Inhalte der Benachrichtigungen bleiben auf deinem Gerät.</string>
+    <string name="onboarding_notifications_title">Android-Benachrichtigungen</string>
+    <string name="onboarding_notifications_description">Ohne diese Berechtigung läuft der Dienst weiter, seine Benachrichtigung erscheint aber nicht in der Benachrichtigungsleiste.</string>
+    <string name="onboarding_battery_title">Akkuoptimierung</string>
+    <string name="onboarding_battery_description">Dein Smartphone kann Hintergrunddienste beenden, um den Akku zu schonen. Wenn du Capslux von der Optimierung ausnimmst, bleibt die Kapsel zuverlässiger aktiv.</string>
+    <string name="onboarding_done_title">Alles bereit</string>
+    <string name="onboarding_done_description">Capslux fragt die übrigen Berechtigungen ab, sobald du Hinweise aktivierst, die diese benötigen.</string>
+    <string name="onboarding_progress">Schritt %1$d von %2$d</string>
+    <string name="onboarding_permissions_optional">Berechtigungen werden einzeln angefragt. Du kannst jede überspringen und später erteilen.</string>
+    <string name="onboarding_permissions_location">Unter Einstellungen → Berechtigungen kannst du den Zugriff jederzeit prüfen und ändern.</string>
+    <string name="onboarding_start">Loslegen</string>
+    <string name="onboarding_granted">Erteilt</string>
+    <string name="onboarding_required">Berechtigung erforderlich</string>
+    <string name="onboarding_refresh">Status aktualisieren</string>
+    <string name="onboarding_skip">Überspringen</string>
+    <string name="onboarding_next">Weiter</string>
+    <string name="onboarding_finish">Fertig</string>
+    <string name="onboarding_open_accessibility">Bedienungshilfen öffnen</string>
+    <string name="onboarding_accessibility_hint">Kehre nach dem Aktivieren des Dienstes hierher zurück und aktualisiere den Status.</string>
+    <string name="onboarding_open_listener">Einstellungen für Benachrichtigungszugriff öffnen</string>
+    <string name="onboarding_allow_notifications">Benachrichtigungen erlauben</string>
+    <string name="onboarding_open_battery">App-Liste öffnen</string>
+</resources>

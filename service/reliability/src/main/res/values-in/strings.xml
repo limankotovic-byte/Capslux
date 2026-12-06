@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reliability_channel_name">Status kapsul</string>
+    <string name="reliability_channel_description">Notifikasi status kapsul dan pemulihan layanan</string>
+    <string name="reliability_service_title">Kapsul sedang berjalan</string>
+    <string name="reliability_service_connected">Layanan aksesibilitas terhubung</string>
+    <string name="reliability_service_disconnected">Layanan aksesibilitas nonaktif. Buka Kapslux</string>
+    <string name="reliability_alert_title">Kapsul berhenti</string>
+    <string name="reliability_alert_text">Buka Kapslux untuk menampilkan kembali kapsul</string>
+    <string name="reliability_fix_enable_island">Aktifkan kapsul di layar utama</string>
+    <string name="reliability_fix_enable_accessibility">Aktifkan layanan aksesibilitas di setelan Android</string>
+    <string name="reliability_fix_queued">Pemeriksaan dalam antrean</string>
+    <string name="reliability_fix_not_scheduled">Pemeriksaan tidak dapat dijadwalkan</string>
+    <string name="reliability_exit_unknown">Alasan tidak diketahui</string>
+    <string name="reliability_exit_exit_self">Aplikasi keluar sendiri</string>
+    <string name="reliability_exit_signaled">Dihentikan oleh sinyal sistem</string>
+    <string name="reliability_exit_low_memory">Memori tidak cukup</string>
+    <string name="reliability_exit_crash">Aplikasi mengalami crash</string>
+    <string name="reliability_exit_crash_native">Crash kode native</string>
+    <string name="reliability_exit_anr">Aplikasi tidak merespons</string>
+    <string name="reliability_exit_initialization_failure">Gagal memulai</string>
+    <string name="reliability_exit_permission_change">Izin berubah</string>
+    <string name="reliability_exit_excessive_resource_usage">Penggunaan sumber daya berlebihan</string>
+    <string name="reliability_exit_user_requested">Ditutup oleh pengguna</string>
+    <string name="reliability_exit_user_stopped">Dihentikan oleh pengguna</string>
+    <string name="reliability_exit_dependency_died">Dependensi berhenti</string>
+    <string name="reliability_exit_other">Alasan lain</string>
+    <string name="reliability_exit_freezer">Dibekukan oleh sistem</string>
+    <string name="reliability_exit_package_state_change">Status paket berubah</string>
+    <string name="reliability_exit_package_updated">Aplikasi diperbarui</string>
+    <string name="reliability_exit_unknown_code">Alasan keluar %1$d</string>
+</resources>

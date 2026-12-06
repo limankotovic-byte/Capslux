@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="support_title">支持项目</string>
+    <string name="support_subtitle">用心打造</string>
+    <string name="support_intro">Capslux 完全免费，没有广告、订阅或付费解锁功能。如果你喜欢它，欢迎以自己的方式助力项目成长。</string>
+    <string name="support_help_section">举手之劳</string>
+    <string name="support_bullet">— %1$s</string>
+    <string name="support_help_review">向朋友推荐 Capslux</string>
+    <string name="support_help_bug">帮助完善 Capslux</string>
+    <string name="support_help_translate">协助翻译</string>
+    <string name="support_help_idea">分享创意或反馈问题</string>
+    <string name="support_help_star">在 GitHub 上点亮星标</string>
+    <string name="support_hint">感谢你的陪伴，每一份支持都很珍贵。</string>
+    <string name="support_coffee">请喝杯咖啡</string>
+    <string name="support_coffee_hint">如果你想感谢开发者，可以请他喝杯咖啡。捐赠链接稍后添加。</string>
+    <string name="support_share">分享 Capslux</string>
+    <string name="support_share_text">Capslux：免费的可自定义相机胶囊与 Smart Halo。</string>
+</resources>

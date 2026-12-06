@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gold_diagnostics">自动诊断</string>
+    <string name="gold_notification_access">通知使用权：音乐和提醒</string>
+    <string name="gold_notifications">应用通知</string>
+    <string name="gold_battery">电池优化豁免</string>
+    <string name="gold_screenshots">图片访问：屏幕截图</string>
+    <string name="gold_wifi">位置权限：Wi-Fi 信息</string>
+    <string name="gold_power">省电模式</string>
+    <string name="gold_animations">系统动画</string>
+    <string name="gold_glass">系统模糊支持情况</string>
+    <string name="gold_ram">低内存设备</string>
+    <string name="gold_ok">正常</string>
+    <string name="gold_action">检查权限</string>
+    <string name="gold_limited">受限</string>
+    <string name="gold_unknown">未知</string>
+    <string name="gold_open_settings">打开设置</string>
+    <string name="gold_glass_fallback">系统模糊不可用或被拒绝时，使用光学玻璃。</string>
+    <string name="gold_power_fallback">省电模式开启时，减少持续装饰效果与系统模糊。</string>
+    <string name="gold_report_title">查看私密诊断报告</string>
+    <string name="gold_share">分享报告</string>
+    <string name="gold_report_privacy">仅包含技术状态、事件代码和日志条数。无消息、标识符或原始日志。不会自动发送。</string>
+    <string name="gold_share_failed">无法打开分享菜单。</string>
+</resources>

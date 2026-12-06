@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reliability_channel_name">Stato della capsula</string>
+    <string name="reliability_channel_description">Notifiche sullo stato della capsula e sul ripristino del servizio</string>
+    <string name="reliability_service_title">La capsula è attiva</string>
+    <string name="reliability_service_connected">Servizio di accessibilità connesso</string>
+    <string name="reliability_service_disconnected">Servizio di accessibilità disattivato. Apri Kapslux</string>
+    <string name="reliability_alert_title">La capsula si è fermata</string>
+    <string name="reliability_alert_text">Apri Kapslux per ripristinare la capsula sullo schermo</string>
+    <string name="reliability_fix_enable_island">Attiva la capsula nella schermata iniziale</string>
+    <string name="reliability_fix_enable_accessibility">Attiva il servizio di accessibilità nelle impostazioni Android</string>
+    <string name="reliability_fix_queued">Controllo in coda</string>
+    <string name="reliability_fix_not_scheduled">Impossibile pianificare il controllo</string>
+    <string name="reliability_exit_unknown">Motivo sconosciuto</string>
+    <string name="reliability_exit_exit_self">L’app si è chiusa da sola</string>
+    <string name="reliability_exit_signaled">Arrestata da un segnale di sistema</string>
+    <string name="reliability_exit_low_memory">Memoria insufficiente</string>
+    <string name="reliability_exit_crash">Arresto anomalo dell’app</string>
+    <string name="reliability_exit_crash_native">Arresto anomalo del codice nativo</string>
+    <string name="reliability_exit_anr">L’app non rispondeva</string>
+    <string name="reliability_exit_initialization_failure">Errore di avvio</string>
+    <string name="reliability_exit_permission_change">Autorizzazioni modificate</string>
+    <string name="reliability_exit_excessive_resource_usage">Uso eccessivo delle risorse</string>
+    <string name="reliability_exit_user_requested">Chiusa dall’utente</string>
+    <string name="reliability_exit_user_stopped">Arrestata dall’utente</string>
+    <string name="reliability_exit_dependency_died">Dipendenza arrestata</string>
+    <string name="reliability_exit_other">Altro motivo</string>
+    <string name="reliability_exit_freezer">Sospesa dal sistema</string>
+    <string name="reliability_exit_package_state_change">Stato del pacchetto modificato</string>
+    <string name="reliability_exit_package_updated">App aggiornata</string>
+    <string name="reliability_exit_unknown_code">Motivo di uscita %1$d</string>
+</resources>

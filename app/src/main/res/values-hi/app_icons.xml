@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_icon_title">ऐप आइकॉन</string>
+    <string name="app_icon_subtitle">होम स्क्रीन पर दिखने वाला आइकॉन चुनें</string>
+    <string name="app_icon_current">मौजूदा आइकॉन</string>
+    <string name="app_icon_default">डिफ़ॉल्ट</string>
+    <string name="app_icon_gallery">उपलब्ध आइकॉन</string>
+    <string name="app_icon_selected">✓ चुना गया</string>
+    <string name="app_icon_choose">चुनें</string>
+    <string name="app_icon_error">आइकॉन नहीं बदला जा सका। फिर कोशिश करें।</string>
+    <string name="app_icon_launcher_hint">लॉन्चर आइकॉन को बाद में अपडेट कर सकता है। ज़रूरत हो तो इसे होम स्क्रीन पर फिर जोड़ें। थीम और कैप्सूल की सेटिंग्स नहीं बदलतीं।</string>
+</resources>

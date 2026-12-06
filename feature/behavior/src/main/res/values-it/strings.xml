@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="behavior_screen_title">Comportamento</string>
+    <string name="behavior_screen_subtitle">Tocchi e gesti</string>
+    <string name="behavior_reset_gestures">Ripristina gesti</string>
+    <string name="behavior_taps_section">Tocchi e gesti</string>
+    <string name="behavior_taps_hint">Scegli cosa accade toccando la capsula contratta.</string>
+    <string name="behavior_gesture_tap">Tocco</string>
+    <string name="behavior_gesture_double_tap">Doppio tocco</string>
+    <string name="behavior_gesture_long_press">Pressione prolungata</string>
+    <string name="behavior_gesture_swipe_left">Scorri a sinistra</string>
+    <string name="behavior_gesture_swipe_right">Scorri a destra</string>
+    <string name="behavior_gesture_swipe_down">Scorri verso il basso</string>
+    <string name="behavior_action_picker_title">Scegli l’azione del gesto</string>
+    <string name="behavior_gesture_missing">Gesto non trovato</string>
+    <string name="behavior_back">Indietro</string>
+    <string name="behavior_rules_section">Regole</string>
+    <string name="behavior_rules_row_title">Regole</string>
+    <string name="behavior_rules_hint">Assegna Regole a un gesto per scegliere automaticamente un’azione in base alle tue condizioni.</string>
+    <string name="behavior_rules_empty">Nessuna regola</string>
+    <string name="behavior_rules_subtitle">%1$d regole · %2$d attive</string>
+    <string name="behavior_widget_section">Widget</string>
+    <string name="behavior_widget_section_hint">Scegli un widget per la scheda espansa.</string>
+    <string name="behavior_widget_title">Widget nella capsula</string>
+    <string name="behavior_widget_selected">Widget selezionato</string>
+    <string name="behavior_widget_not_selected">Nessun widget selezionato</string>
+    <string name="behavior_widget_screen_subtitle">MOSTRA IL WIDGET SULLA SCHEDA</string>
+    <string name="behavior_widget_screen_hint">Assegna Widget a un gesto. Il widget scelto compare sulla scheda dopo aver confermato l’autorizzazione di sistema.</string>
+    <string name="behavior_widget_current">Widget attuale</string>
+    <string name="behavior_widget_remove">Rimuovi</string>
+    <string name="behavior_widget_providers_empty">Il sistema non ha fornito widget</string>
+    <string name="behavior_widget_providers_hint">Widget installati: tocca una voce per aprire la finestra di associazione di sistema.</string>
+    <string name="behavior_widget_none">Non selezionato</string>
+    <string name="behavior_widget_unavailable">Widget non disponibile</string>
+    <string name="behavior_assign_selected">Assegna un’azione al gesto selezionato</string>
+    <string name="behavior_feedback_section">Feedback</string>
+    <string name="behavior_haptic">Feedback aptico</string>
+    <string name="behavior_haptic_hint">Breve vibrazione quando viene eseguita un’azione</string>
+    <string name="behavior_require_unlock">Richiedi sblocco</string>
+    <string name="behavior_require_unlock_hint">Non eseguire gesti quando lo schermo è bloccato</string>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_welcome_title">Capslux на вашому екрані</string>
+    <string name="onboarding_welcome_description">Capslux показує заряджання, мережу, гучність і медіа в капсулі біля камери. Будь-який дозвіл можна пропустити.</string>
+    <string name="onboarding_accessibility_title">Служба спеціальних можливостей</string>
+    <string name="onboarding_accessibility_description">Увімкніть службу спеціальних можливостей, щоб показувати капсулу поверх інших застосунків.</string>
+    <string name="onboarding_listener_title">Доступ до сповіщень</string>
+    <string name="onboarding_listener_description">Потрібен для музики, подій і попереднього перегляду сповіщень. Вміст сповіщень залишається на вашому пристрої.</string>
+    <string name="onboarding_notifications_title">Сповіщення Android</string>
+    <string name="onboarding_notifications_description">Без цього дозволу служба працює, але її сповіщення не відображається на панелі сповіщень.</string>
+    <string name="onboarding_battery_title">Оптимізація батареї</string>
+    <string name="onboarding_battery_description">Телефон може зупиняти фонові служби, щоб заощадити заряд. Вимкнення оптимізації для Capslux допомагає капсулі працювати безперервно.</string>
+    <string name="onboarding_done_title">Усе готово</string>
+    <string name="onboarding_done_description">Capslux запитає решту дозволів, коли ви ввімкнете сповіщення, для яких вони потрібні.</string>
+    <string name="onboarding_progress">Крок %1$d з %2$d</string>
+    <string name="onboarding_permissions_optional">Дозволи запитуються по черзі. Будь-який можна пропустити й налаштувати пізніше.</string>
+    <string name="onboarding_permissions_location">Переглянути й змінити доступ можна будь-коли в розділі «Налаштування → Дозволи».</string>
+    <string name="onboarding_start">Почати</string>
+    <string name="onboarding_granted">Надано</string>
+    <string name="onboarding_required">Потрібен дозвіл</string>
+    <string name="onboarding_refresh">Оновити стан</string>
+    <string name="onboarding_skip">Пропустити</string>
+    <string name="onboarding_next">Далі</string>
+    <string name="onboarding_finish">Завершити</string>
+    <string name="onboarding_open_accessibility">Відкрити налаштування спеціальних можливостей</string>
+    <string name="onboarding_accessibility_hint">Після ввімкнення служби поверніться сюди й оновіть стан.</string>
+    <string name="onboarding_open_listener">Відкрити налаштування доступу до сповіщень</string>
+    <string name="onboarding_allow_notifications">Дозволити сповіщення</string>
+    <string name="onboarding_open_battery">Відкрити список застосунків</string>
+    <string name="onboarding_recommended_access">Рекомендовано · можна пропустити</string>
+</resources>

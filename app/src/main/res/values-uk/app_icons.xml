@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_icon_title">Піктограма застосунку</string>
+    <string name="app_icon_subtitle">Виберіть піктограму для головного екрана</string>
+    <string name="app_icon_current">Поточна піктограма</string>
+    <string name="app_icon_default">Типова</string>
+    <string name="app_icon_gallery">Доступні піктограми</string>
+    <string name="app_icon_selected">✓ Вибрано</string>
+    <string name="app_icon_choose">Вибрати</string>
+    <string name="app_icon_error">Не вдалося змінити піктограму. Спробуйте ще раз.</string>
+    <string name="app_icon_launcher_hint">Лаунчер може оновити піктограму пізніше. За потреби додайте її на головний екран знову. Тема й налаштування капсули не змінюються.</string>
+</resources>

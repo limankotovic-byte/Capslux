@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_title">Kopia zapasowa</string>
+    <string name="backup_subtitle">JSON PRZEZ SAF</string>
+    <string name="backup_file_section">Plik ustawień</string>
+    <string name="backup_file_hint">Eksport zapisuje wszystkie ustawienia w kapsula-settings.json. Pełna kopia zastępuje wszystkie ustawienia, a częściowa tylko sekcje wymienione w pliku.</string>
+    <string name="backup_export">Eksportuj do pliku</string>
+    <string name="backup_import">Importuj z pliku</string>
+    <string name="backup_privacy_hint">Plik przenosisz samodzielnie: ustawienia nigdy nie są wysyłane do chmury ani na serwer.</string>
+    <string name="backup_current_section">Bieżące ustawienia</string>
+    <string name="backup_alerts_row">Włączone alerty</string>
+    <string name="backup_theme_row">Motyw</string>
+    <string name="backup_hidden_apps_row">Wykluczone aplikacje</string>
+    <string name="backup_gestures_row">Przypisane gesty</string>
+    <string name="backup_alerts_count">%1$d z %2$d</string>
+    <string name="backup_theme_value">%1$s · %2$s</string>
+    <string name="backup_mode_light">jasny</string>
+    <string name="backup_mode_dark">ciemny</string>
+    <string name="backup_mode_system">systemowy</string>
+    <string name="backup_exported">Zapisano ustawienia</string>
+    <string name="backup_imported">Przywrócono ustawienia</string>
+    <string name="backup_failed_message">Błąd: %1$s</string>
+    <string name="backup_missing_file">brak dostępu do wybranego pliku</string>
+    <string name="backup_unreadable_file">nie udało się odczytać wybranego pliku</string>
+</resources>

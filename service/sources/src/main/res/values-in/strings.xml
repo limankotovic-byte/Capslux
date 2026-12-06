@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sources_state_on">Aktif</string>
+    <string name="sources_state_off">Nonaktif</string>
+    <string name="sources_state_disconnected">Terputus</string>
+    <string name="sources_ringer_silent">Senyap</string>
+    <string name="sources_ringer_vibrate">Getar</string>
+    <string name="sources_ringer_normal">Normal</string>
+    <string name="sources_dnd_off">Nonaktif</string>
+    <string name="sources_dnd_total_silence">Senyap total</string>
+    <string name="sources_dnd_alarms_only">Hanya alarm</string>
+    <string name="sources_dnd_priority_only">Hanya prioritas</string>
+    <string name="sources_sensor_camera">Kamera</string>
+    <string name="sources_sensor_microphone">Mikrofon</string>
+    <string name="sources_usb_mode_file_transfer">Transfer file</string>
+    <string name="sources_usb_mode_photo_transfer">Transfer foto</string>
+    <string name="sources_usb_mode_tethering">Penambatan USB</string>
+    <string name="sources_usb_mode_midi">MIDI</string>
+    <string name="sources_usb_mode_accessory">Aksesori</string>
+    <string name="sources_usb_mode_audio_source">Sumber audio</string>
+    <string name="sources_usb_mode_network">Jaringan</string>
+</resources>

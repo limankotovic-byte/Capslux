@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transfer_sending">Enviando arquivos</string>
+    <string name="transfer_receiving">Baixando</string>
+    <string name="transfer_bluetooth">Transferência via Bluetooth</string>
+    <string name="transfer_kde_to_pc">Enviando para KDE Connect</string>
+    <string name="transfer_kde_from_pc">Recebendo de KDE Connect</string>
+    <string name="transfer_percent">%1$d%%</string>
+    <string name="transfer_amount">%1$s de %2$s</string>
+    <string name="transfer_source_kde">KDE Connect</string>
+    <string name="transfer_source_app">Notificação de app</string>
+    <string name="transfer_size_kb">%1$s KB</string>
+    <string name="transfer_size_mb">%1$s MB</string>
+    <string name="transfer_size_gb">%1$s GB</string>
+    <string name="transfer_speed_kb">%1$s KB/s</string>
+    <string name="transfer_speed_mb">%1$s MB/s</string>
+    <string name="transfer_speed_gb">%1$s GB/s</string>
+    <string name="store_downloading">Baixando app</string>
+    <string name="store_installed">Instalado</string>
+    <string name="store_updated">Atualizado</string>
+    <string name="transfer_download_completed">Download concluído</string>
+</resources>

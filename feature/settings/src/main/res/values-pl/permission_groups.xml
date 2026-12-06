@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_permission_group_core">Niezbędne</string>
+    <string name="settings_permission_group_core_hint">Wymagane tylko do wyświetlania wyspy nad innymi aplikacjami.</string>
+    <string name="settings_permission_group_recommended">Zalecane</string>
+    <string name="settings_permission_group_recommended_hint">Do muzyki, powiadomień na żywo i niezawodnego działania w tle. Możesz je pominąć.</string>
+    <string name="settings_permission_group_optional">Funkcje opcjonalne</string>
+    <string name="settings_permission_group_optional_hint">Włącz tylko wybrane funkcje. Wyspa działa również bez tych uprawnień.</string>
+    <string name="settings_permission_recommended_status">Zalecane · nieprzyznane</string>
+    <string name="settings_permission_optional_status">Opcjonalne · nieprzyznane</string>
+</resources>

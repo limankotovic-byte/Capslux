@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_action_open">열기</string>
+    <string name="core_back">뒤로</string>
+    <string name="core_reset">초기화</string>
+    <string name="core_support_project">프로젝트 후원</string>
+    <string name="core_action_decrease">줄이기</string>
+    <string name="core_action_increase">늘리기</string>
+    <string name="core_center_button">가운데</string>
+    <string name="core_center_island">캡슐을 가운데로</string>
+    <string name="core_shift_up">캡슐을 위로 이동</string>
+    <string name="core_shift_left">캡슐을 왼쪽으로 이동</string>
+    <string name="core_shift_right">캡슐을 오른쪽으로 이동</string>
+    <string name="core_shift_down">캡슐을 아래로 이동</string>
+    <string name="core_percent_value">%1$d %%</string>
+    <string name="core_sample_charging_title">충전 시작</string>
+    <string name="core_sample_battery_value">배터리 %1$s</string>
+    <string name="core_sample_volume_title">볼륨</string>
+    <string name="core_section_background">배경</string>
+    <string name="core_bg_opacity">배경 불투명도</string>
+    <string name="core_corner_radius">모서리 반경</string>
+    <string name="core_shadow_intensity">그림자 강도</string>
+    <string name="core_section_outline">테두리</string>
+    <string name="core_outline_width">테두리 두께</string>
+    <string name="core_outline_opacity">테두리 불투명도</string>
+    <string name="core_icon_variant_description">아이콘 유형 %1$d</string>
+    <string name="core_add_icon">아이콘 추가</string>
+    <string name="core_fix">수정</string>
+    <string name="core_selected">선택됨</string>
+    <string name="core_shortcut_title">바로가기: %1$s</string>
+    <string name="core_shortcut_which_app">바로가기 앱 선택</string>
+    <string name="core_open_which_app">열 앱 선택</string>
+    <string name="core_no_apps_with_shortcuts">홈 화면 바로가기가 있는 앱을 찾지 못했습니다.</string>
+    <string name="core_no_shortcuts">이 앱에는 바로가기가 없습니다. 다른 앱을 선택하거나 일반 열기 동작을 사용하세요.</string>
+    <string name="core_search_apps">앱 검색…</string>
+    <string name="core_search_actions">동작 검색…</string>
+    <string name="core_search_nothing_found">검색 결과가 없습니다. 다른 단어를 입력해 보세요.</string>
+    <string name="core_search_nothing_found_category">검색 결과가 없습니다. 다른 단어나 카테고리를 선택하세요.</string>
+    <string name="core_category_island">캡슐</string>
+    <string name="core_category_media">미디어</string>
+    <string name="core_category_apps">앱</string>
+    <string name="core_back_to_actions">동작 목록으로 돌아가기</string>
+    <string name="core_a11y_preview_collapsed">캡슐 미리보기: 접힘</string>
+    <string name="core_a11y_preview_expanded">캡슐 미리보기: 펼쳐짐</string>
+    <string name="core_a11y_accent">강조색 %2$d개 중 %1$d번</string>
+    <string name="core_a11y_expanded">펼쳐짐</string>
+    <string name="core_a11y_collapsed">접힘</string>
+    <string name="core_category_shortcuts">바로가기</string>
+    <string name="core_category_navigation">내비게이션</string>
+    <string name="core_category_system">시스템</string>
+    <string name="core_category_controls">제어</string>
+    <plurals name="core_unexpected_close_count">
+        <item quantity="other">지난 24시간 동안 %1$d회 예기치 않게 종료됨</item>
+    </plurals>
+</resources>

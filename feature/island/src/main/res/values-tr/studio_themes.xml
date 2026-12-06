@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="studio_bordeaux_porcelain_hint">Vişne porseleni ve bakır</string>
+    <string name="studio_polar_reef_hint">Buz mavisi resif ve nane yeşili akıntılar</string>
+    <string name="studio_prism_overdrive_hint">Dört renkli spektral cam</string>
+    <string name="studio_matcha_atelier_hint">Doğal mat kil ve çay yeşilleri</string>
+    <string name="studio_scarlet_alloy_hint">Fırçalanmış alaşım ve kızıl denetimler</string>
+    <string name="studio_opal_aura_hint">Renkli cam üzerinde inci ışıltısı</string>
+    <string name="studio_amber_terminal_hint">Kehribar göstergeler ve teknik ızgara</string>
+    <string name="studio_paper_circuit_hint">Editoryal kâğıt ve siyah mürekkep</string>
+    <string name="studio_kintsugi_hint">Altın dikişli seramik sır</string>
+    <string name="studio_mochi_clay_hint">Yumuşak pastel biçimlendirilmiş kil</string>
+    <string name="studio_pop_fiction_hint">Çizgi roman panelleri ve tram noktaları</string>
+    <string name="studio_thermal_flux_hint">Isı haritaları ve akışkan konturlar</string>
+    <string name="studio_copper_relic_hint">Patinalı bakır ve mekanik kenarlar</string>
+    <string name="studio_holographic_chrome_hint">Yansıtıcı krom ve spektral yüzeyler</string>
+    <string name="studio_cathedral_glass_hint">Metal dikişlerle ayrılmış renkli cam</string>
+    <string name="studio_bioluminescence_hint">Canlı ışık ve organik iplikler</string>
+    <string name="studio_lava_lounge_hint">Sıcak akışkan biçimler ve retro renk blokları</string>
+    <string name="studio_midnight_bloom_hint">Kadifemsi gece yaprakları ve ince damarlar</string>
+    <string name="studio_collections_title">Koleksiyonlar</string>
+    <string name="studio_collection_standard">Standart</string>
+    <string name="studio_collection_premium">Premium</string>
+    <string name="studio_collection_art_house">Sanat</string>
+    <string name="studio_collection_unusual">Sıra dışı</string>
+    <string name="studio_collection_standard_subtitle">Günlük vazgeçilmezler</string>
+    <string name="studio_collection_premium_subtitle">Malzemeler ve ışık</string>
+    <string name="studio_collection_art_house_subtitle">Sanatsal sürümler</string>
+    <string name="studio_collection_unusual_subtitle">Beklenmedik renkler</string>
+    <string name="studio_collection_count">Temalar: %1$d</string>
+    <string name="studio_sakura_reverie_hint">Açan sakura, yıldız ışığı ve inci cam</string>
+    <string name="studio_collection_thematic">Tematik</string>
+    <string name="studio_collection_thematic_subtitle">Özgün dünyalar</string>
+    <string name="studio_scene_motion">Canlı sanat</string>
+    <string name="studio_scene_static">Sabit</string>
+    <string name="studio_scene_eco">Tasarruflu</string>
+    <string name="studio_scene_full">Tam</string>
+    <string name="studio_midnight_snowfall_hint">Altın ay, şenlik ışıkları ve dokunuşa tepki veren biriken kar</string>
+    <string name="studio_rain_veil_hint">Yağmurlu şehir, ıslak cam, kayan damlalar ve sıvı kabarcık denetimleri</string>
+</resources>

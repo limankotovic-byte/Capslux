@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="island_position_defaults">Rétablir les valeurs par défaut</string>
+    <string name="island_position_preset_title">Préréglage de calibrage</string>
+    <string name="island_position_preset_hint">Enregistrez l’alignement de la caméra et la taille de la capsule. Le préréglage est inclus dans les sauvegardes des paramètres.</string>
+    <string name="island_position_preset_saved">Préréglage enregistré. Le rétablissement des valeurs par défaut le conserve.</string>
+    <string name="island_position_preset_save">Enregistrer le préréglage</string>
+    <string name="island_position_preset_update">Mettre à jour le préréglage</string>
+    <string name="island_position_preset_restore">Appliquer le préréglage enregistré</string>
+    <string name="island_position_preset_delete">Supprimer le préréglage</string>
+</resources>

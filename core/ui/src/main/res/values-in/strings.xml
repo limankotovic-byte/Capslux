@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_action_open">Buka</string>
+    <string name="core_back">Kembali</string>
+    <string name="core_reset">Reset</string>
+    <string name="core_support_project">Dukung proyek</string>
+    <string name="core_action_decrease">Kurangi</string>
+    <string name="core_action_increase">Tambah</string>
+    <string name="core_center_button">Tengahkan</string>
+    <string name="core_center_island">Tengahkan kapsul</string>
+    <string name="core_shift_up">Geser kapsul ke atas</string>
+    <string name="core_shift_left">Geser kapsul ke kiri</string>
+    <string name="core_shift_right">Geser kapsul ke kanan</string>
+    <string name="core_shift_down">Geser kapsul ke bawah</string>
+    <string name="core_percent_value">%1$d %%</string>
+    <string name="core_sample_charging_title">Pengisian daya dimulai</string>
+    <string name="core_sample_battery_value">Baterai %1$s</string>
+    <string name="core_sample_volume_title">Volume</string>
+    <string name="core_section_background">Latar belakang</string>
+    <string name="core_bg_opacity">Opasitas latar belakang</string>
+    <string name="core_corner_radius">Radius sudut</string>
+    <string name="core_shadow_intensity">Intensitas bayangan</string>
+    <string name="core_section_outline">Garis tepi</string>
+    <string name="core_outline_width">Lebar garis tepi</string>
+    <string name="core_outline_opacity">Opasitas garis tepi</string>
+    <string name="core_icon_variant_description">Varian ikon %1$d</string>
+    <string name="core_add_icon">Tambah ikon</string>
+    <string name="core_fix">Perbaiki</string>
+    <string name="core_selected">dipilih</string>
+    <string name="core_shortcut_title">Pintasan: %1$s</string>
+    <string name="core_shortcut_which_app">Pilih aplikasi untuk pintasan</string>
+    <string name="core_open_which_app">Pilih aplikasi yang akan dibuka</string>
+    <string name="core_no_apps_with_shortcuts">Tidak ada aplikasi dengan pintasan layar utama yang ditemukan.</string>
+    <string name="core_no_shortcuts">Aplikasi ini tidak memiliki pintasan. Pilih aplikasi lain atau tindakan buka biasa.</string>
+    <string name="core_search_apps">Cari aplikasi…</string>
+    <string name="core_search_actions">Cari tindakan…</string>
+    <string name="core_search_nothing_found">Tidak ada hasil. Coba kata lain.</string>
+    <string name="core_search_nothing_found_category">Tidak ada hasil. Coba kata atau kategori lain.</string>
+    <string name="core_category_island">Kapsul</string>
+    <string name="core_category_media">Media</string>
+    <string name="core_category_apps">Aplikasi</string>
+    <string name="core_back_to_actions">Kembali ke tindakan</string>
+    <string name="core_a11y_preview_collapsed">Pratinjau kapsul: diciutkan</string>
+    <string name="core_a11y_preview_expanded">Pratinjau kapsul: diperluas</string>
+    <string name="core_a11y_accent">Warna aksen %1$d dari %2$d</string>
+    <string name="core_a11y_expanded">Diperluas</string>
+    <string name="core_a11y_collapsed">Diciutkan</string>
+    <string name="core_category_shortcuts">Pintasan</string>
+    <string name="core_category_navigation">Navigasi</string>
+    <string name="core_category_system">Sistem</string>
+    <string name="core_category_controls">Kontrol</string>
+    <plurals name="core_unexpected_close_count">
+        <item quantity="other">Berhenti secara tak terduga %1$d kali dalam 24 jam terakhir</item>
+    </plurals>
+</resources>

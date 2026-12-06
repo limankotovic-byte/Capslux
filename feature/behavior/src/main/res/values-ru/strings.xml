@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="behavior_screen_title">Поведение</string>
+    <string name="behavior_screen_subtitle">Касания и жесты</string>
+    <string name="behavior_reset_gestures">Сбросить жесты</string>
+    <string name="behavior_taps_section">Касания и жесты</string>
+    <string name="behavior_taps_hint">Настройте действия при касаниях свёрнутой капсулы.</string>
+
+    <string name="behavior_gesture_tap">Касание</string>
+    <string name="behavior_gesture_double_tap">Двойное касание</string>
+    <string name="behavior_gesture_long_press">Долгое нажатие</string>
+    <string name="behavior_gesture_swipe_left">Смахивание влево</string>
+    <string name="behavior_gesture_swipe_right">Смахивание вправо</string>
+    <string name="behavior_gesture_swipe_down">Смахивание вниз</string>
+
+    <string name="behavior_action_picker_title">Выберите, что делает жест</string>
+    <string name="behavior_gesture_missing">Жест не найден</string>
+    <string name="behavior_back">Назад</string>
+
+    <string name="behavior_rules_section">Правила</string>
+    <string name="behavior_rules_row_title">Правила</string>
+    <string name="behavior_rules_hint">Назначьте жесту действие «Правила», чтобы оно выбиралось автоматически по заданным условиям.</string>
+    <string name="behavior_rules_empty">Правил нет</string>
+    <string name="behavior_rules_subtitle">%1$d правил(а) · включено %2$d</string>
+
+    <string name="behavior_widget_section">Виджет</string>
+    <string name="behavior_widget_section_hint">Выберите виджет для раскрытой карточки.</string>
+    <string name="behavior_widget_title">Виджет в капсуле</string>
+    <string name="behavior_widget_selected">Виджет выбран</string>
+    <string name="behavior_widget_not_selected">Виджет не выбран</string>
+
+    <string name="behavior_widget_screen_subtitle">ПОКАЗЫВАТЬ ВИДЖЕТ НА КАРТОЧКЕ</string>
+    <string name="behavior_widget_screen_hint">Назначьте жесту действие «Виджеты». Выбранный виджет появится в карточке после подтверждения системного разрешения.</string>
+    <string name="behavior_widget_current">Текущий виджет</string>
+    <string name="behavior_widget_remove">Убрать</string>
+    <string name="behavior_widget_providers_empty">Система не отдала ни одного виджета</string>
+    <string name="behavior_widget_providers_hint">Установленные виджеты: тап по строке открывает системный диалог привязки.</string>
+    <string name="behavior_widget_none">Не выбран</string>
+    <string name="behavior_widget_unavailable">Виджет недоступен</string>
+    <string name="behavior_assign_selected">Назначить действие для выбранного жеста</string>
+    <string name="behavior_feedback_section">Ощущения</string>
+    <string name="behavior_haptic">Вибрация при жесте</string>
+    <string name="behavior_haptic_hint">Короткий тактильный отклик при действии</string>
+    <string name="behavior_require_unlock">Требовать разблокировку</string>
+    <string name="behavior_require_unlock_hint">Не выполнять жесты на экране блокировки</string>
+    <string name="behavior_flow_subtitle">Управляйте капсулой легко</string>
+    <string name="behavior_flow_tap">Касание</string>
+    <string name="behavior_flow_left">Влево</string>
+    <string name="behavior_flow_right">Вправо</string>
+    <string name="behavior_flow_tutorial">Капсула, Halo и камера используют общие настройки жестов. Выберите состояние для демонстрации. Удержание открывает историю уведомлений.</string>
+    <string name="behavior_flow_custom">Свои жесты</string>
+    <string name="behavior_flow_music">Музыкальные жесты</string>
+    <string name="behavior_flow_music_hint">Без Halo свайпы переключают треки, пока музыка играет в капсуле. В остальных случаях выполняются выбранные действия.</string>
+    <string name="behavior_flow_fallback">Вне музыки или при выключенных музыкальных жестах</string>
+    <string name="behavior_flow_dock_hint">Настройте быстрые действия и назначьте Quick Dock на любой настраиваемый жест.</string>
+    <string name="behavior_flow_selected">Выбрано</string>
+    <string name="behavior_gesture_triple_tap">Тройное касание</string>
+    <string name="behavior_camera_touch">Активная область камеры</string>
+    <string name="behavior_camera_touch_hint">Жесты вокруг камеры работают даже при скрытой капсуле.</string>
+    <string name="behavior_history_fixed">История уведомлений</string>
+    <string name="behavior_halo_swipes">Halo включён: свайпы выполняют выбранные действия. Для управления музыкой коснитесь кольца.</string>
+    <string name="behavior_scene_capsule">Капсула</string>
+    <string name="behavior_scene_camera">Камера</string>
+    <string name="behavior_guide_state">1 · Состояние камеры</string>
+    <string name="behavior_guide_gesture">2 · Выберите жест</string>
+    <string name="behavior_dock_capacity">Заполнено %1$d из %2$d</string>
+    <string name="behavior_dock_add">Добавить</string>
+    <string name="behavior_short_tap">Тап</string>
+    <string name="behavior_short_double">2 тапа</string>
+    <string name="behavior_short_triple">3 тапа</string>
+    <string name="behavior_short_hold">Удержание</string>
+    <string name="behavior_short_left">Влево</string>
+    <string name="behavior_short_right">Вправо</string>
+    <string name="behavior_app_search">Поиск приложения</string>
+    <string name="behavior_apps_loading">Загрузка приложений…</string>
+    <string name="behavior_apps_empty">Приложения не найдены</string>
+    <string name="behavior_app_window_title">Выберите приложение</string>
+</resources>

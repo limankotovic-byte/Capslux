@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_running_notification_title">Notifica di attività</string>
+    <string name="settings_running_notification_hint">Disattiva questa categoria nelle impostazioni Android per nascondere lo stato permanente. La capsula e gli avvisi di ripristino restano attivi.</string>
+</resources>

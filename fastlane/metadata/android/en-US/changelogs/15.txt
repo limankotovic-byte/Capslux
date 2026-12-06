@@ -1,0 +1,1 @@
+First public edition: all themed and animated themes, optimized animations, improved camera calibration, selectable app icons, Quick Dock, 15 languages, direct Android permission shortcuts, optional update intervals and previewable diagnostics.

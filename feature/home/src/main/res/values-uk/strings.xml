@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_status_disabled">Вимкнено</string>
+    <string name="home_status_permission_needed">Потрібен дозвіл</string>
+    <string name="home_status_active">Активна</string>
+    <string name="home_preview_expanded">Картку розгорнуто</string>
+    <string name="home_preview_collapsed_hint">Торкніться попереднього перегляду, щоб розгорнути</string>
+    <string name="home_alerts_section">Сповіщення</string>
+    <string name="home_alerts_hint">Виберіть подію, щоб налаштувати її вигляд і тривалість показу.</string>
+    <string name="home_alerts_enabled_count">Увімкнено сповіщень: %1$d з %2$d</string>
+    <string name="home_alerts_no_limit">Усі типи сповіщень доступні безкоштовно.</string>
+    <string name="home_service_warning">Увімкніть службу спеціальних можливостей, щоб показувати капсулу.</string>
+    <string name="home_accessibility_banner">Увімкніть службу спеціальних можливостей, щоб користуватися капсулою.</string>
+    <string name="home_enable_service">Увімкнути</string>
+    <string name="home_media_subtitle">Обкладинка, назва, перебіг і керування відтворенням</string>
+    <string name="home_group_battery">Батарея й живлення</string>
+    <string name="home_group_network">Мережа й сигнал</string>
+    <string name="home_group_bluetooth_usb">Bluetooth та USB</string>
+    <string name="home_group_sound_screen">Звук і дисплей</string>
+    <string name="home_group_privacy">Конфіденційність</string>
+    <string name="home_group_apps">Застосунки</string>
+    <string name="home_group_media">Медіа й музика</string>
+    <string name="home_back">Назад</string>
+    <string name="home_ongoing_title">Поточні події</string>
+    <string name="home_ongoing_description">Навігація, виклики й таймери залишаються в капсулі, доки активні їхні сповіщення.</string>
+    <string name="home_ongoing_enabled">Показувати поточні події</string>
+    <string name="home_ongoing_sample_title">Маршрут триває</string>
+    <string name="home_ongoing_sample_detail">Наступний поворот через 400 м</string>
+    <string name="home_ongoing_customize">Налаштувати поточні події</string>
+    <string name="home_ongoing_close">Приховати категорії</string>
+    <string name="home_ongoing_navigation">Навігація</string>
+    <string name="home_ongoing_calls">Активні виклики</string>
+    <string name="home_ongoing_timers">Таймери й секундоміри</string>
+    <string name="home_ongoing_other">Інші постійні сповіщення</string>
+    <string name="home_ongoing_other_hint">Необов’язково. Можуть також з’являтися системні й фонові завдання.</string>
+    <string name="home_ongoing_transfer_hint">Передавання файлів і музика й надалі використовують спеціальні інтеграції Halo та медіа.</string>
+    <string name="home_ongoing_running">Зараз: %1$s</string>
+    <string name="home_ongoing_idle">Немає активних поточних подій. Нижче показано демонстрацію.</string>
+    <string name="home_ongoing_collapsed">Згорнута</string>
+    <string name="home_ongoing_expanded">Розгорнута</string>
+    <string name="home_ongoing_accent">Акцент поточної картки</string>
+    <string name="home_ongoing_accent_theme">Тема</string>
+    <string name="home_ongoing_accent_blue">Синій</string>
+    <string name="home_ongoing_accent_violet">Фіолетовий</string>
+    <string name="home_ongoing_accent_mint">М’ятний</string>
+</resources>

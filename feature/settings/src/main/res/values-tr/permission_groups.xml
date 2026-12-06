@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_permission_group_core">Temel</string>
+    <string name="settings_permission_group_core_hint">Yalnızca adayı diğer uygulamaların üzerinde göstermek için gereklidir.</string>
+    <string name="settings_permission_group_recommended">Önerilen</string>
+    <string name="settings_permission_group_recommended_hint">Müzik, canlı bildirimler ve güvenilir arka plan çalışması için. Bunları atlayabilirsiniz.</string>
+    <string name="settings_permission_group_optional">İsteğe bağlı özellikler</string>
+    <string name="settings_permission_group_optional_hint">Yalnızca istediğiniz özellikleri etkinleştirin. Ada bu izinler olmadan da çalışır.</string>
+    <string name="settings_permission_recommended_status">Önerilen · verilmedi</string>
+    <string name="settings_permission_optional_status">İsteğe bağlı · verilmedi</string>
+</resources>

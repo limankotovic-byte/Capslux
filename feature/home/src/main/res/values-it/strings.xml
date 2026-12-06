@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_status_disabled">Disattivata</string>
+    <string name="home_status_permission_needed">Autorizzazione necessaria</string>
+    <string name="home_status_active">Attiva</string>
+    <string name="home_preview_expanded">Scheda espansa</string>
+    <string name="home_preview_collapsed_hint">Tocca l’anteprima per espandere</string>
+    <string name="home_alerts_section">Avvisi</string>
+    <string name="home_alerts_hint">Scegli un evento per personalizzarne aspetto e durata di visualizzazione.</string>
+    <string name="home_alerts_enabled_count">Avvisi attivi: %1$d di %2$d</string>
+    <string name="home_alerts_no_limit">Tutti i tipi di avviso sono disponibili gratuitamente.</string>
+    <string name="home_service_warning">Attiva il servizio di accessibilità per mostrare la capsula.</string>
+    <string name="home_accessibility_banner">Attiva il servizio di accessibilità per usare la capsula.</string>
+    <string name="home_enable_service">Attiva</string>
+    <string name="home_media_subtitle">Copertina, titolo, avanzamento e controlli di riproduzione</string>
+    <string name="home_group_battery">Batteria e alimentazione</string>
+    <string name="home_group_network">Rete e segnale</string>
+    <string name="home_group_bluetooth_usb">Bluetooth e USB</string>
+    <string name="home_group_sound_screen">Audio e schermo</string>
+    <string name="home_group_privacy">Privacy</string>
+    <string name="home_group_apps">App</string>
+    <string name="home_group_media">Media e musica</string>
+    <string name="home_back">Indietro</string>
+    <string name="home_ongoing_title">Attività in tempo reale</string>
+    <string name="home_ongoing_description">Navigazione, chiamate e timer rimangono nella capsula finché le relative notifiche sono attive.</string>
+    <string name="home_ongoing_enabled">Mostra attività in tempo reale</string>
+    <string name="home_ongoing_sample_title">Percorso in corso</string>
+    <string name="home_ongoing_sample_detail">Prossima svolta tra 400 m</string>
+    <string name="home_ongoing_customize">Personalizza eventi in tempo reale</string>
+    <string name="home_ongoing_close">Nascondi categorie</string>
+    <string name="home_ongoing_navigation">Navigazione</string>
+    <string name="home_ongoing_calls">Chiamate in corso</string>
+    <string name="home_ongoing_timers">Timer e cronometri</string>
+    <string name="home_ongoing_other">Altre notifiche persistenti</string>
+    <string name="home_ongoing_other_hint">Facoltativo. Possono comparire anche attività di sistema e in background.</string>
+    <string name="home_ongoing_transfer_hint">I trasferimenti di file e la musica continuano a usare le integrazioni dedicate di Halo e dei media.</string>
+    <string name="home_ongoing_running">Ora: %1$s</string>
+    <string name="home_ongoing_idle">Nessun evento in tempo reale attivo. L’anteprima qui sotto è una demo.</string>
+    <string name="home_ongoing_collapsed">Contratta</string>
+    <string name="home_ongoing_expanded">Espansa</string>
+    <string name="home_ongoing_accent">Accento della scheda in tempo reale</string>
+    <string name="home_ongoing_accent_theme">Tema</string>
+    <string name="home_ongoing_accent_blue">Blu</string>
+    <string name="home_ongoing_accent_violet">Viola</string>
+    <string name="home_ongoing_accent_mint">Menta</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="island_position_waterdrop">Wcięcie w kształcie kropli (środek)</string>
+    <string name="island_position_waterdrop_hint">Stały środek, przy krawędzi ekranu. Wyspa rozwija się symetrycznie, a Halo używa konturu V.</string>
+    <string name="halo_waterdrop_auto">Kontur V jest wybierany automatycznie dla wcięcia w kształcie kropli. Przejścia okrągłe pozostają zapisane dla aparatu w otworze.</string>
+</resources>

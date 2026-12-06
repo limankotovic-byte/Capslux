@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Значения оповещений острова (05 §1): то, что капсула показывает под названием. -->
+<resources>
+    <string name="sources_state_on">Вкл.</string>
+    <string name="sources_state_off">Выкл.</string>
+    <string name="sources_state_disconnected">Не подключено</string>
+
+    <string name="sources_ringer_silent">Без звука</string>
+    <string name="sources_ringer_vibrate">Вибрация</string>
+    <string name="sources_ringer_normal">Обычный</string>
+
+    <string name="sources_dnd_off">Выключено</string>
+    <string name="sources_dnd_total_silence">Полная тишина</string>
+    <string name="sources_dnd_alarms_only">Только будильники</string>
+    <string name="sources_dnd_priority_only">Только приоритетные</string>
+
+    <string name="sources_sensor_camera">Камера</string>
+    <string name="sources_sensor_microphone">Микрофон</string>
+
+    <string name="sources_usb_mode_file_transfer">Передача файлов</string>
+    <string name="sources_usb_mode_photo_transfer">Передача фото</string>
+    <string name="sources_usb_mode_tethering">USB-модем</string>
+    <string name="sources_usb_mode_midi">MIDI</string>
+    <string name="sources_usb_mode_accessory">Аксессуар</string>
+    <string name="sources_usb_mode_audio_source">Источник звука</string>
+    <string name="sources_usb_mode_network">Сеть</string>
+</resources>

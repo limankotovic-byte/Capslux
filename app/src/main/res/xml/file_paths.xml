@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Путь для APK обновления (P-9): файл кладём в cache/updates и отдаём установщику. -->
+<paths>
+    <cache-path
+        name="updates"
+        path="updates/" />
+</paths>

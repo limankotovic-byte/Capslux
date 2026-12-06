@@ -1,0 +1,37 @@
+# detekt: расширяем дефолт (buildUponDefaultConfig = true в build-logic).
+# Стиль: 4 пробела, max line 120 (11 §5).
+
+build:
+  maxIssues: 0
+
+complexity:
+  CyclomaticComplexMethod:
+    # Экраны и панели Compose — декларативный список секций и ветвей по теме.
+    # Сложность здесь растёт от количества вариантов интерфейса, а не от логики:
+    # вынести её в отдельную функцию значит разорвать разметку на несвязные куски.
+    ignoreAnnotated:
+      - Composable
+  LongParameterList:
+    # Модели настроек (KapsulaSettings и co.) сознательно содержательные data-классы.
+    active: false
+  LongMethod:
+    # Экраны Compose — это декларативный список строк и секций: длина функции
+    # определяется количеством элементов интерфейса, а не ветвлением логики.
+    # Логика из длинных функций всё равно выносится, но порог для @Composable не применяем.
+    ignoreAnnotated:
+      - Composable
+
+style:
+  MaxLineLength:
+    maxLineLength: 120
+  MagicNumber:
+    # Hex-цвета и токены дизайн-системы — осмысленные константы по своей природе.
+    ignorePropertyDeclaration: true
+    ignoreAnnotated:
+      - Composable
+
+naming:
+  FunctionNaming:
+    # Composable-функции именуются в PascalCase по правилам Compose.
+    ignoreAnnotated:
+      - Composable

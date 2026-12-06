@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="island_position_waterdrop">물방울 노치(가운데)</string>
+    <string name="island_position_waterdrop_hint">화면 상단 중앙에 고정됩니다. 아일랜드는 대칭으로 펼쳐지고 Halo는 V자 윤곽을 사용합니다.</string>
+    <string name="halo_waterdrop_auto">물방울 노치에서는 V자 윤곽이 자동으로 선택됩니다. 원형 전환 설정은 펀치홀 모드용으로 유지됩니다.</string>
+</resources>

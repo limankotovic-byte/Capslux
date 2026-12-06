@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sources_state_on">चालू</string>
+    <string name="sources_state_off">बंद</string>
+    <string name="sources_state_disconnected">डिस्कनेक्ट</string>
+    <string name="sources_ringer_silent">साइलेंट</string>
+    <string name="sources_ringer_vibrate">वाइब्रेशन</string>
+    <string name="sources_ringer_normal">सामान्य</string>
+    <string name="sources_dnd_off">बंद</string>
+    <string name="sources_dnd_total_silence">पूरी तरह साइलेंट</string>
+    <string name="sources_dnd_alarms_only">सिर्फ़ अलार्म</string>
+    <string name="sources_dnd_priority_only">सिर्फ़ प्राथमिकता</string>
+    <string name="sources_sensor_camera">कैमरा</string>
+    <string name="sources_sensor_microphone">माइक्रोफ़ोन</string>
+    <string name="sources_usb_mode_file_transfer">फ़ाइल ट्रांसफ़र</string>
+    <string name="sources_usb_mode_photo_transfer">फ़ोटो ट्रांसफ़र</string>
+    <string name="sources_usb_mode_tethering">USB टेदरिंग</string>
+    <string name="sources_usb_mode_midi">MIDI</string>
+    <string name="sources_usb_mode_accessory">ऐक्सेसरी</string>
+    <string name="sources_usb_mode_audio_source">ऑडियो स्रोत</string>
+    <string name="sources_usb_mode_network">नेटवर्क</string>
+</resources>

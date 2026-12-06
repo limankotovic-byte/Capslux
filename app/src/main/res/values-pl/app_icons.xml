@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_icon_title">Ikona aplikacji</string>
+    <string name="app_icon_subtitle">Wybierz ikonę wyświetlaną na ekranie głównym</string>
+    <string name="app_icon_current">Bieżąca ikona</string>
+    <string name="app_icon_default">Domyślna</string>
+    <string name="app_icon_gallery">Dostępne ikony</string>
+    <string name="app_icon_selected">✓ Wybrano</string>
+    <string name="app_icon_choose">Wybierz</string>
+    <string name="app_icon_error">Nie udało się zmienić ikony. Spróbuj ponownie.</string>
+    <string name="app_icon_launcher_hint">Program uruchamiający może odświeżyć ikonę później. W razie potrzeby dodaj ją ponownie do ekranu głównego. Motyw i ustawienia kapsuły się nie zmienią.</string>
+</resources>

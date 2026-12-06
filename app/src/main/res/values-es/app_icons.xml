@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_icon_title">Icono de la app</string>
+    <string name="app_icon_subtitle">Elige el icono de la pantalla de inicio</string>
+    <string name="app_icon_current">Icono actual</string>
+    <string name="app_icon_default">Predeterminado</string>
+    <string name="app_icon_gallery">Iconos disponibles</string>
+    <string name="app_icon_selected">✓ Seleccionado</string>
+    <string name="app_icon_choose">Elegir</string>
+    <string name="app_icon_error">No se pudo cambiar el icono. Inténtalo de nuevo.</string>
+    <string name="app_icon_launcher_hint">El lanzador puede tardar en actualizar el icono. Si es necesario, vuelve a añadirlo a la pantalla de inicio. Los ajustes del tema y la cápsula no cambian.</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="behavior_flow_subtitle">カプセルをもっと簡単に操作</string>
+    <string name="behavior_flow_tap">タップ</string>
+    <string name="behavior_flow_left">左にスワイプ</string>
+    <string name="behavior_flow_right">右にスワイプ</string>
+    <string name="behavior_flow_tutorial">カプセル、Halo、カメラはジェスチャーの割り当てを共有します。状態を選んでプレビューできます。長押しすると常に通知履歴が開きます。</string>
+    <string name="behavior_flow_custom">カスタムジェスチャー</string>
+    <string name="behavior_flow_music">音楽ジェスチャー</string>
+    <string name="behavior_flow_music_hint">Haloが無効でカプセルに音楽が表示されているときは、スワイプで曲を切り替えます。それ以外は設定した操作を実行します。</string>
+    <string name="behavior_flow_fallback">音楽再生時以外（または音楽ジェスチャーが無効なとき）</string>
+    <string name="behavior_flow_dock_hint">Quick Dockのショートカットを選択します。Quick Dockを任意のカスタマイズ可能なジェスチャーに割り当てられます。</string>
+    <string name="behavior_flow_selected">選択済み</string>
+    <string name="behavior_gesture_triple_tap">トリプルタップ</string>
+    <string name="behavior_camera_touch">カメラタッチ</string>
+    <string name="behavior_camera_touch_hint">カプセルが非表示でも、カメラ付近でジェスチャーを使用できます。</string>
+    <string name="behavior_history_fixed">通知履歴</string>
+    <string name="behavior_halo_swipes">Haloが有効です。スワイプで設定した操作を実行し、リングをタップしてメディアを操作します。</string>
+    <string name="behavior_scene_capsule">カプセル</string>
+    <string name="behavior_scene_camera">カメラ</string>
+    <string name="behavior_guide_state">1 · カメラの状態を選択</string>
+    <string name="behavior_guide_gesture">2 · ジェスチャーを選択</string>
+    <string name="behavior_dock_capacity">ショートカット %1$d/%2$d</string>
+    <string name="behavior_dock_add">ショートカットを追加</string>
+    <string name="behavior_short_tap">タップ</string>
+    <string name="behavior_short_double">2回タップ</string>
+    <string name="behavior_short_triple">3回タップ</string>
+    <string name="behavior_short_hold">長押し</string>
+    <string name="behavior_short_left">左</string>
+    <string name="behavior_short_right">右</string>
+    <string name="behavior_app_search">アプリを検索</string>
+    <string name="behavior_apps_loading">アプリを読み込み中…</string>
+    <string name="behavior_apps_empty">一致するアプリがありません</string>
+    <string name="behavior_app_window_title">アプリを選択</string>
+</resources>

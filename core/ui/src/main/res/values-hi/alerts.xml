@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alerts_group_enabled_count">चालू: %1$d / %2$d</string>
+    <string name="alerts_duration_seconds">%1$d सेकंड</string>
+    <string name="alerts_disabled">बंद</string>
+    <string name="alerts_permission_needed">अनुमति आवश्यक</string>
+    <string name="alerts_open_settings">अलर्ट सेटिंग्स खोलें</string>
+    <string name="alerts_expand_group">ग्रुप खोलें</string>
+    <string name="alerts_collapse_group">ग्रुप समेटें</string>
+</resources>

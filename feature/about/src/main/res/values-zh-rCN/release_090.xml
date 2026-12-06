@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_release_090_date">2026年12月3日</string>
+    <string name="about_090_languages">支持 15 种界面语言，更新了设置和卡片的翻译。</string>
+    <string name="about_090_themes">所有主题风格及动画主题，以及 Sumi Noir、Bauhaus 1923 和 Paper Dimension 艺术主题。优化了动画性能。</string>
+    <string name="about_090_controls">改进手势和 Quick Dock，修正摄像头校准与紧凑胶囊的位置，支持保存校准预设。</string>
+    <string name="about_090_permissions">可选择应用图标，改进首次启动引导，并直接打开 Android 权限设置。</string>
+</resources>

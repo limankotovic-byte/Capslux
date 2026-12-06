@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="island_position_defaults">Varsayılanları geri yükle</string>
+    <string name="island_position_preset_title">Kalibrasyon ön ayarı</string>
+    <string name="island_position_preset_hint">Kamera hizalamasını ve kapsül boyutunu kaydedin. Ön ayar, ayar yedeklerine dahil edilir.</string>
+    <string name="island_position_preset_saved">Ön ayar kaydedildi. Varsayılanları geri yüklemek ön ayarı korur.</string>
+    <string name="island_position_preset_save">Ön ayarı kaydet</string>
+    <string name="island_position_preset_update">Ön ayarı güncelle</string>
+    <string name="island_position_preset_restore">Kayıtlı ön ayarı uygula</string>
+    <string name="island_position_preset_delete">Ön ayarı sil</string>
+</resources>

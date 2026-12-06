@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rules_screen_title">Rules</string>
+    <string name="rules_screen_subtitle">ACTION DEPENDS ON THE SITUATION</string>
+    <string name="rules_screen_hint">A rule fires when a gesture is assigned to the Rules action: the first matching rule from the top wins. Fires appear in the log.</string>
+    <string name="rules_empty">No rules yet. Add the first one — for example, “if charging → Flashlight”.</string>
+    <string name="rules_add">Add rule</string>
+
+    <string name="rules_editor_new_title">New rule</string>
+    <string name="rules_editor_title">Rule</string>
+    <string name="rules_editor_subtitle">THE RULE ACTS ON THE SITUATION</string>
+    <string name="rules_editor_name_label">Name (optional)</string>
+    <string name="rules_editor_conditions_hint">Conditions are joined with “and”. Without conditions a rule always fires — keep it last.</string>
+    <string name="rules_editor_action_choose">Choose an action</string>
+    <string name="rules_editor_action">Action: %1$s</string>
+    <string name="rules_editor_save">Save</string>
+    <string name="rules_editor_delete">Delete rule</string>
+    <string name="rules_editor_remove_condition">Delete condition</string>
+    <string name="rules_editor_add_app">App</string>
+    <string name="rules_editor_add_time">Time</string>
+    <string name="rules_editor_add_state">State</string>
+
+    <string name="rules_editor_time_hint">Time in the format 09:00-18:00. If the end is earlier than the start, the rule works at night (22:00-06:00).</string>
+    <string name="rules_editor_time_start">Start</string>
+    <string name="rules_editor_time_end">End</string>
+    <string name="rules_editor_done">Done</string>
+
+    <string name="rules_error_no_action">Choose an action for the rule.</string>
+    <string name="rules_error_no_app">Choose an app for the condition.</string>
+    <string name="rules_error_bad_time">The condition time must look like 09:00-18:00.</string>
+    <string name="rules_error_no_state">Choose a state for the condition.</string>
+    <string name="rules_otherwise">Otherwise</string>
+    <string name="rules_otherwise_hint">When no gesture rule matches</string>
+    <string name="rules_use_shared">Use shared rules</string>
+    <string name="rules_error_need_condition">Add a condition or configure the Otherwise action.</string>
+</resources>

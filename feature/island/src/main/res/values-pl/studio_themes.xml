@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="studio_bordeaux_porcelain_hint">Wiśniowa porcelana i miedź</string>
+    <string name="studio_polar_reef_hint">Lodowoniebieska rafa i miętowe prądy</string>
+    <string name="studio_prism_overdrive_hint">Czterokolorowe szkło widmowe</string>
+    <string name="studio_matcha_atelier_hint">Naturalna matowa glina i zielenie herbaty</string>
+    <string name="studio_scarlet_alloy_hint">Szczotkowany stop i szkarłatne elementy sterujące</string>
+    <string name="studio_opal_aura_hint">Perłowe światło na barwionym szkle</string>
+    <string name="studio_amber_terminal_hint">Bursztynowe przyrządy i siatka techniczna</string>
+    <string name="studio_paper_circuit_hint">Papier redakcyjny i czarny atrament</string>
+    <string name="studio_kintsugi_hint">Lakierowana ceramika ze złotymi spoinami</string>
+    <string name="studio_mochi_clay_hint">Miękka pastelowa formowana glina</string>
+    <string name="studio_pop_fiction_hint">Kadry komiksu i punkty rastra</string>
+    <string name="studio_thermal_flux_hint">Pola cieplne i płynne kontury</string>
+    <string name="studio_copper_relic_hint">Patynowana miedź i mechaniczne krawędzie</string>
+    <string name="studio_holographic_chrome_hint">Lustrzany chrom i widmowe fasety</string>
+    <string name="studio_cathedral_glass_hint">Kolorowe szkło rozdzielone metalowymi spoinami</string>
+    <string name="studio_bioluminescence_hint">Żywe światło i organiczne włókna</string>
+    <string name="studio_lava_lounge_hint">Ciepłe płynne kształty i kolorowe bloki retro</string>
+    <string name="studio_midnight_bloom_hint">Aksamitne nocne płatki i delikatne unerwienie liści</string>
+    <string name="studio_collections_title">Kolekcje</string>
+    <string name="studio_collection_standard">Standardowe</string>
+    <string name="studio_collection_premium">Premium</string>
+    <string name="studio_collection_art_house">Art House</string>
+    <string name="studio_collection_unusual">Nietypowe</string>
+    <string name="studio_collection_standard_subtitle">Na co dzień</string>
+    <string name="studio_collection_premium_subtitle">Materiały i światło</string>
+    <string name="studio_collection_art_house_subtitle">Edycje artystyczne</string>
+    <string name="studio_collection_unusual_subtitle">Nieoczekiwane kolory</string>
+    <string name="studio_collection_count">Motywy: %1$d</string>
+    <string name="studio_sakura_reverie_hint">Kwitnąca sakura, światło gwiazd i perłowe szkło</string>
+    <string name="studio_collection_thematic">Tematyczne</string>
+    <string name="studio_collection_thematic_subtitle">Autorskie światy</string>
+    <string name="studio_scene_motion">Żywa sztuka</string>
+    <string name="studio_scene_static">Statyczne</string>
+    <string name="studio_scene_eco">Oszczędne</string>
+    <string name="studio_scene_full">Pełne</string>
+    <string name="studio_midnight_snowfall_hint">Złoty księżyc, świąteczne światła i gromadzący się śnieg reagujący na dotyk</string>
+    <string name="studio_rain_veil_hint">Deszczowe miasto, mokre szkło, spływające krople i płynne bąbelki sterujące</string>
+</resources>

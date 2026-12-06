@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rules_screen_title">Правила</string>
+    <string name="rules_screen_subtitle">РАЗНОЕ ДЕЙСТВИЕ ПО СИТУАЦИИ</string>
+    <string name="rules_screen_hint">Правило срабатывает, когда жест назначен на действие «Правила»: берётся первое подходящее правило сверху вниз. Срабатывания видны в журнале.</string>
+    <string name="rules_empty">Правил пока нет. Добавьте первое — например, «если идёт зарядка → Фонарик».</string>
+    <string name="rules_add">Добавить правило</string>
+
+    <string name="rules_editor_new_title">Новое правило</string>
+    <string name="rules_editor_title">Правило</string>
+    <string name="rules_editor_subtitle">ПРАВИЛО ДЕЙСТВУЕТ ПО СИТУАЦИИ</string>
+    <string name="rules_editor_name_label">Название (необязательно)</string>
+    <string name="rules_editor_conditions_hint">Условия соединяются «и». Без условий правило срабатывает всегда — ставьте его последним.</string>
+    <string name="rules_editor_action_choose">Выберите действие</string>
+    <string name="rules_editor_action">Действие: %1$s</string>
+    <string name="rules_editor_save">Сохранить</string>
+    <string name="rules_editor_delete">Удалить правило</string>
+    <string name="rules_editor_remove_condition">Удалить условие</string>
+    <string name="rules_editor_add_app">Приложение</string>
+    <string name="rules_editor_add_time">Время</string>
+    <string name="rules_editor_add_state">Состояние</string>
+
+    <string name="rules_editor_time_hint">Время в формате 09:00-18:00. Конец меньше начала — правило работает ночью (22:00-06:00).</string>
+    <string name="rules_editor_time_start">Начало</string>
+    <string name="rules_editor_time_end">Конец</string>
+    <string name="rules_editor_done">Готово</string>
+
+    <string name="rules_error_no_action">Выберите действие для правила.</string>
+    <string name="rules_error_no_app">Выберите приложение для условия.</string>
+    <string name="rules_error_bad_time">Время условия должно быть в виде 09:00-18:00.</string>
+    <string name="rules_error_no_state">Выберите состояние для условия.</string>
+    <string name="rules_otherwise">Иначе</string>
+    <string name="rules_otherwise_hint">Когда ни одно правило жеста не подходит</string>
+    <string name="rules_use_shared">Использовать общие правила</string>
+    <string name="rules_error_need_condition">Добавьте условие или настройте действие «Иначе».</string>
+</resources>

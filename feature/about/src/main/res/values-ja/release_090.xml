@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_release_090_date">2026年12月3日</string>
+    <string name="about_090_languages">15言語に対応し、設定やカードの翻訳を更新しました。</string>
+    <string name="about_090_themes">すべてのテーマ別・アニメーションテーマと、Sumi Noir、Bauhaus 1923、Paper Dimension のアートテーマ。アニメーションを最適化しました。</string>
+    <string name="about_090_controls">ジェスチャーと Quick Dock を刷新し、カメラの位置調整とコンパクトカプセルの配置を改善。調整プリセットも保存できます。</string>
+    <string name="about_090_permissions">アプリアイコンを選択可能。初回設定ガイドを改善し、Android の権限設定へ直接移動できます。</string>
+</resources>

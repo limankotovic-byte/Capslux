@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="halo_scene_when">Halo ne zaman görünür?</string>
+    <string name="halo_scene_idle">Boştayken hafif ışık</string>
+    <string name="halo_scene_idle_hint">Uygun etkin olay yokken sabit halka. Sahte ilerleme veya sürekli animasyon yok.</string>
+    <string name="halo_scene_priority">Halo’yu hangi olay kullanır?</string>
+    <string name="halo_scene_transfer">Önce aktarımlar</string>
+    <string name="halo_scene_music">Önce müzik</string>
+    <string name="halo_scene_reminder">Önce hatırlatıcı darbeleri</string>
+    <string name="halo_scene_transfer_hint">İndirmeler ve aktarımlar halkayı korur. Aksi halde müzik, şarj ve hatırlatıcılar normal kurallarını izler.</string>
+    <string name="halo_scene_music_hint">Müzik çalarken ilk kapsül geçişinden sonra aktarımlardan halkayı devralabilir. Duraklatıldığında tekrar bırakır.</string>
+    <string name="halo_scene_reminder_hint">Okunmamış hatırlatıcı kısa darbesi sırasında halkayı devralabilir, sonra geçerli aktarım sürer.</string>
+    <string name="halo_scene_event_advanced">Gelişmiş olaya özel efektler</string>
+    <string name="halo_scene_orbit_preview">Orbit geçiş önizlemesi</string>
+    <string name="halo_scene_advanced_colors">Gelişmiş paletler ve gradyanlar</string>
+    <string name="halo_scene_transition">Kamera geçişi</string>
+    <string name="halo_scene_orbit">Orbit</string>
+    <string name="halo_scene_liquid">Liquid Morph</string>
+    <string name="halo_scene_legacy">Classic Fusion</string>
+    <string name="halo_scene_liquid_hint">Mevcut halka kapsül kenarına genişler ve kapanırken kameraya geri döner.</string>
+    <string name="halo_scene_legacy_hint">Önceki birleşme ve solma ayarlarını kullan.</string>
+    <string name="halo_scene_transition_preview">Canlı geçiş önizlemesi</string>
+    <string name="halo_scene_gallery_hint">Örneği canlandırmak için halkaya dokun.</string>
+    <string name="halo_scene_fit_camera">Kalibre edilmiş kamera konturunu izle</string>
+    <string name="halo_scene_fit_camera_hint">Kapsülün kamera konturunu boşluk bırakmadan kullan. Yarıçap ve aralığı elle ayarlamak için kapat. Parıltı ve kalınlık ayarlanabilir kalır.</string>
+    <string name="halo_scene_ripple">Ripple</string>
+    <string name="halo_scene_particles">Particles</string>
+    <string name="halo_scene_ripple_hint">Yumuşak dalgalar kapsül geçişini izler, sonra lense döner.</string>
+    <string name="halo_scene_particles_hint">Işık parçaları kapsüle yaklaşır ve hareketiyle geri döner.</string>
+</resources>

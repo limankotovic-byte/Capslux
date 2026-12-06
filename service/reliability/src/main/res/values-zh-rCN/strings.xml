@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reliability_channel_name">胶囊状态</string>
+    <string name="reliability_channel_description">胶囊状态与服务恢复通知</string>
+    <string name="reliability_service_title">胶囊正在运行</string>
+    <string name="reliability_service_connected">无障碍服务已连接</string>
+    <string name="reliability_service_disconnected">无障碍服务已关闭，请打开 Kapslux</string>
+    <string name="reliability_alert_title">胶囊已停止</string>
+    <string name="reliability_alert_text">打开 Kapslux 以恢复屏幕上的胶囊</string>
+    <string name="reliability_fix_enable_island">在主页启用胶囊</string>
+    <string name="reliability_fix_enable_accessibility">在 Android 设置中启用无障碍服务</string>
+    <string name="reliability_fix_queued">检查已排队</string>
+    <string name="reliability_fix_not_scheduled">无法安排检查</string>
+    <string name="reliability_exit_unknown">未知原因</string>
+    <string name="reliability_exit_exit_self">应用自行退出</string>
+    <string name="reliability_exit_signaled">被系统信号终止</string>
+    <string name="reliability_exit_low_memory">内存不足</string>
+    <string name="reliability_exit_crash">应用崩溃</string>
+    <string name="reliability_exit_crash_native">原生代码崩溃</string>
+    <string name="reliability_exit_anr">应用无响应</string>
+    <string name="reliability_exit_initialization_failure">启动失败</string>
+    <string name="reliability_exit_permission_change">权限发生变化</string>
+    <string name="reliability_exit_excessive_resource_usage">资源占用过多</string>
+    <string name="reliability_exit_user_requested">用户关闭</string>
+    <string name="reliability_exit_user_stopped">用户停止</string>
+    <string name="reliability_exit_dependency_died">依赖服务停止</string>
+    <string name="reliability_exit_other">其他原因</string>
+    <string name="reliability_exit_freezer">被系统冻结</string>
+    <string name="reliability_exit_package_state_change">软件包状态已更改</string>
+    <string name="reliability_exit_package_updated">应用已更新</string>
+    <string name="reliability_exit_unknown_code">退出原因 %1$d</string>
+</resources>

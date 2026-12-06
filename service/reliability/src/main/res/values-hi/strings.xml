@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reliability_channel_name">कैप्सूल की स्थिति</string>
+    <string name="reliability_channel_description">कैप्सूल की स्थिति और सेवा बहाली के नोटिफ़िकेशन</string>
+    <string name="reliability_service_title">कैप्सूल चल रहा है</string>
+    <string name="reliability_service_connected">सुलभता सेवा कनेक्ट है</string>
+    <string name="reliability_service_disconnected">सुलभता सेवा बंद है। Kapslux खोलें</string>
+    <string name="reliability_alert_title">कैप्सूल रुक गया</string>
+    <string name="reliability_alert_text">कैप्सूल को स्क्रीन पर वापस लाने के लिए Kapslux खोलें</string>
+    <string name="reliability_fix_enable_island">होम स्क्रीन पर कैप्सूल चालू करें</string>
+    <string name="reliability_fix_enable_accessibility">Android सेटिंग्स में सुलभता सेवा चालू करें</string>
+    <string name="reliability_fix_queued">जाँच कतार में है</string>
+    <string name="reliability_fix_not_scheduled">जाँच शेड्यूल नहीं हो सकी</string>
+    <string name="reliability_exit_unknown">अज्ञात कारण</string>
+    <string name="reliability_exit_exit_self">ऐप अपने आप बंद हो गया</string>
+    <string name="reliability_exit_signaled">सिस्टम सिग्नल से बंद हुआ</string>
+    <string name="reliability_exit_low_memory">मेमोरी कम है</string>
+    <string name="reliability_exit_crash">ऐप क्रैश</string>
+    <string name="reliability_exit_crash_native">नेटिव कोड क्रैश</string>
+    <string name="reliability_exit_anr">ऐप जवाब नहीं दे रहा था</string>
+    <string name="reliability_exit_initialization_failure">शुरू होने में विफल</string>
+    <string name="reliability_exit_permission_change">अनुमतियाँ बदली गईं</string>
+    <string name="reliability_exit_excessive_resource_usage">संसाधनों का अत्यधिक उपयोग</string>
+    <string name="reliability_exit_user_requested">यूज़र ने बंद किया</string>
+    <string name="reliability_exit_user_stopped">यूज़र ने रोका</string>
+    <string name="reliability_exit_dependency_died">निर्भर सेवा बंद हुई</string>
+    <string name="reliability_exit_other">अन्य कारण</string>
+    <string name="reliability_exit_freezer">सिस्टम ने फ़्रीज़ किया</string>
+    <string name="reliability_exit_package_state_change">पैकेज की स्थिति बदली</string>
+    <string name="reliability_exit_package_updated">ऐप अपडेट हुआ</string>
+    <string name="reliability_exit_unknown_code">बंद होने का कारण %1$d</string>
+</resources>

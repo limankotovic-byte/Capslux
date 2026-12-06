@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_permission_group_core">Essenziale</string>
+    <string name="settings_permission_group_core_hint">Necessario solo per mostrare l’isola sopra le altre app.</string>
+    <string name="settings_permission_group_recommended">Consigliato</string>
+    <string name="settings_permission_group_recommended_hint">Per musica, notifiche in tempo reale e funzionamento affidabile in background. Puoi saltare queste autorizzazioni.</string>
+    <string name="settings_permission_group_optional">Funzioni facoltative</string>
+    <string name="settings_permission_group_optional_hint">Attiva solo le funzioni desiderate. L’isola funziona anche senza queste autorizzazioni.</string>
+    <string name="settings_permission_recommended_status">Consigliato · non concesso</string>
+    <string name="settings_permission_optional_status">Facoltativo · non concesso</string>
+</resources>

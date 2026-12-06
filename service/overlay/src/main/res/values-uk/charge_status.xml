@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="overlay_charge_fast">Швидке заряджання (оцінка)</string>
+    <string name="overlay_charge_slow">Повільне заряджання (оцінка)</string>
+    <string name="overlay_charge_normal">Заряджання</string>
+    <string name="overlay_charge_full">Батарею заряджено</string>
+    <string name="overlay_charge_paused">Заряджання призупинено</string>
+</resources>

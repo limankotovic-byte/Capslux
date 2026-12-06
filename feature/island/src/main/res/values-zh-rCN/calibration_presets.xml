@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="island_position_defaults">恢复默认设置</string>
+    <string name="island_position_preset_title">校准预设</string>
+    <string name="island_position_preset_hint">保存摄像头对齐位置和胶囊大小。预设会包含在设置备份中。</string>
+    <string name="island_position_preset_saved">预设已保存。恢复默认设置不会删除预设。</string>
+    <string name="island_position_preset_save">保存预设</string>
+    <string name="island_position_preset_update">更新预设</string>
+    <string name="island_position_preset_restore">应用已保存的预设</string>
+    <string name="island_position_preset_delete">删除预设</string>
+</resources>

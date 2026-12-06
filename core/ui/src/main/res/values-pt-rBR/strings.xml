@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_action_open">Abrir</string>
+    <string name="core_back">Voltar</string>
+    <string name="core_reset">Redefinir</string>
+    <string name="core_support_project">Apoiar o projeto</string>
+    <string name="core_action_decrease">Diminuir</string>
+    <string name="core_action_increase">Aumentar</string>
+    <string name="core_center_button">Centralizar</string>
+    <string name="core_center_island">Centralizar a cápsula</string>
+    <string name="core_shift_up">Mover a cápsula para cima</string>
+    <string name="core_shift_left">Mover a cápsula para a esquerda</string>
+    <string name="core_shift_right">Mover a cápsula para a direita</string>
+    <string name="core_shift_down">Mover a cápsula para baixo</string>
+    <string name="core_percent_value">%1$d %%</string>
+    <string name="core_sample_charging_title">Carregamento iniciado</string>
+    <string name="core_sample_battery_value">Bateria %1$s</string>
+    <string name="core_sample_volume_title">Volume</string>
+    <string name="core_section_background">Fundo</string>
+    <string name="core_bg_opacity">Opacidade do fundo</string>
+    <string name="core_corner_radius">Raio dos cantos</string>
+    <string name="core_shadow_intensity">Intensidade da sombra</string>
+    <string name="core_section_outline">Contorno</string>
+    <string name="core_outline_width">Espessura do contorno</string>
+    <string name="core_outline_opacity">Opacidade do contorno</string>
+    <string name="core_icon_variant_description">Variante de ícone %1$d</string>
+    <string name="core_add_icon">Adicionar ícone</string>
+    <string name="core_fix">Corrigir</string>
+    <string name="core_selected">selecionado</string>
+    <string name="core_shortcut_title">Atalho: %1$s</string>
+    <string name="core_shortcut_which_app">Escolher app para o atalho</string>
+    <string name="core_open_which_app">Escolher app para abrir</string>
+    <string name="core_no_apps_with_shortcuts">Nenhum app com atalho na tela inicial foi encontrado.</string>
+    <string name="core_no_shortcuts">Este app não tem atalhos. Escolha outro ou a ação normal de abertura.</string>
+    <string name="core_search_apps">Buscar apps…</string>
+    <string name="core_search_actions">Buscar ações…</string>
+    <string name="core_search_nothing_found">Nenhum resultado. Tente outra palavra.</string>
+    <string name="core_search_nothing_found_category">Nenhum resultado. Tente outra palavra ou categoria.</string>
+    <string name="core_category_island">Cápsula</string>
+    <string name="core_category_media">Mídia</string>
+    <string name="core_category_apps">Apps</string>
+    <string name="core_back_to_actions">Voltar às ações</string>
+    <string name="core_a11y_preview_collapsed">Prévia da cápsula: recolhida</string>
+    <string name="core_a11y_preview_expanded">Prévia da cápsula: expandida</string>
+    <string name="core_a11y_accent">Cor de destaque %1$d de %2$d</string>
+    <string name="core_a11y_expanded">Expandida</string>
+    <string name="core_a11y_collapsed">Recolhida</string>
+    <string name="core_category_shortcuts">Atalhos</string>
+    <string name="core_category_navigation">Navegação</string>
+    <string name="core_category_system">Sistema</string>
+    <string name="core_category_controls">Controles</string>
+    <plurals name="core_unexpected_close_count">
+        <item quantity="one">Encerrou inesperadamente %1$d vez nas últimas 24 horas</item>
+        <item quantity="other">Encerrou inesperadamente %1$d vezes nas últimas 24 horas</item>
+        <item quantity="many">Encerrou inesperadamente %1$d vezes nas últimas 24 horas</item>
+    </plurals>
+</resources>

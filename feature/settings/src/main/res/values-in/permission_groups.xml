@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_permission_group_core">Penting</string>
+    <string name="settings_permission_group_core_hint">Hanya diperlukan untuk menampilkan island di atas aplikasi lain.</string>
+    <string name="settings_permission_group_recommended">Disarankan</string>
+    <string name="settings_permission_group_recommended_hint">Untuk musik, notifikasi langsung, dan pengoperasian latar belakang yang andal. Izin ini dapat dilewati.</string>
+    <string name="settings_permission_group_optional">Fitur opsional</string>
+    <string name="settings_permission_group_optional_hint">Aktifkan hanya fitur yang Anda inginkan. Island tetap berfungsi tanpa izin ini.</string>
+    <string name="settings_permission_recommended_status">Disarankan · belum diberikan</string>
+    <string name="settings_permission_optional_status">Opsional · belum diberikan</string>
+</resources>

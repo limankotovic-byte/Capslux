@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="notification_listener_label">Capslux multimedia</string>
+    <string name="telegram_notification_title">Telegram</string>
+    <string name="telegram_notification_private">Nuevo mensaje</string>
+    <string name="ongoing_countdown_title">Cuenta atrás</string>
+    <string name="ongoing_stopwatch_title">Cronómetro</string>
+</resources>

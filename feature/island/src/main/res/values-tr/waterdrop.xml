@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="island_position_waterdrop">Su damlası çentiği (orta)</string>
+    <string name="island_position_waterdrop_hint">Ekran kenarına bitişik, sabit merkez. Ada simetrik açılır ve Halo V konturunu kullanır.</string>
+    <string name="halo_waterdrop_auto">Su damlası çentiğinde V konturu otomatik seçilir. Dairesel geçişler delikli kamera modu için kayıtlı kalır.</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="halo_scene_when">Коли показувати Halo</string>
+    <string name="halo_scene_idle">Тихе світіння в очікуванні</string>
+    <string name="halo_scene_idle_hint">Статичне кільце, коли немає відповідної активної події. Без вигаданого перебігу чи безперервної анімації.</string>
+    <string name="halo_scene_priority">Яка подія займає Halo?</string>
+    <string name="halo_scene_transfer">Передавання першими</string>
+    <string name="halo_scene_music">Музика першою</string>
+    <string name="halo_scene_reminder">Імпульси нагадувань першими</string>
+    <string name="halo_scene_transfer_hint">Завантаження й передавання утримують кільце. Інакше музика, заряджання й нагадування діють за звичайними правилами.</string>
+    <string name="halo_scene_music_hint">Музика під час відтворення може перебрати кільце після початкового показу капсули. Після паузи програвач знову поступається.</string>
+    <string name="halo_scene_reminder_hint">Непрочитане нагадування може зайняти кільце на час короткого імпульсу, після чого поточне передавання продовжується.</string>
+    <string name="halo_scene_event_advanced">Розширені ефекти для подій</string>
+    <string name="halo_scene_orbit_preview">Перегляд переходу Orbit</string>
+    <string name="halo_scene_advanced_colors">Розширені палітри й градієнти</string>
+    <string name="halo_scene_transition">Перехід біля камери</string>
+    <string name="halo_scene_orbit">Orbit</string>
+    <string name="halo_scene_liquid">Liquid Morph</string>
+    <string name="halo_scene_legacy">Classic Fusion</string>
+    <string name="halo_scene_liquid_hint">Наявне кільце розростається в обідок капсули й повертається до камери при згортанні.</string>
+    <string name="halo_scene_legacy_hint">Використовувати попередні налаштування злиття й згасання.</string>
+    <string name="halo_scene_transition_preview">Живий перегляд переходу</string>
+    <string name="halo_scene_gallery_hint">Торкніться кільця, щоб відтворити зразок.</string>
+    <string name="halo_scene_fit_camera">Повторювати відкалібрований контур камери</string>
+    <string name="halo_scene_fit_camera_hint">Використовувати контур камери капсули без проміжку. Вимкніть для ручного налаштування радіуса й відстані. Світіння й товщина залишаються регульованими.</string>
+    <string name="halo_scene_ripple">Ripple</string>
+    <string name="halo_scene_particles">Particles</string>
+    <string name="halo_scene_ripple_hint">М’які хвилі супроводжують перехід капсули й повертаються до об’єктива.</string>
+    <string name="halo_scene_particles_hint">Світлові фрагменти рухаються до капсули й назад разом із нею.</string>
+</resources>

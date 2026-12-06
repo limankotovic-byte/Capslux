@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="island_position_defaults">Restaurar padrões</string>
+    <string name="island_position_preset_title">Predefinição de calibração</string>
+    <string name="island_position_preset_hint">Salve o alinhamento da câmera e o tamanho da cápsula. A predefinição é incluída nos backups de configurações.</string>
+    <string name="island_position_preset_saved">Predefinição salva. Restaurar os padrões não a remove.</string>
+    <string name="island_position_preset_save">Salvar predefinição</string>
+    <string name="island_position_preset_update">Atualizar predefinição</string>
+    <string name="island_position_preset_restore">Aplicar predefinição salva</string>
+    <string name="island_position_preset_delete">Excluir predefinição</string>
+</resources>

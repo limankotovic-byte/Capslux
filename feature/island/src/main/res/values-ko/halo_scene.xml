@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="halo_scene_when">Halo 표시 조건</string>
+    <string name="halo_scene_idle">대기 중 은은한 빛</string>
+    <string name="halo_scene_idle_hint">대상 이벤트가 없을 때 정적 링을 표시합니다. 가짜 진행률이나 연속 애니메이션은 없습니다.</string>
+    <string name="halo_scene_priority">어떤 이벤트가 Halo를 사용하나요?</string>
+    <string name="halo_scene_transfer">전송 우선</string>
+    <string name="halo_scene_music">음악 우선</string>
+    <string name="halo_scene_reminder">리마인더 펄스 우선</string>
+    <string name="halo_scene_transfer_hint">다운로드 및 전송이 링을 유지합니다. 그 외에는 음악, 충전, 리마인더의 일반 규칙을 따릅니다.</string>
+    <string name="halo_scene_music_hint">음악 재생 중에는 초기 캡슐 전환 후 전송에서 링을 가져올 수 있습니다. 일시정지하면 다시 양보합니다.</string>
+    <string name="halo_scene_reminder_hint">읽지 않은 리마인더가 짧게 깜박이는 동안 링을 사용할 수 있으며 이후 현재 전송이 재개됩니다.</string>
+    <string name="halo_scene_event_advanced">고급 이벤트별 효과</string>
+    <string name="halo_scene_orbit_preview">Orbit 전환 미리보기</string>
+    <string name="halo_scene_advanced_colors">고급 팔레트 및 그라데이션</string>
+    <string name="halo_scene_transition">카메라 전환</string>
+    <string name="halo_scene_orbit">Orbit</string>
+    <string name="halo_scene_liquid">Liquid Morph</string>
+    <string name="halo_scene_legacy">Classic Fusion</string>
+    <string name="halo_scene_liquid_hint">기존 링이 캡슐 테두리로 커지고 닫힐 때 카메라로 돌아옵니다.</string>
+    <string name="halo_scene_legacy_hint">이전 결합 및 페이드 설정을 사용합니다.</string>
+    <string name="halo_scene_transition_preview">실시간 전환 미리보기</string>
+    <string name="halo_scene_gallery_hint">링을 눌러 예시 애니메이션을 재생하세요.</string>
+    <string name="halo_scene_fit_camera">보정된 카메라 윤곽 따르기</string>
+    <string name="halo_scene_fit_camera_hint">캡슐의 카메라 윤곽을 간격 없이 사용합니다. 끄면 반경과 간격을 직접 설정할 수 있습니다. 발광과 두께는 계속 조절할 수 있습니다.</string>
+    <string name="halo_scene_ripple">Ripple</string>
+    <string name="halo_scene_particles">Particles</string>
+    <string name="halo_scene_ripple_hint">부드러운 물결이 캡슐 전환을 따라 움직이고 렌즈로 돌아옵니다.</string>
+    <string name="halo_scene_particles_hint">빛 조각이 캡슐을 향해 움직였다가 그 동작을 따라 돌아옵니다.</string>
+</resources>

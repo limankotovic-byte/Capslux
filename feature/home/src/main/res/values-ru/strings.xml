@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_status_disabled">Выключен</string>
+    <string name="home_status_permission_needed">Нужно разрешение</string>
+    <string name="home_status_active">Активен</string>
+    <string name="home_preview_expanded">Раскрытая карточка</string>
+    <string name="home_preview_collapsed_hint">Нажмите на образец, чтобы раскрыть карточку</string>
+    <string name="home_alerts_section">Оповещения</string>
+    <string name="home_alerts_hint">Выберите событие, чтобы настроить его оформление и длительность показа.</string>
+    <string name="home_alerts_enabled_count">Включено оповещений: %1$d из %2$d</string>
+    <string name="home_alerts_no_limit">Все типы оповещений доступны бесплатно.</string>
+    <string name="home_service_warning">Включите службу доступности, чтобы капсула появилась на экране</string>
+    <string name="home_accessibility_banner">Для работы капсулы включите службу доступности</string>
+    <string name="home_enable_service">Включить</string>
+    <string name="home_media_subtitle">Обложка, название, прогресс и управление воспроизведением</string>
+
+    <string name="home_group_battery">Батарея и питание</string>
+    <string name="home_group_network">Сеть и сигнал</string>
+    <string name="home_group_bluetooth_usb">Bluetooth и USB</string>
+    <string name="home_group_sound_screen">Звук и экран</string>
+    <string name="home_group_privacy">Конфиденциальность</string>
+    <string name="home_group_apps">Приложения</string>
+    <string name="home_group_media">Медиа и музыка</string>
+
+    <string name="home_back">Назад</string>
+    <string name="home_ongoing_title">Текущие события</string>
+    <string name="home_ongoing_description">Навигация, звонки и таймеры отображаются в капсуле, пока активны их уведомления.</string>
+    <string name="home_ongoing_enabled">Показывать текущие события</string>
+    <string name="home_ongoing_sample_title">Маршрут построен</string>
+    <string name="home_ongoing_sample_detail">Поворот через 400 м</string>
+    <string name="home_ongoing_customize">Настроить текущие события</string>
+    <string name="home_ongoing_close">Скрыть настройки</string>
+    <string name="home_ongoing_navigation">Навигация</string>
+    <string name="home_ongoing_calls">Текущие звонки</string>
+    <string name="home_ongoing_timers">Таймеры и секундомер</string>
+    <string name="home_ongoing_other">Прочие постоянные уведомления</string>
+    <string name="home_ongoing_other_hint">По желанию. Могут появляться системные и фоновые задачи.</string>
+    <string name="home_ongoing_transfer_hint">Загрузки и музыка продолжают работать через свои источники Halo и медиа.</string>
+    <string name="home_ongoing_running">Сейчас: %1$s</string>
+    <string name="home_ongoing_idle">Активных событий нет. Ниже показан пример.</string>
+    <string name="home_ongoing_collapsed">Свёрнутый</string>
+    <string name="home_ongoing_expanded">Развёрнутый</string>
+    <string name="home_ongoing_accent">Цвет акцента текущих событий</string>
+    <string name="home_ongoing_accent_theme">Тема</string>
+    <string name="home_ongoing_accent_blue">Голубой</string>
+    <string name="home_ongoing_accent_violet">Лиловый</string>
+    <string name="home_ongoing_accent_mint">Мятный</string>
+</resources>

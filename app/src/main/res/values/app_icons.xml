@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_icon_title">App icon</string>
+    <string name="app_icon_subtitle">Choose the icon shown on your home screen</string>
+    <string name="app_icon_current">Current icon</string>
+    <string name="app_icon_default">Default</string>
+    <string name="app_icon_gallery">Available icons</string>
+    <string name="app_icon_selected">✓ Selected</string>
+    <string name="app_icon_choose">Choose</string>
+    <string name="app_icon_error">Could not change the icon. Try again.</string>
+    <string name="app_icon_launcher_hint">Your launcher may refresh the icon later. If needed, add it to your home screen again. Your theme and capsule settings do not change.</string>
+</resources>

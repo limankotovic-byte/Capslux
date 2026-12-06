@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_permission_group_core">必要</string>
+    <string name="settings_permission_group_core_hint">仅在其他应用上方显示灵动岛时需要。</string>
+    <string name="settings_permission_group_recommended">推荐</string>
+    <string name="settings_permission_group_recommended_hint">用于音乐、实时通知和可靠的后台运行。可跳过这些权限。</string>
+    <string name="settings_permission_group_optional">可选功能</string>
+    <string name="settings_permission_group_optional_hint">仅启用所需功能。没有这些权限，灵动岛仍可正常工作。</string>
+    <string name="settings_permission_recommended_status">推荐 · 未授权</string>
+    <string name="settings_permission_optional_status">可选 · 未授权</string>
+</resources>

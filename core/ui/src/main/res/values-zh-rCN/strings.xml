@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_action_open">打开</string>
+    <string name="core_back">返回</string>
+    <string name="core_reset">重置</string>
+    <string name="core_support_project">支持项目</string>
+    <string name="core_action_decrease">减小</string>
+    <string name="core_action_increase">增大</string>
+    <string name="core_center_button">居中</string>
+    <string name="core_center_island">将胶囊居中</string>
+    <string name="core_shift_up">向上移动胶囊</string>
+    <string name="core_shift_left">向左移动胶囊</string>
+    <string name="core_shift_right">向右移动胶囊</string>
+    <string name="core_shift_down">向下移动胶囊</string>
+    <string name="core_percent_value">%1$d %%</string>
+    <string name="core_sample_charging_title">开始充电</string>
+    <string name="core_sample_battery_value">电量 %1$s</string>
+    <string name="core_sample_volume_title">音量</string>
+    <string name="core_section_background">背景</string>
+    <string name="core_bg_opacity">背景不透明度</string>
+    <string name="core_corner_radius">圆角半径</string>
+    <string name="core_shadow_intensity">阴影强度</string>
+    <string name="core_section_outline">轮廓</string>
+    <string name="core_outline_width">轮廓宽度</string>
+    <string name="core_outline_opacity">轮廓不透明度</string>
+    <string name="core_icon_variant_description">图标样式 %1$d</string>
+    <string name="core_add_icon">添加图标</string>
+    <string name="core_fix">修复</string>
+    <string name="core_selected">已选择</string>
+    <string name="core_shortcut_title">快捷方式：%1$s</string>
+    <string name="core_shortcut_which_app">选择快捷方式所属应用</string>
+    <string name="core_open_which_app">选择要打开的应用</string>
+    <string name="core_no_apps_with_shortcuts">未找到具有主屏幕快捷方式的应用。</string>
+    <string name="core_no_shortcuts">此应用没有快捷方式，请选择其他应用或普通打开操作。</string>
+    <string name="core_search_apps">搜索应用…</string>
+    <string name="core_search_actions">搜索操作…</string>
+    <string name="core_search_nothing_found">没有找到结果，请尝试其他关键词。</string>
+    <string name="core_search_nothing_found_category">没有找到结果，请尝试其他关键词或类别。</string>
+    <string name="core_category_island">胶囊</string>
+    <string name="core_category_media">媒体</string>
+    <string name="core_category_apps">应用</string>
+    <string name="core_back_to_actions">返回操作列表</string>
+    <string name="core_a11y_preview_collapsed">胶囊预览：已收起</string>
+    <string name="core_a11y_preview_expanded">胶囊预览：已展开</string>
+    <string name="core_a11y_accent">强调色：%2$d 个中的第 %1$d 个</string>
+    <string name="core_a11y_expanded">已展开</string>
+    <string name="core_a11y_collapsed">已收起</string>
+    <string name="core_category_shortcuts">快捷方式</string>
+    <string name="core_category_navigation">导航</string>
+    <string name="core_category_system">系统</string>
+    <string name="core_category_controls">控制</string>
+    <plurals name="core_unexpected_close_count">
+        <item quantity="other">过去 24 小时内意外关闭 %1$d 次</item>
+    </plurals>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gold_diagnostics">Diagnostik otomatis</string>
+    <string name="gold_notification_access">Akses notifikasi: musik dan notifikasi</string>
+    <string name="gold_notifications">Notifikasi aplikasi</string>
+    <string name="gold_battery">Pengecualian pengoptimalan baterai</string>
+    <string name="gold_screenshots">Akses gambar: tangkapan layar</string>
+    <string name="gold_wifi">Lokasi: detail Wi-Fi</string>
+    <string name="gold_power">Penghemat baterai</string>
+    <string name="gold_animations">Animasi sistem</string>
+    <string name="gold_glass">Dukungan blur sistem</string>
+    <string name="gold_ram">Perangkat dengan memori rendah</string>
+    <string name="gold_ok">OK</string>
+    <string name="gold_action">Periksa akses</string>
+    <string name="gold_limited">Terbatas</string>
+    <string name="gold_unknown">Tidak diketahui</string>
+    <string name="gold_open_settings">Buka setelan</string>
+    <string name="gold_glass_fallback">Kaca optik digunakan jika blur sistem tidak tersedia atau ditolak.</string>
+    <string name="gold_power_fallback">Efek dekoratif berkelanjutan dan blur sistem dikurangi saat penghemat baterai aktif.</string>
+    <string name="gold_report_title">Tinjau laporan diagnostik pribadi</string>
+    <string name="gold_share">Bagikan laporan</string>
+    <string name="gold_report_privacy">Hanya status teknis, kode peristiwa, dan jumlah log. Tanpa pesan, pengenal, atau log mentah. Tidak ada yang dikirim otomatis.</string>
+    <string name="gold_share_failed">Tidak dapat membuka menu berbagi.</string>
+</resources>

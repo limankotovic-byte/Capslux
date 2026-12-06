@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Строки дизайн-системы: навигация, подписи ползунков, превью, выбор действий. -->
+<resources>
+    <string name="core_action_open">Open</string>
+    <string name="core_back">Back</string>
+    <string name="core_reset">Reset</string>
+    <string name="core_support_project">Support the project</string>
+
+    <string name="core_action_decrease">Decrease</string>
+    <string name="core_action_increase">Increase</string>
+    <string name="core_center_button">Center</string>
+    <string name="core_center_island">Center the capsule</string>
+    <string name="core_shift_up">Move the capsule up</string>
+    <string name="core_shift_left">Move the capsule left</string>
+    <string name="core_shift_right">Move the capsule right</string>
+    <string name="core_shift_down">Move the capsule down</string>
+    <string name="core_percent_value">%1$d %%</string>
+
+    <string name="core_sample_charging_title">Charging started</string>
+    <string name="core_sample_battery_value">Battery %1$s</string>
+    <string name="core_sample_volume_title">Volume</string>
+
+    <string name="core_section_background">Background</string>
+    <string name="core_bg_opacity">Background opacity</string>
+    <string name="core_corner_radius">Corner radius</string>
+    <string name="core_shadow_intensity">Shadow intensity</string>
+    <string name="core_section_outline">Outline</string>
+    <string name="core_outline_width">Outline width</string>
+    <string name="core_outline_opacity">Outline opacity</string>
+
+    <string name="core_icon_variant_description">Icon variant %1$d</string>
+    <string name="core_add_icon">Add icon</string>
+    <string name="core_fix">Fix</string>
+    <string name="core_selected">selected</string>
+    <plurals name="core_unexpected_close_count">
+        <item quantity="one">Unexpectedly closed %1$d time in the last 24 hours</item>
+        <item quantity="other">Unexpectedly closed %1$d times in the last 24 hours</item>
+    </plurals>
+
+    <string name="core_shortcut_title">Shortcut: %1$s</string>
+    <string name="core_shortcut_which_app">Shortcut for which app</string>
+    <string name="core_open_which_app">Which app to open</string>
+    <string name="core_no_apps_with_shortcuts">No apps with a home-screen shortcut were found.</string>
+    <string name="core_no_shortcuts">This app has no shortcuts — pick another one or the usual open action.</string>
+    <string name="core_search_apps">Search apps...</string>
+    <string name="core_search_actions">Search actions...</string>
+    <string name="core_search_nothing_found">Nothing found. Try another word.</string>
+    <string name="core_search_nothing_found_category">Nothing found. Try another word or category.</string>
+    <string name="core_category_island">Capsule</string>
+    <string name="core_category_media">Media</string>
+    <string name="core_category_apps">Apps</string>
+    <string name="core_back_to_actions">Back to actions</string>
+
+    <!-- Подписи TalkBack (02 §10). -->
+    <string name="core_a11y_preview_collapsed">Capsule preview: collapsed</string>
+    <string name="core_a11y_preview_expanded">Capsule preview: expanded</string>
+    <string name="core_a11y_accent">Accent color %1$d of %2$d</string>
+    <string name="core_a11y_expanded">Expanded</string>
+    <string name="core_a11y_collapsed">Collapsed</string>
+    <string name="core_category_shortcuts">Shortcuts</string>
+    <string name="core_category_navigation">Navigation</string>
+    <string name="core_category_system">System</string>
+    <string name="core_category_controls">Controls</string>
+</resources>

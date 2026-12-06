@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="island_position_waterdrop">Entalhe em gota (centro)</string>
+    <string name="island_position_waterdrop_hint">Centro fixo, junto à borda da tela. A ilha abre simetricamente e o Halo usa contorno em V.</string>
+    <string name="halo_waterdrop_auto">O contorno em V é selecionado automaticamente para o entalhe em gota. As transições circulares ficam salvas para a câmera em furo.</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alerts_group_enabled_count">Увімкнено: %1$d із %2$d</string>
+    <string name="alerts_duration_seconds">%1$d с</string>
+    <string name="alerts_disabled">Вимкнено</string>
+    <string name="alerts_permission_needed">Потрібен дозвіл</string>
+    <string name="alerts_open_settings">Відкрити налаштування сповіщення</string>
+    <string name="alerts_expand_group">Розгорнути групу</string>
+    <string name="alerts_collapse_group">Згорнути групу</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Значения оповещений острова (05 §1): то, что капсула показывает под названием. -->
+<resources>
+    <string name="sources_state_on">On</string>
+    <string name="sources_state_off">Off</string>
+    <string name="sources_state_disconnected">Disconnected</string>
+
+    <string name="sources_ringer_silent">Silent</string>
+    <string name="sources_ringer_vibrate">Vibrate</string>
+    <string name="sources_ringer_normal">Normal</string>
+
+    <string name="sources_dnd_off">Off</string>
+    <string name="sources_dnd_total_silence">Total silence</string>
+    <string name="sources_dnd_alarms_only">Alarms only</string>
+    <string name="sources_dnd_priority_only">Priority only</string>
+
+    <string name="sources_sensor_camera">Camera</string>
+    <string name="sources_sensor_microphone">Microphone</string>
+
+    <string name="sources_usb_mode_file_transfer">File transfer</string>
+    <string name="sources_usb_mode_photo_transfer">Photo transfer</string>
+    <string name="sources_usb_mode_tethering">USB tethering</string>
+    <string name="sources_usb_mode_midi">MIDI</string>
+    <string name="sources_usb_mode_accessory">Accessory</string>
+    <string name="sources_usb_mode_audio_source">Audio source</string>
+    <string name="sources_usb_mode_network">Network</string>
+</resources>

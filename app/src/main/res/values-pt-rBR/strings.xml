@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">Início</string>
+    <string name="nav_island">Cápsula</string>
+    <string name="nav_behavior">Comportamento</string>
+    <string name="nav_settings">Configurações</string>
+    <string name="nav_support">Apoiar o projeto</string>
+    <string name="nav_support_short">Apoio</string>
+    <string name="nav_back">Voltar</string>
+    <string name="unknown_screen">Tela não encontrada: %1$s</string>
+</resources>

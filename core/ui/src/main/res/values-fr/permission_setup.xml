@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_access_title">Autoriser l’accès aux fonctions d’accessibilité ?</string>
+    <string name="setup_access_body">Capslux utilise l’accessibilité pour afficher l’îlot au-dessus des autres applications et identifier l’application active ainsi que les événements de fenêtre ou de toucher, afin de masquer ou replier l’îlot. Android donne à ce service la capacité d’accéder au contenu des fenêtres. Vous pouvez refuser ou révoquer cet accès dans les paramètres Android. Les aperçus de notifications nécessitent un accès distinct aux notifications.</string>
+    <string name="setup_access_accept">J’accepte, ouvrir les paramètres</string>
+    <string name="setup_access_decline">Pas maintenant</string>
+    <string name="setup_restricted_title">Android refuse d’activer l’accès ?</string>
+    <string name="setup_restricted_body">Si Android affiche un avertissement de paramètres restreints, suivez ces étapes uniquement si vous faites confiance à l’application et à sa source d’installation. Sinon, laissez l’accès désactivé.</string>
+    <string name="setup_background_title">Fiabilité en arrière-plan (facultatif)</string>
+    <string name="setup_app_info">Ouvrir les infos de l’application</string>
+    <string name="setup_open_manually">Ouvrez les paramètres Android et recherchez manuellement Capslux.</string>
+    <string name="setup_oem_xiaomi">MIUI / HyperOS : recherchez le démarrage automatique en arrière-plan dans Applications ou Sécurité. Si l’îlot s’arrête de façon inattendue, envisagez l’option Sans restriction dans les paramètres de batterie de l’application. Les noms des menus varient selon la version.</string>
+    <string name="setup_oem_coloros">ColorOS / realme UI / OxygenOS : si l’îlot s’arrête, recherchez Démarrage automatique et Autoriser l’activité en arrière-plan dans Applications ou Utilisation de la batterie. Les noms varient selon la version.</string>
+    <string name="setup_oem_vivo">Funtouch OS / OriginOS : si l’îlot s’arrête, recherchez le démarrage automatique dans iManager ou Applications et la consommation d’énergie en arrière-plan dans les paramètres de batterie.</string>
+    <string name="setup_oem_samsung">One UI : si l’îlot s’arrête, ouvrez Infos de l’application → Batterie et sélectionnez Sans restriction si disponible. Dans Paramètres → Batterie (ou Batterie et maintenance de l’appareil) → Limites d’utilisation en arrière-plan, retirez Capslux des applications en veille et en veille profonde. Ajoutez-la si nécessaire aux applications jamais mises en veille automatiquement. La consommation peut augmenter ; les noms varient selon la version de One UI.</string>
+    <string name="setup_oem_huawei">EMUI / MagicOS : si l’îlot s’arrête, recherchez Lancement d’applications dans Batterie ou Applications et autorisez l’activité en arrière-plan et le lancement automatique de Capslux si disponibles.</string>
+    <string name="setup_oem_transsion">HiOS / XOS / itel : si l’îlot s’arrête, consultez Infos de l’application → Batterie et recherchez le démarrage automatique ou la gestion en arrière-plan.</string>
+    <string name="setup_oem_generic">Android : si l’îlot s’arrête, consultez Infos de l’application → Batterie et l’utilisation en arrière-plan. Certains appareils disposent de paramètres propres au fabricant. Ne modifiez que ce qui est nécessaire.</string>
+    <string name="setup_restricted_samsung_title">Samsung · Paramètres restreints</string>
+    <string name="setup_restricted_step_open">1. Ouvrez la page d’informations de Capslux.</string>
+    <string name="setup_restricted_step_samsung">2. Touchez le menu à trois points (Plus d’options) en haut à droite, sélectionnez Autoriser les paramètres restreints et confirmez avec votre verrouillage d’écran si demandé.</string>
+    <string name="setup_restricted_step_generic">2. Ouvrez le menu Plus (trois points), sélectionnez Autoriser les paramètres restreints et confirmez si demandé. Le menu varie selon l’appareil.</string>
+    <string name="setup_restricted_step_return">3. Revenez à Capslux et ouvrez l’autorisation manquante ci-dessous. Activez Capslux dans les paramètres Android et revenez vérifier son état.</string>
+    <string name="setup_retry_accessibility">Ouvrir les paramètres d’accessibilité</string>
+    <string name="setup_retry_listener">Ouvrir l’accès aux notifications</string>
+    <string name="setup_restricted_missing">Option absente ? Essayez d’abord d’ouvrir l’autorisation normalement. Si Android affiche l’avertissement mais que l’option reste introuvable, utilisez une source d’installation fiable ou contactez l’assistance. Gardez Play Protect activé.</string>
+</resources>

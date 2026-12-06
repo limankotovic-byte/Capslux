@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="behavior_flow_subtitle">Une façon plus simple de contrôler la capsule</string>
+    <string name="behavior_flow_tap">Toucher</string>
+    <string name="behavior_flow_left">Balayer vers la gauche</string>
+    <string name="behavior_flow_right">Balayer vers la droite</string>
+    <string name="behavior_flow_tutorial">La capsule, Halo et la caméra partagent les gestes attribués. Choisissez un état à prévisualiser. Un appui prolongé ouvre toujours l’historique des notifications.</string>
+    <string name="behavior_flow_custom">Gestes personnalisés</string>
+    <string name="behavior_flow_music">Gestes musicaux</string>
+    <string name="behavior_flow_music_hint">Lorsque Halo est désactivé et que la capsule affiche la musique, les balayages changent de piste. Sinon, vos actions choisies s’appliquent.</string>
+    <string name="behavior_flow_fallback">Hors lecture musicale (ou gestes musicaux désactivés)</string>
+    <string name="behavior_flow_dock_hint">Choisissez des raccourcis pour Quick Dock. Attribuez Quick Dock à tout geste personnalisable.</string>
+    <string name="behavior_flow_selected">Sélectionné</string>
+    <string name="behavior_gesture_triple_tap">Triple appui</string>
+    <string name="behavior_camera_touch">Toucher la caméra</string>
+    <string name="behavior_camera_touch_hint">Utilisez les gestes près de la caméra même lorsque la capsule est masquée.</string>
+    <string name="behavior_history_fixed">Historique des notifications</string>
+    <string name="behavior_halo_swipes">Halo est activé. Les balayages exécutent vos actions choisies ; touchez l’anneau pour contrôler la lecture.</string>
+    <string name="behavior_scene_capsule">Capsule</string>
+    <string name="behavior_scene_camera">Caméra</string>
+    <string name="behavior_guide_state">1 · Choisir l’état de la caméra</string>
+    <string name="behavior_guide_gesture">2 · Choisir un geste</string>
+    <string name="behavior_dock_capacity">%1$d raccourcis sur %2$d</string>
+    <string name="behavior_dock_add">Ajouter un raccourci</string>
+    <string name="behavior_short_tap">Toucher</string>
+    <string name="behavior_short_double">2 appuis</string>
+    <string name="behavior_short_triple">3 appuis</string>
+    <string name="behavior_short_hold">Maintenir</string>
+    <string name="behavior_short_left">Gauche</string>
+    <string name="behavior_short_right">Droite</string>
+    <string name="behavior_app_search">Rechercher une application</string>
+    <string name="behavior_apps_loading">Chargement des applications…</string>
+    <string name="behavior_apps_empty">Aucune application correspondante</string>
+    <string name="behavior_app_window_title">Choisir une application</string>
+</resources>

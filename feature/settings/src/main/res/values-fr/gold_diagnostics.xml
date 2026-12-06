@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gold_diagnostics">Diagnostic automatique</string>
+    <string name="gold_notification_access">Accès aux notifications : musique et alertes</string>
+    <string name="gold_notifications">Notifications de l’application</string>
+    <string name="gold_battery">Exemption d’optimisation de batterie</string>
+    <string name="gold_screenshots">Accès aux images : captures d’écran</string>
+    <string name="gold_wifi">Localisation : détails Wi-Fi</string>
+    <string name="gold_power">Économie de batterie</string>
+    <string name="gold_animations">Animations système</string>
+    <string name="gold_glass">Prise en charge du flou système</string>
+    <string name="gold_ram">Appareil avec peu de mémoire</string>
+    <string name="gold_ok">OK</string>
+    <string name="gold_action">Vérifier l’accès</string>
+    <string name="gold_limited">Limité</string>
+    <string name="gold_unknown">Inconnu</string>
+    <string name="gold_open_settings">Ouvrir les paramètres</string>
+    <string name="gold_glass_fallback">Le verre optique est utilisé si le flou système est indisponible ou refusé.</string>
+    <string name="gold_power_fallback">Les effets décoratifs continus et le flou système sont réduits en mode économie de batterie.</string>
+    <string name="gold_report_title">Vérifier le rapport de diagnostic privé</string>
+    <string name="gold_share">Partager le rapport</string>
+    <string name="gold_report_privacy">Uniquement des états techniques, codes d’événements et nombres d’entrées du journal. Aucun message, identifiant ni journal brut. Rien n’est envoyé automatiquement.</string>
+    <string name="gold_share_failed">Impossible d’ouvrir le menu de partage.</string>
+</resources>

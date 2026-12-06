@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gold_diagnostics">Automatic diagnostics</string>
+    <string name="gold_notification_access">Notification access: music and alerts</string>
+    <string name="gold_notifications">App notifications</string>
+    <string name="gold_battery">Battery optimization exemption</string>
+    <string name="gold_screenshots">Image access: screenshots</string>
+    <string name="gold_wifi">Location: Wi-Fi details</string>
+    <string name="gold_power">Battery saver</string>
+    <string name="gold_animations">System animations</string>
+    <string name="gold_glass">System blur capability</string>
+    <string name="gold_ram">Low-memory device</string>
+    <string name="gold_ok">OK</string>
+    <string name="gold_action">Check access</string>
+    <string name="gold_limited">Limited</string>
+    <string name="gold_unknown">Unknown</string>
+    <string name="gold_open_settings">Open settings</string>
+    <string name="gold_glass_fallback">Optical glass is used if system blur is unavailable or rejected.</string>
+    <string name="gold_power_fallback">Continuous decorative effects and system blur are reduced while battery saver is on.</string>
+    <string name="gold_report_title">Review private diagnostic report</string>
+    <string name="gold_share">Share report</string>
+    <string name="gold_report_privacy">Only technical states, event codes and log counts. No messages, identifiers or raw logs. Nothing is sent automatically.</string>
+    <string name="gold_share_failed">Unable to open the share menu.</string>
+</resources>

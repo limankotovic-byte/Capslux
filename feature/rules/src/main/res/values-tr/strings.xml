@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rules_screen_title">Kurallar</string>
+    <string name="rules_screen_subtitle">EYLEM DURUMA GÖRE BELİRLENİR</string>
+    <string name="rules_screen_hint">Bir harekete Kurallar eylemi atandığında yukarıdan itibaren eşleşen ilk kural çalışır. Çalıştırmalar günlüğe kaydedilir.</string>
+    <string name="rules_empty">Henüz kural yok. Örneğin «şarj oluyorsa → El feneri» kuralını ekleyebilirsin.</string>
+    <string name="rules_add">Kural ekle</string>
+    <string name="rules_editor_new_title">Yeni kural</string>
+    <string name="rules_editor_title">Kural</string>
+    <string name="rules_editor_subtitle">KURAL DURUMA GÖRE ÇALIŞIR</string>
+    <string name="rules_editor_name_label">Ad (isteğe bağlı)</string>
+    <string name="rules_editor_conditions_hint">Koşullar «ve» ile birleştirilir. Koşulsuz kural her zaman çalışır; onu sona koy.</string>
+    <string name="rules_editor_action_choose">Eylem seç</string>
+    <string name="rules_editor_action">Eylem: %1$s</string>
+    <string name="rules_editor_save">Kaydet</string>
+    <string name="rules_editor_delete">Kuralı sil</string>
+    <string name="rules_editor_remove_condition">Koşulu sil</string>
+    <string name="rules_editor_add_app">Uygulama</string>
+    <string name="rules_editor_add_time">Saat</string>
+    <string name="rules_editor_add_state">Durum</string>
+    <string name="rules_editor_time_hint">Saat biçimi 09:00-18:00 olmalıdır. Bitiş başlangıçtan önceyse kural gece boyunca geçerlidir (22:00-06:00).</string>
+    <string name="rules_editor_time_start">Başlangıç</string>
+    <string name="rules_editor_time_end">Bitiş</string>
+    <string name="rules_editor_done">Bitti</string>
+    <string name="rules_error_no_action">Kural için bir eylem seç.</string>
+    <string name="rules_error_no_app">Koşul için bir uygulama seç.</string>
+    <string name="rules_error_bad_time">Saat koşulu 09:00-18:00 biçiminde olmalıdır.</string>
+    <string name="rules_error_no_state">Koşul için bir durum seç.</string>
+    <string name="rules_otherwise">Aksi halde</string>
+    <string name="rules_otherwise_hint">Hiçbir hareket kuralı eşleşmediğinde</string>
+    <string name="rules_use_shared">Ortak kuralları kullan</string>
+    <string name="rules_error_need_condition">Bir koşul ekle veya Aksi halde eylemini yapılandır.</string>
+</resources>

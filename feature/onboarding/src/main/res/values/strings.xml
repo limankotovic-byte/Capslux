@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_welcome_title">Capslux on your screen</string>
+    <string name="onboarding_welcome_description">Capslux shows charging, network, volume, and media in a capsule near the camera. You can skip any permission.</string>
+    <string name="onboarding_accessibility_title">Accessibility service</string>
+    <string name="onboarding_accessibility_description">Enable the accessibility service to display the capsule over other apps.</string>
+    <string name="onboarding_listener_title">Notification access</string>
+    <string name="onboarding_listener_description">Access is needed for music, events and notification previews. Notification content stays on your device.</string>
+    <string name="onboarding_notifications_title">Android notifications</string>
+    <string name="onboarding_notifications_description">Without this permission the service still runs, but its notification is hidden from the notification drawer.</string>
+    <string name="onboarding_battery_title">Battery optimization</string>
+    <string name="onboarding_battery_description">Your phone may stop background services to save battery. Excluding Capslux from optimization helps keep the capsule running.</string>
+    <string name="onboarding_done_title">All set</string>
+    <string name="onboarding_done_description">Capslux asks for the remaining permissions when you enable alerts that need them.</string>
+    <string name="onboarding_progress">Step %1$d of %2$d</string>
+    <string name="onboarding_permissions_optional">Permissions are requested one at a time. Skip any permission and come back to it later.</string>
+    <string name="onboarding_permissions_location">You can review and change access at any time under Settings → Permissions.</string>
+    <string name="onboarding_start">Get started</string>
+    <string name="onboarding_granted">Granted</string>
+    <string name="onboarding_required">Permission needed</string>
+    <string name="onboarding_refresh">Refresh status</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_finish">Finish</string>
+    <string name="onboarding_open_accessibility">Open accessibility settings</string>
+    <string name="onboarding_accessibility_hint">After enabling the service, return here and refresh the status.</string>
+    <string name="onboarding_open_listener">Open notification access settings</string>
+    <string name="onboarding_allow_notifications">Allow notifications</string>
+    <string name="onboarding_open_battery">Open the app list</string>
+    <string name="onboarding_recommended_access">Recommended · you can skip</string>
+</resources>

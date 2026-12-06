@@ -1,0 +1,32 @@
+name: Bug report
+description: Report a reproducible problem in Capslux
+labels: [bug]
+body:
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device, Android version and Capslux version
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Optional diagnostic report
+      description: Preview the report in Capslux monitoring before sharing. Do not include private data or raw logs.
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Optional screenshots
+      description: Remove sensitive information before attaching.

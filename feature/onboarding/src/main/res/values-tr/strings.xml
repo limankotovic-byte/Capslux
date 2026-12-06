@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_welcome_title">Ekranında Capslux</string>
+    <string name="onboarding_welcome_description">Capslux, kameranın yanındaki kapsülde şarj, ağ, ses düzeyi ve medya bilgilerini gösterir. İstediğin izni atlayabilirsin.</string>
+    <string name="onboarding_accessibility_title">Erişilebilirlik hizmeti</string>
+    <string name="onboarding_accessibility_description">Kapsülü diğer uygulamaların üzerinde göstermek için erişilebilirlik hizmetini etkinleştir.</string>
+    <string name="onboarding_listener_title">Bildirim erişimi</string>
+    <string name="onboarding_listener_description">Müzik, etkinlikler ve bildirim önizlemeleri için gereklidir. Bildirim içerikleri cihazında kalır.</string>
+    <string name="onboarding_notifications_title">Android bildirimleri</string>
+    <string name="onboarding_notifications_description">Bu izin olmadan da hizmet çalışır, ancak hizmet bildirimi bildirim panelinde görünmez.</string>
+    <string name="onboarding_battery_title">Pil optimizasyonu</string>
+    <string name="onboarding_battery_description">Telefonun pil tasarrufu için arka plan hizmetlerini durdurabilir. Capslux’u optimizasyon dışında bırakmak kapsülün çalışmaya devam etmesine yardımcı olur.</string>
+    <string name="onboarding_done_title">Her şey hazır</string>
+    <string name="onboarding_done_description">Capslux, ek izin gerektiren uyarıları etkinleştirdiğinde ilgili izinleri isteyecek.</string>
+    <string name="onboarding_progress">%2$d adımdan %1$d. adım</string>
+    <string name="onboarding_permissions_optional">İzinler tek tek istenir. İstediğin izni atlayıp daha sonra verebilirsin.</string>
+    <string name="onboarding_permissions_location">Ayarlar → İzinler bölümünden erişimleri istediğin zaman inceleyip değiştirebilirsin.</string>
+    <string name="onboarding_start">Başla</string>
+    <string name="onboarding_granted">Verildi</string>
+    <string name="onboarding_required">İzin gerekli</string>
+    <string name="onboarding_refresh">Durumu yenile</string>
+    <string name="onboarding_skip">Atla</string>
+    <string name="onboarding_next">İleri</string>
+    <string name="onboarding_finish">Bitir</string>
+    <string name="onboarding_open_accessibility">Erişilebilirlik ayarlarını aç</string>
+    <string name="onboarding_accessibility_hint">Hizmeti etkinleştirdikten sonra buraya dön ve durumu yenile.</string>
+    <string name="onboarding_open_listener">Bildirim erişimi ayarlarını aç</string>
+    <string name="onboarding_allow_notifications">Bildirimlere izin ver</string>
+    <string name="onboarding_open_battery">Uygulama listesini aç</string>
+</resources>

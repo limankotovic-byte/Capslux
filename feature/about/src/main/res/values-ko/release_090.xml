@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_release_090_date">2026년 12월 3일</string>
+    <string name="about_090_languages">15개 인터페이스 언어를 지원하며 설정과 카드의 번역을 업데이트했습니다.</string>
+    <string name="about_090_themes">모든 테마형 및 애니메이션 테마와 Sumi Noir, Bauhaus 1923, Paper Dimension 아트 테마를 추가했습니다. 애니메이션을 최적화했습니다.</string>
+    <string name="about_090_controls">제스처와 Quick Dock을 개선하고 카메라 보정 및 작은 캡슐 위치를 수정했습니다. 보정 프리셋을 저장할 수 있습니다.</string>
+    <string name="about_090_permissions">앱 아이콘 선택, 개선된 초기 설정 안내, Android 권한 설정으로 바로 이동하는 기능을 제공합니다.</string>
+</resources>

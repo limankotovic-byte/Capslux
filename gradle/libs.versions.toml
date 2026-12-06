@@ -1,0 +1,69 @@
+# Единый источник версий проекта Kapsula (этап S0).
+# Версии плагинов сборки дублируются в build-logic/gradle/libs.versions.toml — держим синхронно.
+
+[versions]
+agp = "9.5.1"
+kotlin = "2.4.21"
+# Последний BOM, чей compose (1.11.x) совместим с compileSdk 36 (1.12.x требует 37)
+composeBom = "2026.06.01"
+# Набор иконок Material заморожен на 1.7.x (в новых BOM его нет); данные ImageVector
+# API-стабильны, поэтому артефакт подключается к Compose 1.11 напрямую.
+materialIcons = "1.7.8"
+activityCompose = "1.13.0"
+coreKtx = "1.18.0"
+lifecycle = "2.9.4"
+datastore = "1.3.0"
+work = "2.12.0"
+kotlinxSerialization = "1.13.0"
+kotlinxCoroutines = "1.11.0"
+detekt = "1.23.8"
+spotless = "8.11.0"
+ktlint = "1.8.0"
+junitJupiter = "6.1.3"
+
+[libraries]
+# Compose
+androidx-compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }
+androidx-compose-material3 = { group = "androidx.compose.material3", name = "material3" }
+androidx-compose-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+androidx-compose-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling" }
+androidx-compose-material-icons-extended = { group = "androidx.compose.material", name = "material-icons-extended", version.ref = "materialIcons" }
+
+# AndroidX
+androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activityCompose" }
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+androidx-lifecycle-runtime-compose = { group = "androidx.lifecycle", name = "lifecycle-runtime-compose", version.ref = "lifecycle" }
+
+# Хранение настроек (06 §1: DataStore Preferences + kotlinx.serialization)
+androidx-datastore-preferences = { group = "androidx.datastore", name = "datastore-preferences", version.ref = "datastore" }
+
+# Надёжность: периодический watchdog острова (06 §3.5, 09 Этап 5)
+androidx-work-runtime-ktx = { group = "androidx.work", name = "work-runtime-ktx", version.ref = "work" }
+
+# KotlinX
+kotlinx-serialization-json = { group = "org.jetbrains.kotlinx", name = "kotlinx-serialization-json", version.ref = "kotlinxSerialization" }
+kotlinx-coroutines-core = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-core", version.ref = "kotlinxCoroutines" }
+kotlinx-coroutines-android = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "kotlinxCoroutines" }
+kotlinx-coroutines-test = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-test", version.ref = "kotlinxCoroutines" }
+
+# Тесты (06 §1: JUnit5)
+junit-jupiter = { group = "org.junit.jupiter", name = "junit-jupiter", version.ref = "junitJupiter" }
+# Gradle 9 не подкладывает launcher сам — нужен явно на testRuntime
+junit-platform-launcher = { group = "org.junit.platform", name = "junit-platform-launcher", version.ref = "junitJupiter" }
+
+[plugins]
+# Плагины внешних поставщиков (версии резолвятся из build-logic/gradle/libs.versions.toml,
+# где эти же версии лежат на classpath конвенций)
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+detekt = { id = "io.gitlab.arturbosch.detekt", version.ref = "detekt" }
+spotless = { id = "com.diffplug.spotless", version.ref = "spotless" }
+
+# Собственные конвенции (реализованы в build-logic)
+kapsula-jvm-library = { id = "kapsula.jvm.library" }
+kapsula-android-library = { id = "kapsula.android.library" }
+kapsula-android-library-compose = { id = "kapsula.android.library.compose" }
+kapsula-android-application = { id = "kapsula.android.application" }
+kapsula-android-application-compose = { id = "kapsula.android.application.compose" }
+kapsula-kotlin-serialization = { id = "kapsula.kotlin.serialization" }

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reliability_channel_name">Status da cápsula</string>
+    <string name="reliability_channel_description">Notificações de status da cápsula e recuperação do serviço</string>
+    <string name="reliability_service_title">A cápsula está em execução</string>
+    <string name="reliability_service_connected">Serviço de acessibilidade conectado</string>
+    <string name="reliability_service_disconnected">Serviço de acessibilidade desativado. Abra o Kapslux</string>
+    <string name="reliability_alert_title">A cápsula parou</string>
+    <string name="reliability_alert_text">Abra o Kapslux para restaurar a cápsula na tela</string>
+    <string name="reliability_fix_enable_island">Ative a cápsula na tela inicial</string>
+    <string name="reliability_fix_enable_accessibility">Ative o serviço de acessibilidade nas configurações do Android</string>
+    <string name="reliability_fix_queued">Verificação na fila</string>
+    <string name="reliability_fix_not_scheduled">Não foi possível agendar a verificação</string>
+    <string name="reliability_exit_unknown">Motivo desconhecido</string>
+    <string name="reliability_exit_exit_self">O app encerrou sozinho</string>
+    <string name="reliability_exit_signaled">Interrompido por um sinal do sistema</string>
+    <string name="reliability_exit_low_memory">Memória insuficiente</string>
+    <string name="reliability_exit_crash">Falha do app</string>
+    <string name="reliability_exit_crash_native">Falha de código nativo</string>
+    <string name="reliability_exit_anr">O app não respondia</string>
+    <string name="reliability_exit_initialization_failure">Falha na inicialização</string>
+    <string name="reliability_exit_permission_change">Permissões alteradas</string>
+    <string name="reliability_exit_excessive_resource_usage">Uso excessivo de recursos</string>
+    <string name="reliability_exit_user_requested">Fechado pelo usuário</string>
+    <string name="reliability_exit_user_stopped">Interrompido pelo usuário</string>
+    <string name="reliability_exit_dependency_died">Dependência interrompida</string>
+    <string name="reliability_exit_other">Outro motivo</string>
+    <string name="reliability_exit_freezer">Congelado pelo sistema</string>
+    <string name="reliability_exit_package_state_change">Estado do pacote alterado</string>
+    <string name="reliability_exit_package_updated">App atualizado</string>
+    <string name="reliability_exit_unknown_code">Motivo do encerramento %1$d</string>
+</resources>

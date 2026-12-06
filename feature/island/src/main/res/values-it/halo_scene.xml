@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="halo_scene_when">Quando Halo è visibile</string>
+    <string name="halo_scene_idle">Luce discreta a riposo</string>
+    <string name="halo_scene_idle_hint">Un anello statico quando non ci sono eventi compatibili attivi. Nessun avanzamento fittizio o animazione continua.</string>
+    <string name="halo_scene_priority">Quale evento occupa Halo?</string>
+    <string name="halo_scene_transfer">Prima i trasferimenti</string>
+    <string name="halo_scene_music">Prima la musica</string>
+    <string name="halo_scene_reminder">Prima gli impulsi dei promemoria</string>
+    <string name="halo_scene_transfer_hint">Download e trasferimenti mantengono l’anello. Negli altri casi musica, ricarica e promemoria seguono le regole normali.</string>
+    <string name="halo_scene_music_hint">La musica in riproduzione può subentrare ai trasferimenti dopo il passaggio iniziale della capsula. In pausa cede di nuovo l’anello.</string>
+    <string name="halo_scene_reminder_hint">Un promemoria non letto può occupare l’anello durante il breve impulso, poi riprende il trasferimento attuale.</string>
+    <string name="halo_scene_event_advanced">Effetti avanzati per evento</string>
+    <string name="halo_scene_orbit_preview">Anteprima transizione Orbit</string>
+    <string name="halo_scene_advanced_colors">Palette e gradienti avanzati</string>
+    <string name="halo_scene_transition">Transizione della fotocamera</string>
+    <string name="halo_scene_orbit">Orbit</string>
+    <string name="halo_scene_liquid">Liquid Morph</string>
+    <string name="halo_scene_legacy">Classic Fusion</string>
+    <string name="halo_scene_liquid_hint">Un anello esistente cresce fino al bordo della capsula e torna alla fotocamera quando si chiude.</string>
+    <string name="halo_scene_legacy_hint">Usa le precedenti impostazioni di fusione e dissolvenza.</string>
+    <string name="halo_scene_transition_preview">Anteprima dal vivo della transizione</string>
+    <string name="halo_scene_gallery_hint">Tocca un anello per animare il campione.</string>
+    <string name="halo_scene_fit_camera">Segui il contorno calibrato della fotocamera</string>
+    <string name="halo_scene_fit_camera_hint">Usa il contorno fotocamera della capsula senza distanza. Disattiva per regolare manualmente raggio e spazio. Bagliore e spessore restano regolabili.</string>
+    <string name="halo_scene_ripple">Ripple</string>
+    <string name="halo_scene_particles">Particles</string>
+    <string name="halo_scene_ripple_hint">Onde delicate seguono il passaggio della capsula e tornano all’obiettivo.</string>
+    <string name="halo_scene_particles_hint">Frammenti di luce si muovono verso la capsula e tornano con il suo movimento.</string>
+</resources>

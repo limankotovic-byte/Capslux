@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="behavior_screen_title">Verhalten</string>
+    <string name="behavior_screen_subtitle">Tippen und Gesten</string>
+    <string name="behavior_reset_gestures">Gesten zurücksetzen</string>
+    <string name="behavior_taps_section">Tippen und Gesten</string>
+    <string name="behavior_taps_hint">Wähle, was beim Tippen auf die eingeklappte Kapsel passiert.</string>
+    <string name="behavior_gesture_tap">Tippen</string>
+    <string name="behavior_gesture_double_tap">Doppeltippen</string>
+    <string name="behavior_gesture_long_press">Lange drücken</string>
+    <string name="behavior_gesture_swipe_left">Nach links wischen</string>
+    <string name="behavior_gesture_swipe_right">Nach rechts wischen</string>
+    <string name="behavior_gesture_swipe_down">Nach unten wischen</string>
+    <string name="behavior_action_picker_title">Aktion für die Geste wählen</string>
+    <string name="behavior_gesture_missing">Geste nicht gefunden</string>
+    <string name="behavior_back">Zurück</string>
+    <string name="behavior_rules_section">Regeln</string>
+    <string name="behavior_rules_row_title">Regeln</string>
+    <string name="behavior_rules_hint">Weise einer Geste die Aktion Regeln zu, um automatisch anhand deiner Bedingungen eine Aktion auszuwählen.</string>
+    <string name="behavior_rules_empty">Keine Regeln</string>
+    <string name="behavior_rules_subtitle">%1$d Regel(n) · %2$d aktiv</string>
+    <string name="behavior_widget_section">Widget</string>
+    <string name="behavior_widget_section_hint">Wähle ein Widget für die ausgeklappte Karte.</string>
+    <string name="behavior_widget_title">Widget in der Kapsel</string>
+    <string name="behavior_widget_selected">Widget ausgewählt</string>
+    <string name="behavior_widget_not_selected">Kein Widget ausgewählt</string>
+    <string name="behavior_widget_screen_subtitle">WIDGET AUF DER KARTE ANZEIGEN</string>
+    <string name="behavior_widget_screen_hint">Weise einer Geste die Aktion Widgets zu. Nach Bestätigung der Systemberechtigung erscheint das gewählte Widget in der Karte.</string>
+    <string name="behavior_widget_current">Aktuelles Widget</string>
+    <string name="behavior_widget_remove">Entfernen</string>
+    <string name="behavior_widget_providers_empty">Das System stellt keine Widgets bereit</string>
+    <string name="behavior_widget_providers_hint">Installierte Widgets: Tippe auf einen Eintrag, um den Systemdialog zum Verknüpfen zu öffnen.</string>
+    <string name="behavior_widget_none">Nicht ausgewählt</string>
+    <string name="behavior_widget_unavailable">Widget nicht verfügbar</string>
+    <string name="behavior_assign_selected">Aktion der ausgewählten Geste zuweisen</string>
+    <string name="behavior_feedback_section">Rückmeldung</string>
+    <string name="behavior_haptic">Haptisches Feedback</string>
+    <string name="behavior_haptic_hint">Kurze Vibration beim Ausführen einer Aktion</string>
+    <string name="behavior_require_unlock">Entsperrung erforderlich</string>
+    <string name="behavior_require_unlock_hint">Bei gesperrtem Bildschirm keine Gesten ausführen</string>
+</resources>

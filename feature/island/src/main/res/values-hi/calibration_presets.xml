@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="island_position_defaults">डिफ़ॉल्ट सेटिंग बहाल करें</string>
+    <string name="island_position_preset_title">कैलिब्रेशन प्रीसेट</string>
+    <string name="island_position_preset_hint">कैमरे का संरेखण और कैप्सूल का आकार सहेजें। प्रीसेट सेटिंग बैकअप में शामिल है।</string>
+    <string name="island_position_preset_saved">प्रीसेट सहेजा गया। डिफ़ॉल्ट बहाल करने पर भी यह बना रहेगा।</string>
+    <string name="island_position_preset_save">प्रीसेट सहेजें</string>
+    <string name="island_position_preset_update">प्रीसेट अपडेट करें</string>
+    <string name="island_position_preset_restore">सहेजा गया प्रीसेट लागू करें</string>
+    <string name="island_position_preset_delete">प्रीसेट हटाएँ</string>
+</resources>

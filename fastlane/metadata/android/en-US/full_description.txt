@@ -1,0 +1,7 @@
+Capslux is a customizable Dynamic Island and Smart Halo for Android 13 and later. It displays system events, notifications, music and charging status near the camera cutout.
+
+Adjust the capsule position, shape, gestures and animations. Choose from animated and static themes, control media playback, use Quick Dock, and back up settings. The interface supports 15 languages.
+
+Accessibility access is needed to display the overlay; notification access enables notification and media cards. Optional permissions enable additional device events. Settings are stored locally. Diagnostic reports are previewed and shared only by choice.
+
+Capslux is open source under the Apache License 2.0.

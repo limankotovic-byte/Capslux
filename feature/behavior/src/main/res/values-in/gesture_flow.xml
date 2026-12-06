@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="behavior_flow_subtitle">Cara lebih mudah mengontrol kapsul</string>
+    <string name="behavior_flow_tap">Ketuk</string>
+    <string name="behavior_flow_left">Usap ke kiri</string>
+    <string name="behavior_flow_right">Usap ke kanan</string>
+    <string name="behavior_flow_tutorial">Kapsul, Halo, dan kamera berbagi penetapan gestur. Pilih keadaan untuk pratinjau. Tekan lama selalu membuka riwayat notifikasi.</string>
+    <string name="behavior_flow_custom">Gestur kustom</string>
+    <string name="behavior_flow_music">Gestur musik</string>
+    <string name="behavior_flow_music_hint">Saat Halo dinonaktifkan dan musik diputar di kapsul, usapan mengganti lagu. Jika tidak, tindakan pilihan Anda berlaku.</string>
+    <string name="behavior_flow_fallback">Di luar pemutaran musik (atau saat gestur musik nonaktif)</string>
+    <string name="behavior_flow_dock_hint">Pilih pintasan untuk Quick Dock. Tetapkan Quick Dock ke gestur apa pun yang dapat disesuaikan.</string>
+    <string name="behavior_flow_selected">Dipilih</string>
+    <string name="behavior_gesture_triple_tap">Ketuk tiga kali</string>
+    <string name="behavior_camera_touch">Sentuhan kamera</string>
+    <string name="behavior_camera_touch_hint">Gunakan gestur di dekat kamera meskipun kapsul tersembunyi.</string>
+    <string name="behavior_history_fixed">Riwayat notifikasi</string>
+    <string name="behavior_halo_swipes">Halo aktif. Usapan menjalankan tindakan pilihan Anda; ketuk cincin untuk kontrol media.</string>
+    <string name="behavior_scene_capsule">Kapsul</string>
+    <string name="behavior_scene_camera">Kamera</string>
+    <string name="behavior_guide_state">1 · Pilih keadaan kamera</string>
+    <string name="behavior_guide_gesture">2 · Pilih gestur</string>
+    <string name="behavior_dock_capacity">%1$d dari %2$d pintasan</string>
+    <string name="behavior_dock_add">Tambah pintasan</string>
+    <string name="behavior_short_tap">Ketuk</string>
+    <string name="behavior_short_double">2 ketukan</string>
+    <string name="behavior_short_triple">3 ketukan</string>
+    <string name="behavior_short_hold">Tahan</string>
+    <string name="behavior_short_left">Kiri</string>
+    <string name="behavior_short_right">Kanan</string>
+    <string name="behavior_app_search">Cari aplikasi</string>
+    <string name="behavior_apps_loading">Memuat aplikasi…</string>
+    <string name="behavior_apps_empty">Tidak ada aplikasi yang cocok</string>
+    <string name="behavior_app_window_title">Pilih aplikasi</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_title">Yedekleme</string>
+    <string name="backup_subtitle">SAF ÜZERİNDEN JSON</string>
+    <string name="backup_file_section">Ayar dosyası</string>
+    <string name="backup_file_hint">Dışa aktarma tüm ayarları kapsula-settings.json dosyasına kaydeder. Tam yedek tüm ayarların, kısmi yedek ise yalnızca dosyada belirtilen bölümlerin üzerine yazar.</string>
+    <string name="backup_export">Dosyaya aktar</string>
+    <string name="backup_import">Dosyadan içe aktar</string>
+    <string name="backup_privacy_hint">Dosyayı kendin taşırsın; ayarlar hiçbir zaman buluta veya bir sunucuya gönderilmez.</string>
+    <string name="backup_current_section">Mevcut ayarlar</string>
+    <string name="backup_alerts_row">Etkin uyarılar</string>
+    <string name="backup_theme_row">Tema</string>
+    <string name="backup_hidden_apps_row">Hariç tutulan uygulamalar</string>
+    <string name="backup_gestures_row">Atanan hareketler</string>
+    <string name="backup_alerts_count">%2$d öğeden %1$d</string>
+    <string name="backup_theme_value">%1$s · %2$s</string>
+    <string name="backup_mode_light">açık</string>
+    <string name="backup_mode_dark">koyu</string>
+    <string name="backup_mode_system">sistem</string>
+    <string name="backup_exported">Ayarlar kaydedildi</string>
+    <string name="backup_imported">Ayarlar geri yüklendi</string>
+    <string name="backup_failed_message">Başarısız: %1$s</string>
+    <string name="backup_missing_file">seçilen dosyaya erişilemiyor</string>
+    <string name="backup_unreadable_file">seçilen dosya okunamadı</string>
+</resources>

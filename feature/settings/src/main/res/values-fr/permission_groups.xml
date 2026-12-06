@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_permission_group_core">Indispensable</string>
+    <string name="settings_permission_group_core_hint">Nécessaire uniquement pour afficher l’île au-dessus des autres applications.</string>
+    <string name="settings_permission_group_recommended">Recommandé</string>
+    <string name="settings_permission_group_recommended_hint">Pour la musique, les notifications en direct et un fonctionnement fiable en arrière-plan. Vous pouvez ignorer ces autorisations.</string>
+    <string name="settings_permission_group_optional">Fonctions facultatives</string>
+    <string name="settings_permission_group_optional_hint">Activez uniquement les fonctions souhaitées. L’île fonctionne aussi sans ces autorisations.</string>
+    <string name="settings_permission_recommended_status">Recommandé · non accordé</string>
+    <string name="settings_permission_optional_status">Facultatif · non accordé</string>
+</resources>

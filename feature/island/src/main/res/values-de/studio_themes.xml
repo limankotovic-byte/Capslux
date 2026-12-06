@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="studio_bordeaux_porcelain_hint">Kirschrotes Porzellan und Kupfer</string>
+    <string name="studio_polar_reef_hint">Eisblaues Riff und mintfarbene Strömungen</string>
+    <string name="studio_prism_overdrive_hint">Vierfarbiges Spektralglas</string>
+    <string name="studio_matcha_atelier_hint">Natürlicher matter Ton und Teegrau-Grün</string>
+    <string name="studio_scarlet_alloy_hint">Gebürstetes Metall und scharlachrote Bedienelemente</string>
+    <string name="studio_opal_aura_hint">Perlmuttlicht auf getöntem Glas</string>
+    <string name="studio_amber_terminal_hint">Bernsteinfarbene Instrumente und Technikraster</string>
+    <string name="studio_paper_circuit_hint">Editorial-Papier und schwarze Tinte</string>
+    <string name="studio_kintsugi_hint">Keramiklack mit goldenen Nähten</string>
+    <string name="studio_mochi_clay_hint">Weich geformter pastellfarbener Ton</string>
+    <string name="studio_pop_fiction_hint">Comic-Panels und Rasterpunkte</string>
+    <string name="studio_thermal_flux_hint">Wärmefelder und fließende Konturen</string>
+    <string name="studio_copper_relic_hint">Patiniertes Kupfer und mechanische Ränder</string>
+    <string name="studio_holographic_chrome_hint">Spiegelchrom und spektrale Facetten</string>
+    <string name="studio_cathedral_glass_hint">Buntglas mit Metallnähten</string>
+    <string name="studio_bioluminescence_hint">Lebendiges Licht und organische Fäden</string>
+    <string name="studio_lava_lounge_hint">Warme fließende Formen und Retro-Farbflächen</string>
+    <string name="studio_midnight_bloom_hint">Samtige Nachtblüten und feine Blattadern</string>
+    <string name="studio_collections_title">Kollektionen</string>
+    <string name="studio_collection_standard">Standard</string>
+    <string name="studio_collection_premium">Premium</string>
+    <string name="studio_collection_art_house">Art House</string>
+    <string name="studio_collection_unusual">Ungewöhnlich</string>
+    <string name="studio_collection_standard_subtitle">Für jeden Tag</string>
+    <string name="studio_collection_premium_subtitle">Materialien und Licht</string>
+    <string name="studio_collection_art_house_subtitle">Künstlerische Editionen</string>
+    <string name="studio_collection_unusual_subtitle">Unerwartete Farben</string>
+    <string name="studio_collection_count">Designs: %1$d</string>
+    <string name="studio_sakura_reverie_hint">Blühende Sakura, Sternenlicht und geformtes Perlglas</string>
+    <string name="studio_collection_thematic">Thematisch</string>
+    <string name="studio_collection_thematic_subtitle">Eigenständige Welten</string>
+    <string name="studio_scene_motion">Lebendige Kunst</string>
+    <string name="studio_scene_static">Statisch</string>
+    <string name="studio_scene_eco">Sparsam</string>
+    <string name="studio_scene_full">Voll</string>
+    <string name="studio_midnight_snowfall_hint">Goldener Mond, Festlichter und sich sammelnder Schnee, der auf Berührung reagiert</string>
+    <string name="studio_rain_veil_hint">Regnerische Stadt, nasses Glas, gleitende Tropfen und flüssige Blasenregler</string>
+</resources>

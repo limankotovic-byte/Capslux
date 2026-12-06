@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_action_open">Aç</string>
+    <string name="core_back">Geri</string>
+    <string name="core_reset">Sıfırla</string>
+    <string name="core_support_project">Projeyi destekle</string>
+    <string name="core_action_decrease">Azalt</string>
+    <string name="core_action_increase">Artır</string>
+    <string name="core_center_button">Ortala</string>
+    <string name="core_center_island">Kapsülü ortala</string>
+    <string name="core_shift_up">Kapsülü yukarı taşı</string>
+    <string name="core_shift_left">Kapsülü sola taşı</string>
+    <string name="core_shift_right">Kapsülü sağa taşı</string>
+    <string name="core_shift_down">Kapsülü aşağı taşı</string>
+    <string name="core_percent_value">%1$d %%</string>
+    <string name="core_sample_charging_title">Şarj başladı</string>
+    <string name="core_sample_battery_value">Pil %1$s</string>
+    <string name="core_sample_volume_title">Ses düzeyi</string>
+    <string name="core_section_background">Arka plan</string>
+    <string name="core_bg_opacity">Arka plan opaklığı</string>
+    <string name="core_corner_radius">Köşe yarıçapı</string>
+    <string name="core_shadow_intensity">Gölge yoğunluğu</string>
+    <string name="core_section_outline">Kontur</string>
+    <string name="core_outline_width">Kontur genişliği</string>
+    <string name="core_outline_opacity">Kontur opaklığı</string>
+    <string name="core_icon_variant_description">Simge seçeneği %1$d</string>
+    <string name="core_add_icon">Simge ekle</string>
+    <string name="core_fix">Düzelt</string>
+    <string name="core_selected">seçili</string>
+    <string name="core_shortcut_title">Kısayol: %1$s</string>
+    <string name="core_shortcut_which_app">Kısayol için uygulama seç</string>
+    <string name="core_open_which_app">Açılacak uygulamayı seç</string>
+    <string name="core_no_apps_with_shortcuts">Ana ekran kısayolu olan uygulama bulunamadı.</string>
+    <string name="core_no_shortcuts">Bu uygulamanın kısayolu yok. Başka bir uygulama veya normal açma eylemini seç.</string>
+    <string name="core_search_apps">Uygulama ara…</string>
+    <string name="core_search_actions">Eylem ara…</string>
+    <string name="core_search_nothing_found">Sonuç bulunamadı. Başka bir kelime dene.</string>
+    <string name="core_search_nothing_found_category">Sonuç bulunamadı. Başka bir kelime veya kategori dene.</string>
+    <string name="core_category_island">Kapsül</string>
+    <string name="core_category_media">Medya</string>
+    <string name="core_category_apps">Uygulamalar</string>
+    <string name="core_back_to_actions">Eylemlere dön</string>
+    <string name="core_a11y_preview_collapsed">Kapsül önizlemesi: daraltılmış</string>
+    <string name="core_a11y_preview_expanded">Kapsül önizlemesi: genişletilmiş</string>
+    <string name="core_a11y_accent">Vurgu rengi: %2$d renkten %1$d</string>
+    <string name="core_a11y_expanded">Genişletilmiş</string>
+    <string name="core_a11y_collapsed">Daraltılmış</string>
+    <string name="core_category_shortcuts">Kısayollar</string>
+    <string name="core_category_navigation">Gezinme</string>
+    <string name="core_category_system">Sistem</string>
+    <string name="core_category_controls">Denetimler</string>
+    <plurals name="core_unexpected_close_count">
+        <item quantity="one">Son 24 saatte %1$d kez beklenmedik şekilde kapandı</item>
+        <item quantity="other">Son 24 saatte %1$d kez beklenmedik şekilde kapandı</item>
+    </plurals>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="island_position_defaults">Ripristina valori predefiniti</string>
+    <string name="island_position_preset_title">Preset di calibrazione</string>
+    <string name="island_position_preset_hint">Salva l’allineamento della fotocamera e le dimensioni della capsula. Il preset è incluso nei backup delle impostazioni.</string>
+    <string name="island_position_preset_saved">Preset salvato. Il ripristino dei valori predefiniti lo conserva.</string>
+    <string name="island_position_preset_save">Salva preset</string>
+    <string name="island_position_preset_update">Aggiorna preset</string>
+    <string name="island_position_preset_restore">Applica preset salvato</string>
+    <string name="island_position_preset_delete">Elimina preset</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_title">备份</string>
+    <string name="backup_subtitle">通过 SAF 使用 JSON</string>
+    <string name="backup_file_section">设置文件</string>
+    <string name="backup_file_hint">导出会将所有设置保存到 kapsula-settings.json。完整备份会覆盖全部设置；分项备份只覆盖文件中列出的设置项。</string>
+    <string name="backup_export">导出到文件</string>
+    <string name="backup_import">从文件导入</string>
+    <string name="backup_privacy_hint">文件由你手动传输，设置绝不会上传到云端或服务器。</string>
+    <string name="backup_current_section">当前设置</string>
+    <string name="backup_alerts_row">已启用的提醒</string>
+    <string name="backup_theme_row">主题</string>
+    <string name="backup_hidden_apps_row">隐藏胶囊的应用</string>
+    <string name="backup_gestures_row">已配置的手势</string>
+    <string name="backup_alerts_count">%2$d 项中的 %1$d 项</string>
+    <string name="backup_theme_value">%1$s · %2$s</string>
+    <string name="backup_mode_light">浅色</string>
+    <string name="backup_mode_dark">深色</string>
+    <string name="backup_mode_system">跟随系统</string>
+    <string name="backup_exported">设置已保存</string>
+    <string name="backup_imported">设置已恢复</string>
+    <string name="backup_failed_message">操作失败：%1$s</string>
+    <string name="backup_missing_file">无法访问所选文件</string>
+    <string name="backup_unreadable_file">无法读取所选文件</string>
+</resources>

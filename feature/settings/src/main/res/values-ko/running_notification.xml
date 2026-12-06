@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_running_notification_title">실행 중 알림</string>
+    <string name="settings_running_notification_hint">Android 설정에서 이 알림 카테고리를 끄면 상시 상태 알림을 숨길 수 있습니다. 캡슐과 복구 알림은 계속 활성화됩니다.</string>
+</resources>

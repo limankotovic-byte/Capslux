@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="studio_bordeaux_porcelain_hint">Вишнева порцеляна й мідь</string>
+    <string name="studio_polar_reef_hint">Крижано-блакитний риф і м’ятні течії</string>
+    <string name="studio_prism_overdrive_hint">Чотириколірне спектральне скло</string>
+    <string name="studio_matcha_atelier_hint">Природна матова глина й чайні зелені тони</string>
+    <string name="studio_scarlet_alloy_hint">Шліфований сплав і багряні елементи керування</string>
+    <string name="studio_opal_aura_hint">Перламутрове світло на тонованому склі</string>
+    <string name="studio_amber_terminal_hint">Бурштинові прилади й технічна сітка</string>
+    <string name="studio_paper_circuit_hint">Редакційний папір і чорне чорнило</string>
+    <string name="studio_kintsugi_hint">Лакована кераміка із золотими швами</string>
+    <string name="studio_mochi_clay_hint">М’яка пастельна формована глина</string>
+    <string name="studio_pop_fiction_hint">Панелі коміксів і растрові крапки</string>
+    <string name="studio_thermal_flux_hint">Теплові поля й плинні контури</string>
+    <string name="studio_copper_relic_hint">Патинована мідь і механічні обідки</string>
+    <string name="studio_holographic_chrome_hint">Дзеркальний хром і спектральні грані</string>
+    <string name="studio_cathedral_glass_hint">Кольорове скло з металевими швами</string>
+    <string name="studio_bioluminescence_hint">Живе світло й органічні нитки</string>
+    <string name="studio_lava_lounge_hint">Теплі плинні форми й ретрокольорові блоки</string>
+    <string name="studio_midnight_bloom_hint">Оксамитові нічні пелюстки й тонкі прожилки</string>
+    <string name="studio_collections_title">Колекції</string>
+    <string name="studio_collection_standard">Стандартні</string>
+    <string name="studio_collection_premium">Преміальні</string>
+    <string name="studio_collection_art_house">Артхаус</string>
+    <string name="studio_collection_unusual">Незвичайні</string>
+    <string name="studio_collection_standard_subtitle">На щодень</string>
+    <string name="studio_collection_premium_subtitle">Матеріали й світло</string>
+    <string name="studio_collection_art_house_subtitle">Мистецькі видання</string>
+    <string name="studio_collection_unusual_subtitle">Несподівані кольори</string>
+    <string name="studio_collection_count">Тем: %1$d</string>
+    <string name="studio_sakura_reverie_hint">Квітуча сакура, зоряне світло й перламутрове скло</string>
+    <string name="studio_collection_thematic">Тематичні</string>
+    <string name="studio_collection_thematic_subtitle">Авторські світи</string>
+    <string name="studio_scene_motion">Живе мистецтво</string>
+    <string name="studio_scene_static">Статичне</string>
+    <string name="studio_scene_eco">Економне</string>
+    <string name="studio_scene_full">Повне</string>
+    <string name="studio_midnight_snowfall_hint">Золотий місяць, святкові вогні й сніг, що накопичується та реагує на дотик</string>
+    <string name="studio_rain_veil_hint">Дощове місто, мокре скло, краплі, що стікають, і рідкі бульбашки керування</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">Главная</string>
+    <string name="nav_island">Капсула</string>
+    <string name="nav_behavior">Поведение</string>
+    <string name="nav_settings">Настройки</string>
+    <string name="nav_support">Поддержать проект</string>
+    <!-- Короткая подпись для боковой панели: полная не помещается в рейл. -->
+    <string name="nav_support_short">Поддержать</string>
+    <string name="nav_back">Назад</string>
+    <string name="unknown_screen">Экран «%1$s» не найден</string>
+</resources>

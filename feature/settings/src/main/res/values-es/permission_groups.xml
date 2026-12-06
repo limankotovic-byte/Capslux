@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_permission_group_core">Esencial</string>
+    <string name="settings_permission_group_core_hint">Solo se requiere para mostrar la isla sobre otras aplicaciones.</string>
+    <string name="settings_permission_group_recommended">Recomendado</string>
+    <string name="settings_permission_group_recommended_hint">Para música, notificaciones en tiempo real y funcionamiento fiable en segundo plano. Puedes omitir estos permisos.</string>
+    <string name="settings_permission_group_optional">Funciones opcionales</string>
+    <string name="settings_permission_group_optional_hint">Activa solo las funciones que quieras. La isla sigue funcionando sin estos permisos.</string>
+    <string name="settings_permission_recommended_status">Recomendado · no concedido</string>
+    <string name="settings_permission_optional_status">Opcional · no concedido</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="support_title">Soutenir le projet</string>
+    <string name="support_subtitle">FAIT AVEC SOIN</string>
+    <string name="support_intro">Capslux est entièrement gratuit. Sans publicité, abonnement ni fonctionnalité verrouillée. Si vous aimez l’application, vous pouvez contribuer à son développement à votre façon.</string>
+    <string name="support_help_section">Un petit geste</string>
+    <string name="support_bullet">— %1$s</string>
+    <string name="support_help_review">Parlez de Capslux à vos proches</string>
+    <string name="support_help_bug">Aidez à améliorer Capslux</string>
+    <string name="support_help_translate">Participez aux traductions</string>
+    <string name="support_help_idea">Proposez une idée ou signalez un bug</string>
+    <string name="support_help_star">Ajoutez une étoile sur GitHub</string>
+    <string name="support_hint">Merci d’être là. Chaque geste de soutien compte.</string>
+    <string name="support_coffee">Un café</string>
+    <string name="support_coffee_hint">Si vous souhaitez remercier le développeur, vous pouvez lui offrir un café. Les liens de don seront ajoutés plus tard.</string>
+    <string name="support_share">Partager Capslux</string>
+    <string name="support_share_text">Capslux : une capsule personnalisable pour la caméra et Smart Halo, entièrement gratuits.</string>
+</resources>

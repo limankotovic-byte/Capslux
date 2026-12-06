@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="halo_scene_when">Quand Halo est visible</string>
+    <string name="halo_scene_idle">Lumière discrète au repos</string>
+    <string name="halo_scene_idle_hint">Un anneau statique lorsqu’aucun événement compatible n’est actif. Pas de progression fictive ni d’animation continue.</string>
+    <string name="halo_scene_priority">Quel événement occupe Halo ?</string>
+    <string name="halo_scene_transfer">Transferts d’abord</string>
+    <string name="halo_scene_music">Musique d’abord</string>
+    <string name="halo_scene_reminder">Rappels lumineux d’abord</string>
+    <string name="halo_scene_transfer_hint">Les téléchargements et transferts gardent l’anneau. Sinon, la musique, la charge et les rappels suivent leurs règles habituelles.</string>
+    <string name="halo_scene_music_hint">La musique en cours peut prendre le relais après le passage initial de la capsule. En pause, elle cède à nouveau l’anneau.</string>
+    <string name="halo_scene_reminder_hint">Un rappel non lu peut occuper l’anneau pendant sa courte pulsation, puis le transfert actuel reprend.</string>
+    <string name="halo_scene_event_advanced">Effets avancés par événement</string>
+    <string name="halo_scene_orbit_preview">Aperçu de la transition Orbit</string>
+    <string name="halo_scene_advanced_colors">Palettes et dégradés avancés</string>
+    <string name="halo_scene_transition">Transition autour de la caméra</string>
+    <string name="halo_scene_orbit">Orbit</string>
+    <string name="halo_scene_liquid">Liquid Morph</string>
+    <string name="halo_scene_legacy">Classic Fusion</string>
+    <string name="halo_scene_liquid_hint">L’anneau existant grandit jusqu’au bord de la capsule et revient vers la caméra à la fermeture.</string>
+    <string name="halo_scene_legacy_hint">Utiliser les anciens réglages de fusion et de fondu.</string>
+    <string name="halo_scene_transition_preview">Aperçu en direct de la transition</string>
+    <string name="halo_scene_gallery_hint">Touchez un anneau pour animer son exemple.</string>
+    <string name="halo_scene_fit_camera">Suivre le contour calibré de la caméra</string>
+    <string name="halo_scene_fit_camera_hint">Utilise le contour caméra de la capsule sans espace. Désactivez pour régler manuellement rayon et distance. Lueur et épaisseur restent réglables.</string>
+    <string name="halo_scene_ripple">Ripple</string>
+    <string name="halo_scene_particles">Particles</string>
+    <string name="halo_scene_ripple_hint">De douces vagues suivent le passage de la capsule, puis reviennent vers l’objectif.</string>
+    <string name="halo_scene_particles_hint">Des fragments lumineux se déplacent vers la capsule et reviennent avec elle.</string>
+</resources>

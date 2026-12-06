@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_permission_group_core">必須</string>
+    <string name="settings_permission_group_core_hint">他のアプリの上にアイランドを表示する場合にのみ必要です。</string>
+    <string name="settings_permission_group_recommended">推奨</string>
+    <string name="settings_permission_group_recommended_hint">音楽、リアルタイム通知、安定したバックグラウンド動作に使用します。スキップできます。</string>
+    <string name="settings_permission_group_optional">オプション機能</string>
+    <string name="settings_permission_group_optional_hint">必要な機能だけ有効にしてください。これらの権限がなくてもアイランドは動作します。</string>
+    <string name="settings_permission_recommended_status">推奨 · 未許可</string>
+    <string name="settings_permission_optional_status">任意 · 未許可</string>
+</resources>

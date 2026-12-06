@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_app_name" translatable="false">Capslux</string>
+    <string name="home_status_disabled">Off</string>
+    <string name="home_status_permission_needed">Permission needed</string>
+    <string name="home_status_active">Active</string>
+    <string name="home_preview_expanded">Card expanded</string>
+    <string name="home_preview_collapsed_hint">Tap the preview to expand</string>
+    <string name="home_alerts_section">Alerts</string>
+    <string name="home_alerts_hint">Choose an event to customize its appearance and display duration.</string>
+    <string name="home_alerts_enabled_count">Alerts on: %1$d of %2$d</string>
+    <string name="home_alerts_no_limit">All alert types are available for free.</string>
+    <string name="home_service_warning">Enable the accessibility service to show the capsule.</string>
+    <string name="home_accessibility_banner">Enable the accessibility service to use the capsule.</string>
+    <string name="home_enable_service">Turn on</string>
+    <string name="home_media_subtitle">Artwork, title, progress, and playback controls</string>
+
+    <string name="home_group_battery">Battery and power</string>
+    <string name="home_group_network">Network and signal</string>
+    <string name="home_group_bluetooth_usb">Bluetooth and USB</string>
+    <string name="home_group_sound_screen">Sound and display</string>
+    <string name="home_group_privacy">Privacy</string>
+    <string name="home_group_apps">Apps</string>
+    <string name="home_group_media">Media and music</string>
+
+    <string name="home_back">Back</string>
+    <string name="home_ongoing_title">Live activities</string>
+    <string name="home_ongoing_description">Navigation, calls and timers stay in the capsule while their notifications are active.</string>
+    <string name="home_ongoing_enabled">Show live activities</string>
+    <string name="home_ongoing_sample_title">Route in progress</string>
+    <string name="home_ongoing_sample_detail">Next turn in 400 m</string>
+    <string name="home_ongoing_customize">Customize live events</string>
+    <string name="home_ongoing_close">Hide categories</string>
+    <string name="home_ongoing_navigation">Navigation</string>
+    <string name="home_ongoing_calls">Ongoing calls</string>
+    <string name="home_ongoing_timers">Timers and stopwatches</string>
+    <string name="home_ongoing_other">Other persistent notifications</string>
+    <string name="home_ongoing_other_hint">Opt-in. System and background tasks may appear too.</string>
+    <string name="home_ongoing_transfer_hint">File transfers and music continue using their specialized Halo and media integrations.</string>
+    <string name="home_ongoing_running">Now: %1$s</string>
+    <string name="home_ongoing_idle">No active live event. The preview below is a demo.</string>
+    <string name="home_ongoing_collapsed">Collapsed</string>
+    <string name="home_ongoing_expanded">Expanded</string>
+    <string name="home_ongoing_accent">Live card accent</string>
+    <string name="home_ongoing_accent_theme">Theme</string>
+    <string name="home_ongoing_accent_blue">Blue</string>
+    <string name="home_ongoing_accent_violet">Violet</string>
+    <string name="home_ongoing_accent_mint">Mint</string>
+</resources>

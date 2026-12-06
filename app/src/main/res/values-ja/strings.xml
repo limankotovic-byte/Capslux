@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">ホーム</string>
+    <string name="nav_island">カプセル</string>
+    <string name="nav_behavior">動作</string>
+    <string name="nav_settings">設定</string>
+    <string name="nav_support">プロジェクトを応援</string>
+    <string name="nav_support_short">応援</string>
+    <string name="nav_back">戻る</string>
+    <string name="unknown_screen">画面が見つかりません：%1$s</string>
+</resources>

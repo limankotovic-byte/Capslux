@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_action_open">Apri</string>
+    <string name="core_back">Indietro</string>
+    <string name="core_reset">Ripristina</string>
+    <string name="core_support_project">Sostieni il progetto</string>
+    <string name="core_action_decrease">Riduci</string>
+    <string name="core_action_increase">Aumenta</string>
+    <string name="core_center_button">Centra</string>
+    <string name="core_center_island">Centra la capsula</string>
+    <string name="core_shift_up">Sposta la capsula in alto</string>
+    <string name="core_shift_left">Sposta la capsula a sinistra</string>
+    <string name="core_shift_right">Sposta la capsula a destra</string>
+    <string name="core_shift_down">Sposta la capsula in basso</string>
+    <string name="core_percent_value">%1$d %%</string>
+    <string name="core_sample_charging_title">Ricarica avviata</string>
+    <string name="core_sample_battery_value">Batteria %1$s</string>
+    <string name="core_sample_volume_title">Volume</string>
+    <string name="core_section_background">Sfondo</string>
+    <string name="core_bg_opacity">Opacità dello sfondo</string>
+    <string name="core_corner_radius">Raggio degli angoli</string>
+    <string name="core_shadow_intensity">Intensità dell’ombra</string>
+    <string name="core_section_outline">Contorno</string>
+    <string name="core_outline_width">Spessore del contorno</string>
+    <string name="core_outline_opacity">Opacità del contorno</string>
+    <string name="core_icon_variant_description">Variante icona %1$d</string>
+    <string name="core_add_icon">Aggiungi icona</string>
+    <string name="core_fix">Correggi</string>
+    <string name="core_selected">selezionato</string>
+    <string name="core_shortcut_title">Scorciatoia: %1$s</string>
+    <string name="core_shortcut_which_app">Scegli l’app per la scorciatoia</string>
+    <string name="core_open_which_app">Scegli l’app da aprire</string>
+    <string name="core_no_apps_with_shortcuts">Non è stata trovata alcuna app con scorciatoie nella schermata Home.</string>
+    <string name="core_no_shortcuts">Quest’app non ha scorciatoie. Scegline un’altra oppure usa la normale azione di apertura.</string>
+    <string name="core_search_apps">Cerca app…</string>
+    <string name="core_search_actions">Cerca azioni…</string>
+    <string name="core_search_nothing_found">Nessun risultato. Prova un’altra parola.</string>
+    <string name="core_search_nothing_found_category">Nessun risultato. Prova un’altra parola o categoria.</string>
+    <string name="core_category_island">Capsula</string>
+    <string name="core_category_media">Media</string>
+    <string name="core_category_apps">App</string>
+    <string name="core_back_to_actions">Torna alle azioni</string>
+    <string name="core_a11y_preview_collapsed">Anteprima capsula: contratta</string>
+    <string name="core_a11y_preview_expanded">Anteprima capsula: espansa</string>
+    <string name="core_a11y_accent">Colore di accento %1$d di %2$d</string>
+    <string name="core_a11y_expanded">Espansa</string>
+    <string name="core_a11y_collapsed">Contratta</string>
+    <string name="core_category_shortcuts">Scorciatoie</string>
+    <string name="core_category_navigation">Navigazione</string>
+    <string name="core_category_system">Sistema</string>
+    <string name="core_category_controls">Controlli</string>
+    <plurals name="core_unexpected_close_count">
+        <item quantity="one">Chiusura imprevista %1$d volta nelle ultime 24 ore</item>
+        <item quantity="other">Chiusura imprevista %1$d volte nelle ultime 24 ore</item>
+        <item quantity="many">Chiusura imprevista %1$d volte nelle ultime 24 ore</item>
+    </plurals>
+</resources>

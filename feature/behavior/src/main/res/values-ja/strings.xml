@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="behavior_screen_title">動作</string>
+    <string name="behavior_screen_subtitle">タップとジェスチャー</string>
+    <string name="behavior_reset_gestures">ジェスチャーをリセット</string>
+    <string name="behavior_taps_section">タップとジェスチャー</string>
+    <string name="behavior_taps_hint">折りたたんだカプセルをタップしたときの動作を選びます。</string>
+    <string name="behavior_gesture_tap">タップ</string>
+    <string name="behavior_gesture_double_tap">ダブルタップ</string>
+    <string name="behavior_gesture_long_press">長押し</string>
+    <string name="behavior_gesture_swipe_left">左にスワイプ</string>
+    <string name="behavior_gesture_swipe_right">右にスワイプ</string>
+    <string name="behavior_gesture_swipe_down">下にスワイプ</string>
+    <string name="behavior_action_picker_title">ジェスチャーの動作を選択</string>
+    <string name="behavior_gesture_missing">ジェスチャーが見つかりません</string>
+    <string name="behavior_back">戻る</string>
+    <string name="behavior_rules_section">ルール</string>
+    <string name="behavior_rules_row_title">ルール</string>
+    <string name="behavior_rules_hint">ジェスチャーに「ルール」を割り当てると、条件に応じて動作を自動で選択できます。</string>
+    <string name="behavior_rules_empty">ルールなし</string>
+    <string name="behavior_rules_subtitle">ルール %1$d 件 · 有効 %2$d 件</string>
+    <string name="behavior_widget_section">ウィジェット</string>
+    <string name="behavior_widget_section_hint">展開したカードに表示するウィジェットを選びます。</string>
+    <string name="behavior_widget_title">カプセル内のウィジェット</string>
+    <string name="behavior_widget_selected">ウィジェット選択済み</string>
+    <string name="behavior_widget_not_selected">ウィジェット未選択</string>
+    <string name="behavior_widget_screen_subtitle">カードにウィジェットを表示</string>
+    <string name="behavior_widget_screen_hint">ジェスチャーに「ウィジェット」を割り当ててください。システムの権限を確認すると、選んだウィジェットがカードに表示されます。</string>
+    <string name="behavior_widget_current">現在のウィジェット</string>
+    <string name="behavior_widget_remove">削除</string>
+    <string name="behavior_widget_providers_empty">利用できるウィジェットがありません</string>
+    <string name="behavior_widget_providers_hint">インストール済みウィジェット：項目をタップするとシステムの関連付け画面が開きます。</string>
+    <string name="behavior_widget_none">未選択</string>
+    <string name="behavior_widget_unavailable">ウィジェットを利用できません</string>
+    <string name="behavior_assign_selected">選択したジェスチャーに動作を割り当て</string>
+    <string name="behavior_feedback_section">フィードバック</string>
+    <string name="behavior_haptic">触覚フィードバック</string>
+    <string name="behavior_haptic_hint">動作の実行時に短く振動</string>
+    <string name="behavior_require_unlock">ロック解除が必要</string>
+    <string name="behavior_require_unlock_hint">画面がロックされている間はジェスチャーを実行しない</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transfer_sending">正在发送文件</string>
+    <string name="transfer_receiving">正在下载</string>
+    <string name="transfer_bluetooth">蓝牙传输</string>
+    <string name="transfer_kde_to_pc">正在发送至 KDE Connect</string>
+    <string name="transfer_kde_from_pc">正在从 KDE Connect 接收</string>
+    <string name="transfer_percent">%1$d%%</string>
+    <string name="transfer_amount">%1$s / %2$s</string>
+    <string name="transfer_source_kde">KDE Connect</string>
+    <string name="transfer_source_app">应用通知</string>
+    <string name="transfer_size_kb">%1$s KB</string>
+    <string name="transfer_size_mb">%1$s MB</string>
+    <string name="transfer_size_gb">%1$s GB</string>
+    <string name="transfer_speed_kb">%1$s KB/s</string>
+    <string name="transfer_speed_mb">%1$s MB/s</string>
+    <string name="transfer_speed_gb">%1$s GB/s</string>
+    <string name="store_downloading">正在下载应用</string>
+    <string name="store_installed">已安装</string>
+    <string name="store_updated">已更新</string>
+    <string name="transfer_download_completed">下载完成</string>
+</resources>

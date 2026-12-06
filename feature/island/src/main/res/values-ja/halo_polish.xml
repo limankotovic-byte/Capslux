@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="halo_polish_presets">配色</string>
+    <string name="halo_polish_downloads">ダウンロードと転送</string>
+    <string name="halo_polish_legacy_transition">従来の切り替え設定</string>
+    <string name="halo_polish_behavior">動作</string>
+    <string name="halo_polish_behavior_hint">優先順位、表示、アプリ、リソース使用量</string>
+    <string name="halo_polish_calls">通話</string>
+    <string name="halo_polish_result">完了とエラー</string>
+    <string name="halo_polish_notice_effect">通知エフェクト</string>
+    <string name="halo_polish_download_effect">ダウンロードエフェクト</string>
+    <string name="halo_polish_transfer_effect">転送エフェクト</string>
+    <string name="halo_polish_call_effect">通話エフェクト</string>
+    <string name="halo_polish_charge_effect">充電エフェクト</string>
+    <string name="halo_polish_error_effect">エラーエフェクト</string>
+    <string name="halo_polish_completion_effect">完了エフェクト</string>
+    <string name="halo_polish_music_effect">音楽エフェクト</string>
+</resources>

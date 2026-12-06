@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="island_position_waterdrop">Takik tetesan air (tengah)</string>
+    <string name="island_position_waterdrop_hint">Tengah tetap, sejajar tepi layar. Island membuka simetris dan Halo menggunakan kontur V.</string>
+    <string name="halo_waterdrop_auto">Kontur V dipilih otomatis untuk takik tetesan air. Transisi melingkar tetap tersimpan untuk kamera berlubang.</string>
+</resources>

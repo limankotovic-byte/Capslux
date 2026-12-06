@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_status_disabled">Wyłączona</string>
+    <string name="home_status_permission_needed">Wymagane uprawnienie</string>
+    <string name="home_status_active">Aktywna</string>
+    <string name="home_preview_expanded">Karta rozwinięta</string>
+    <string name="home_preview_collapsed_hint">Dotknij podglądu, aby rozwinąć</string>
+    <string name="home_alerts_section">Alerty</string>
+    <string name="home_alerts_hint">Wybierz zdarzenie, aby dostosować jego wygląd i czas wyświetlania.</string>
+    <string name="home_alerts_enabled_count">Aktywne alerty: %1$d z %2$d</string>
+    <string name="home_alerts_no_limit">Wszystkie rodzaje alertów są dostępne za darmo.</string>
+    <string name="home_service_warning">Włącz usługę ułatwień dostępu, aby wyświetlać kapsułę.</string>
+    <string name="home_accessibility_banner">Włącz usługę ułatwień dostępu, aby korzystać z kapsuły.</string>
+    <string name="home_enable_service">Włącz</string>
+    <string name="home_media_subtitle">Okładka, tytuł, postęp i sterowanie odtwarzaniem</string>
+    <string name="home_group_battery">Bateria i zasilanie</string>
+    <string name="home_group_network">Sieć i sygnał</string>
+    <string name="home_group_bluetooth_usb">Bluetooth i USB</string>
+    <string name="home_group_sound_screen">Dźwięk i ekran</string>
+    <string name="home_group_privacy">Prywatność</string>
+    <string name="home_group_apps">Aplikacje</string>
+    <string name="home_group_media">Multimedia i muzyka</string>
+    <string name="home_back">Wstecz</string>
+    <string name="home_ongoing_title">Aktywności na żywo</string>
+    <string name="home_ongoing_description">Nawigacja, połączenia i minutniki pozostają w kapsule, dopóki ich powiadomienia są aktywne.</string>
+    <string name="home_ongoing_enabled">Pokazuj aktywności na żywo</string>
+    <string name="home_ongoing_sample_title">Trasa w toku</string>
+    <string name="home_ongoing_sample_detail">Następny skręt za 400 m</string>
+    <string name="home_ongoing_customize">Dostosuj zdarzenia na żywo</string>
+    <string name="home_ongoing_close">Ukryj kategorie</string>
+    <string name="home_ongoing_navigation">Nawigacja</string>
+    <string name="home_ongoing_calls">Trwające połączenia</string>
+    <string name="home_ongoing_timers">Minutniki i stopery</string>
+    <string name="home_ongoing_other">Inne stałe powiadomienia</string>
+    <string name="home_ongoing_other_hint">Opcjonalne. Mogą pojawić się także zadania systemowe i działające w tle.</string>
+    <string name="home_ongoing_transfer_hint">Przesyłanie plików i muzyka nadal korzystają z wyspecjalizowanych integracji Halo i multimediów.</string>
+    <string name="home_ongoing_running">Teraz: %1$s</string>
+    <string name="home_ongoing_idle">Brak aktywnych zdarzeń na żywo. Poniższy podgląd to demonstracja.</string>
+    <string name="home_ongoing_collapsed">Zwinięta</string>
+    <string name="home_ongoing_expanded">Rozwinięta</string>
+    <string name="home_ongoing_accent">Akcent karty na żywo</string>
+    <string name="home_ongoing_accent_theme">Motyw</string>
+    <string name="home_ongoing_accent_blue">Niebieski</string>
+    <string name="home_ongoing_accent_violet">Fioletowy</string>
+    <string name="home_ongoing_accent_mint">Miętowy</string>
+</resources>

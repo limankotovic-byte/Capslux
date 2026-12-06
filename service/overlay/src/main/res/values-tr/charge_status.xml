@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="overlay_charge_fast">Hızlı şarj (tahmini)</string>
+    <string name="overlay_charge_slow">Yavaş şarj (tahmini)</string>
+    <string name="overlay_charge_normal">Şarj oluyor</string>
+    <string name="overlay_charge_full">Tamamen şarj oldu</string>
+    <string name="overlay_charge_paused">Şarj duraklatıldı</string>
+</resources>

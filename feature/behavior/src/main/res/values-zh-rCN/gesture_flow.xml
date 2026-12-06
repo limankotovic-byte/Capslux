@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="behavior_flow_subtitle">更简单地操控胶囊</string>
+    <string name="behavior_flow_tap">轻点</string>
+    <string name="behavior_flow_left">向左滑动</string>
+    <string name="behavior_flow_right">向右滑动</string>
+    <string name="behavior_flow_tutorial">胶囊、Halo 和摄像头共用手势设置。选择状态进行预览。长按始终打开通知历史。</string>
+    <string name="behavior_flow_custom">自定义手势</string>
+    <string name="behavior_flow_music">音乐手势</string>
+    <string name="behavior_flow_music_hint">关闭 Halo 且胶囊正在播放音乐时，滑动可切换曲目。其他情况下执行所选操作。</string>
+    <string name="behavior_flow_fallback">未播放音乐时（或音乐手势关闭时）</string>
+    <string name="behavior_flow_dock_hint">为 Quick Dock 选择快捷方式。可将 Quick Dock 分配给任意可自定义的手势。</string>
+    <string name="behavior_flow_selected">已选中</string>
+    <string name="behavior_gesture_triple_tap">轻点三次</string>
+    <string name="behavior_camera_touch">摄像头触控</string>
+    <string name="behavior_camera_touch_hint">即使胶囊隐藏，也可在摄像头附近使用手势。</string>
+    <string name="behavior_history_fixed">通知历史</string>
+    <string name="behavior_halo_swipes">Halo 已开启。滑动执行所选操作；轻点光环可控制媒体。</string>
+    <string name="behavior_scene_capsule">胶囊</string>
+    <string name="behavior_scene_camera">摄像头</string>
+    <string name="behavior_guide_state">1 · 选择摄像头状态</string>
+    <string name="behavior_guide_gesture">2 · 选择手势</string>
+    <string name="behavior_dock_capacity">%1$d/%2$d 个快捷方式</string>
+    <string name="behavior_dock_add">添加快捷方式</string>
+    <string name="behavior_short_tap">轻点</string>
+    <string name="behavior_short_double">轻点两次</string>
+    <string name="behavior_short_triple">轻点三次</string>
+    <string name="behavior_short_hold">长按</string>
+    <string name="behavior_short_left">左</string>
+    <string name="behavior_short_right">右</string>
+    <string name="behavior_app_search">搜索应用</string>
+    <string name="behavior_apps_loading">正在加载应用…</string>
+    <string name="behavior_apps_empty">没有匹配的应用</string>
+    <string name="behavior_app_window_title">选择应用</string>
+</resources>

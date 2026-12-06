@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_status_disabled">Desativada</string>
+    <string name="home_status_permission_needed">Permissão necessária</string>
+    <string name="home_status_active">Ativa</string>
+    <string name="home_preview_expanded">Cartão expandido</string>
+    <string name="home_preview_collapsed_hint">Toque na prévia para expandir</string>
+    <string name="home_alerts_section">Alertas</string>
+    <string name="home_alerts_hint">Escolha um evento para personalizar sua aparência e duração.</string>
+    <string name="home_alerts_enabled_count">Alertas ativos: %1$d de %2$d</string>
+    <string name="home_alerts_no_limit">Todos os tipos de alerta são gratuitos.</string>
+    <string name="home_service_warning">Ative o serviço de acessibilidade para exibir a cápsula.</string>
+    <string name="home_accessibility_banner">Ative o serviço de acessibilidade para usar a cápsula.</string>
+    <string name="home_enable_service">Ativar</string>
+    <string name="home_media_subtitle">Capa, título, progresso e controles de reprodução</string>
+    <string name="home_group_battery">Bateria e energia</string>
+    <string name="home_group_network">Rede e sinal</string>
+    <string name="home_group_bluetooth_usb">Bluetooth e USB</string>
+    <string name="home_group_sound_screen">Som e tela</string>
+    <string name="home_group_privacy">Privacidade</string>
+    <string name="home_group_apps">Apps</string>
+    <string name="home_group_media">Mídia e música</string>
+    <string name="home_back">Voltar</string>
+    <string name="home_ongoing_title">Atividades ao vivo</string>
+    <string name="home_ongoing_description">Navegação, chamadas e temporizadores ficam na cápsula enquanto suas notificações estiverem ativas.</string>
+    <string name="home_ongoing_enabled">Mostrar atividades ao vivo</string>
+    <string name="home_ongoing_sample_title">Rota em andamento</string>
+    <string name="home_ongoing_sample_detail">Próxima conversão em 400 m</string>
+    <string name="home_ongoing_customize">Personalizar eventos ao vivo</string>
+    <string name="home_ongoing_close">Ocultar categorias</string>
+    <string name="home_ongoing_navigation">Navegação</string>
+    <string name="home_ongoing_calls">Chamadas em andamento</string>
+    <string name="home_ongoing_timers">Temporizadores e cronômetros</string>
+    <string name="home_ongoing_other">Outras notificações persistentes</string>
+    <string name="home_ongoing_other_hint">Opcional. Tarefas do sistema e em segundo plano também podem aparecer.</string>
+    <string name="home_ongoing_transfer_hint">Transferências de arquivos e música continuam usando as integrações específicas de Halo e mídia.</string>
+    <string name="home_ongoing_running">Agora: %1$s</string>
+    <string name="home_ongoing_idle">Nenhum evento ao vivo ativo. A prévia abaixo é uma demonstração.</string>
+    <string name="home_ongoing_collapsed">Recolhida</string>
+    <string name="home_ongoing_expanded">Expandida</string>
+    <string name="home_ongoing_accent">Destaque do cartão ao vivo</string>
+    <string name="home_ongoing_accent_theme">Tema</string>
+    <string name="home_ongoing_accent_blue">Azul</string>
+    <string name="home_ongoing_accent_violet">Violeta</string>
+    <string name="home_ongoing_accent_mint">Menta</string>
+</resources>

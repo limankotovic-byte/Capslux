@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gold_diagnostics">Automatyczna diagnostyka</string>
+    <string name="gold_notification_access">Dostęp do powiadomień: muzyka i alerty</string>
+    <string name="gold_notifications">Powiadomienia aplikacji</string>
+    <string name="gold_battery">Wyjątek od optymalizacji baterii</string>
+    <string name="gold_screenshots">Dostęp do obrazów: zrzuty ekranu</string>
+    <string name="gold_wifi">Lokalizacja: szczegóły Wi-Fi</string>
+    <string name="gold_power">Oszczędzanie baterii</string>
+    <string name="gold_animations">Animacje systemowe</string>
+    <string name="gold_glass">Obsługa rozmycia systemowego</string>
+    <string name="gold_ram">Urządzenie z małą ilością pamięci</string>
+    <string name="gold_ok">OK</string>
+    <string name="gold_action">Sprawdź dostęp</string>
+    <string name="gold_limited">Ograniczone</string>
+    <string name="gold_unknown">Nieznane</string>
+    <string name="gold_open_settings">Otwórz ustawienia</string>
+    <string name="gold_glass_fallback">Szkło optyczne jest używane, gdy rozmycie systemowe jest niedostępne lub odrzucone.</string>
+    <string name="gold_power_fallback">Ciągłe efekty dekoracyjne i rozmycie systemowe są ograniczane w trybie oszczędzania baterii.</string>
+    <string name="gold_report_title">Przejrzyj prywatny raport diagnostyczny</string>
+    <string name="gold_share">Udostępnij raport</string>
+    <string name="gold_report_privacy">Tylko stany techniczne, kody zdarzeń i liczby wpisów. Bez wiadomości, identyfikatorów ani surowych logów. Nic nie jest wysyłane automatycznie.</string>
+    <string name="gold_share_failed">Nie udało się otworzyć menu udostępniania.</string>
+</resources>

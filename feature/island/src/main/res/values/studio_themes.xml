@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="studio_bordeaux_porcelain_hint">Cherry porcelain and copper</string>
+    <string name="studio_polar_reef_hint">Ice-blue reef and mint currents</string>
+    <string name="studio_prism_overdrive_hint">Four-color spectral glass</string>
+    <string name="studio_matcha_atelier_hint">Organic matte clay and tea greens</string>
+    <string name="studio_scarlet_alloy_hint">Brushed alloy and scarlet controls</string>
+    <string name="studio_opal_aura_hint">Pearlescent light across tinted glass</string>
+    <string name="studio_amber_terminal_hint">Amber instrumentation and technical grid</string>
+    <string name="studio_paper_circuit_hint">Editorial paper and black ink</string>
+    <string name="studio_kintsugi_hint">Ceramic lacquer with gold seams</string>
+    <string name="studio_mochi_clay_hint">Soft pastel sculpted clay</string>
+    <string name="studio_pop_fiction_hint">Graphic comic panels and halftone dots</string>
+    <string name="studio_thermal_flux_hint">Heat-map fields and fluid contours</string>
+    <string name="studio_copper_relic_hint">Patinated copper and mechanical rims</string>
+    <string name="studio_holographic_chrome_hint">Reflective chrome and spectral facets</string>
+    <string name="studio_cathedral_glass_hint">Colored glass separated by metal seams</string>
+    <string name="studio_bioluminescence_hint">Living light and organic filaments</string>
+    <string name="studio_lava_lounge_hint">Warm fluid forms and retro color blocks</string>
+    <string name="studio_midnight_bloom_hint">Velvet night petals and fine leaf veins</string>
+    <string name="studio_collections_title">Collections</string>
+    <string name="studio_collection_standard">Standard</string>
+    <string name="studio_collection_premium">Premium</string>
+    <string name="studio_collection_art_house">Art House</string>
+    <string name="studio_collection_unusual">Unusual</string>
+    <string name="studio_collection_standard_subtitle">Everyday essentials</string>
+    <string name="studio_collection_premium_subtitle">Materials and light</string>
+    <string name="studio_collection_art_house_subtitle">Artistic editions</string>
+    <string name="studio_collection_unusual_subtitle">Unexpected colors</string>
+    <string name="studio_collection_count">Themes: %1$d</string>
+    <string name="studio_sakura_reverie_hint">Flowering sakura, starlight and sculpted pearl glass</string>
+    <string name="studio_collection_thematic">Thematic</string>
+    <string name="studio_collection_thematic_subtitle">Original worlds</string>
+    <string name="studio_scene_motion">Living artwork</string>
+    <string name="studio_scene_static">Static</string>
+    <string name="studio_scene_eco">Eco</string>
+    <string name="studio_scene_full">Full</string>
+    <string name="studio_midnight_snowfall_hint">Golden moon, festive lights and touch-reactive accumulating snow</string>
+    <string name="studio_rain_veil_hint">Rainy city, wet glass, sliding droplets and liquid bubble controls</string>
+</resources>

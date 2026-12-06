@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_welcome_title">Capslux на экране</string>
+    <string name="onboarding_welcome_description">Capslux показывает заряд, сеть, громкость и медиа в капсуле рядом с камерой. Любое разрешение можно пропустить.</string>
+    <string name="onboarding_accessibility_title">Служба доступности</string>
+    <string name="onboarding_accessibility_description">Для показа капсулы поверх приложений включите службу доступности.</string>
+    <string name="onboarding_listener_title">Доступ к уведомлениям</string>
+    <string name="onboarding_listener_description">Доступ нужен для музыки, событий и предпросмотра уведомлений. Их содержимое остаётся на устройстве.</string>
+    <string name="onboarding_notifications_title">Уведомления Android</string>
+    <string name="onboarding_notifications_description">Без этого разрешения служба работает, но её уведомление не видно в шторке.</string>
+    <string name="onboarding_battery_title">Оптимизация батареи</string>
+    <string name="onboarding_battery_description">Телефон может останавливать фоновые службы для экономии заряда. Исключение из оптимизации помогает капсуле продолжать работу.</string>
+    <string name="onboarding_done_title">Всё готово</string>
+    <string name="onboarding_done_description">Capslux запросит остальные разрешения, когда вы включите оповещения, которым они нужны.</string>
+    <string name="onboarding_progress">Шаг %1$d из %2$d</string>
+    <string name="onboarding_permissions_optional">Доступы выдаются по одному: любой можно пропустить и вернуться к нему позже.</string>
+    <string name="onboarding_permissions_location">Проверить и изменить доступы можно в любой момент: «Настройки» → «Разрешения».</string>
+    <string name="onboarding_start">Начать</string>
+    <string name="onboarding_granted">Выдано</string>
+    <string name="onboarding_required">Нужно разрешение</string>
+    <string name="onboarding_refresh">Обновить статус</string>
+    <string name="onboarding_skip">Пропустить</string>
+    <string name="onboarding_next">Далее</string>
+    <string name="onboarding_finish">Завершить</string>
+    <string name="onboarding_open_accessibility">Открыть настройки доступности</string>
+    <string name="onboarding_accessibility_hint">Вернитесь сюда после включения и обновите статус.</string>
+    <string name="onboarding_open_listener">Открыть доступ к уведомлениям</string>
+    <string name="onboarding_allow_notifications">Разрешить уведомления</string>
+    <string name="onboarding_open_battery">Открыть список приложений</string>
+    <string name="onboarding_recommended_access">Рекомендуется · можно пропустить</string>
+</resources>

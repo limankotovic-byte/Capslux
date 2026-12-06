@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="support_title">Projeyi destekle</string>
+    <string name="support_subtitle">ÖZENLE HAZIRLANDI</string>
+    <string name="support_intro">Capslux tamamen ücretsizdir. Reklam, abonelik veya kilitli özellik yok. Kullanmayı seviyorsan projenin gelişmesine kendi yöntemlerinle katkıda bulunabilirsin.</string>
+    <string name="support_help_section">Küçük bir destek</string>
+    <string name="support_bullet">— %1$s</string>
+    <string name="support_help_review">Arkadaşlarına Capslux’tan bahset</string>
+    <string name="support_help_bug">Capslux’u geliştirmeye yardımcı ol</string>
+    <string name="support_help_translate">Çevirilere katkıda bulun</string>
+    <string name="support_help_idea">Bir fikir paylaş veya hata bildir</string>
+    <string name="support_help_star">GitHub’da yıldız ver</string>
+    <string name="support_hint">Burada olduğun için teşekkürler. Her küçük destek çok değerli.</string>
+    <string name="support_coffee">Bir fincan kahve</string>
+    <string name="support_coffee_hint">Geliştiriciye teşekkür etmek istersen ona bir kahve ısmarlayabilirsin. Bağış bağlantıları daha sonra eklenecek.</string>
+    <string name="support_share">Capslux’u paylaş</string>
+    <string name="support_share_text">Capslux: ücretsiz, özelleştirilebilir kamera kapsülü ve Smart Halo.</string>
+</resources>

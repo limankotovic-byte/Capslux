@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="behavior_flow_subtitle">कैप्सूल को नियंत्रित करने का आसान तरीका</string>
+    <string name="behavior_flow_tap">टैप करें</string>
+    <string name="behavior_flow_left">बाएँ स्वाइप करें</string>
+    <string name="behavior_flow_right">दाएँ स्वाइप करें</string>
+    <string name="behavior_flow_tutorial">कैप्सूल, Halo और कैमरे के जेस्चर असाइनमेंट साझा हैं। पूर्वावलोकन के लिए कोई स्थिति चुनें। दबाकर रखने पर हमेशा सूचना इतिहास खुलता है।</string>
+    <string name="behavior_flow_custom">कस्टम जेस्चर</string>
+    <string name="behavior_flow_music">संगीत जेस्चर</string>
+    <string name="behavior_flow_music_hint">जब Halo बंद हो और कैप्सूल में संगीत चल रहा हो, स्वाइप से ट्रैक बदलता है। अन्यथा चुनी गई क्रियाएँ लागू होती हैं।</string>
+    <string name="behavior_flow_fallback">संगीत न चलने पर (या संगीत जेस्चर बंद होने पर)</string>
+    <string name="behavior_flow_dock_hint">Quick Dock के लिए शॉर्टकट चुनें। Quick Dock को किसी भी अनुकूलन योग्य जेस्चर से जोड़ें।</string>
+    <string name="behavior_flow_selected">चयनित</string>
+    <string name="behavior_gesture_triple_tap">तीन बार टैप</string>
+    <string name="behavior_camera_touch">कैमरा स्पर्श</string>
+    <string name="behavior_camera_touch_hint">कैप्सूल छिपा होने पर भी कैमरे के पास जेस्चर का उपयोग करें।</string>
+    <string name="behavior_history_fixed">सूचना इतिहास</string>
+    <string name="behavior_halo_swipes">Halo चालू है। स्वाइप से चुनी हुई क्रियाएँ होती हैं; मीडिया नियंत्रण के लिए रिंग पर टैप करें।</string>
+    <string name="behavior_scene_capsule">कैप्सूल</string>
+    <string name="behavior_scene_camera">कैमरा</string>
+    <string name="behavior_guide_state">1 · कैमरे की स्थिति चुनें</string>
+    <string name="behavior_guide_gesture">2 · जेस्चर चुनें</string>
+    <string name="behavior_dock_capacity">%2$d में से %1$d शॉर्टकट</string>
+    <string name="behavior_dock_add">शॉर्टकट जोड़ें</string>
+    <string name="behavior_short_tap">टैप</string>
+    <string name="behavior_short_double">2 टैप</string>
+    <string name="behavior_short_triple">3 टैप</string>
+    <string name="behavior_short_hold">दबाकर रखें</string>
+    <string name="behavior_short_left">बाएँ</string>
+    <string name="behavior_short_right">दाएँ</string>
+    <string name="behavior_app_search">ऐप खोजें</string>
+    <string name="behavior_apps_loading">ऐप लोड हो रहे हैं…</string>
+    <string name="behavior_apps_empty">कोई मेल खाता ऐप नहीं</string>
+    <string name="behavior_app_window_title">ऐप चुनें</string>
+</resources>

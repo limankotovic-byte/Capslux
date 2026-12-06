@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_title">Cadangan</string>
+    <string name="backup_subtitle">JSON MELALUI SAF</string>
+    <string name="backup_file_section">File setelan</string>
+    <string name="backup_file_hint">Ekspor menyimpan semua setelan ke kapsula-settings.json. Cadangan lengkap menggantikan semua setelan; cadangan sebagian hanya menggantikan bagian yang tercantum dalam file.</string>
+    <string name="backup_export">Ekspor ke file</string>
+    <string name="backup_import">Impor dari file</string>
+    <string name="backup_privacy_hint">File dipindahkan secara manual. Setelan tidak pernah dikirim ke cloud atau server.</string>
+    <string name="backup_current_section">Setelan saat ini</string>
+    <string name="backup_alerts_row">Notifikasi aktif</string>
+    <string name="backup_theme_row">Tema</string>
+    <string name="backup_hidden_apps_row">Aplikasi yang dikecualikan</string>
+    <string name="backup_gestures_row">Gestur yang ditetapkan</string>
+    <string name="backup_alerts_count">%1$d dari %2$d</string>
+    <string name="backup_theme_value">%1$s · %2$s</string>
+    <string name="backup_mode_light">terang</string>
+    <string name="backup_mode_dark">gelap</string>
+    <string name="backup_mode_system">sistem</string>
+    <string name="backup_exported">Setelan disimpan</string>
+    <string name="backup_imported">Setelan dipulihkan</string>
+    <string name="backup_failed_message">Gagal: %1$s</string>
+    <string name="backup_missing_file">tidak dapat mengakses file yang dipilih</string>
+    <string name="backup_unreadable_file">tidak dapat membaca file yang dipilih</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_icon_title">Uygulama simgesi</string>
+    <string name="app_icon_subtitle">Ana ekranda gösterilecek simgeyi seç</string>
+    <string name="app_icon_current">Geçerli simge</string>
+    <string name="app_icon_default">Varsayılan</string>
+    <string name="app_icon_gallery">Kullanılabilir simgeler</string>
+    <string name="app_icon_selected">✓ Seçildi</string>
+    <string name="app_icon_choose">Seç</string>
+    <string name="app_icon_error">Simge değiştirilemedi. Tekrar dene.</string>
+    <string name="app_icon_launcher_hint">Başlatıcın simgeyi daha sonra yenileyebilir. Gerekirse ana ekrana yeniden ekle. Tema ve kapsül ayarların değişmez.</string>
+</resources>

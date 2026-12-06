@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_action_open">開く</string>
+    <string name="core_back">戻る</string>
+    <string name="core_reset">リセット</string>
+    <string name="core_support_project">プロジェクトを応援</string>
+    <string name="core_action_decrease">減らす</string>
+    <string name="core_action_increase">増やす</string>
+    <string name="core_center_button">中央</string>
+    <string name="core_center_island">カプセルを中央に配置</string>
+    <string name="core_shift_up">カプセルを上に移動</string>
+    <string name="core_shift_left">カプセルを左に移動</string>
+    <string name="core_shift_right">カプセルを右に移動</string>
+    <string name="core_shift_down">カプセルを下に移動</string>
+    <string name="core_percent_value">%1$d %%</string>
+    <string name="core_sample_charging_title">充電開始</string>
+    <string name="core_sample_battery_value">バッテリー %1$s</string>
+    <string name="core_sample_volume_title">音量</string>
+    <string name="core_section_background">背景</string>
+    <string name="core_bg_opacity">背景の不透明度</string>
+    <string name="core_corner_radius">角の丸み</string>
+    <string name="core_shadow_intensity">影の強さ</string>
+    <string name="core_section_outline">輪郭</string>
+    <string name="core_outline_width">輪郭の幅</string>
+    <string name="core_outline_opacity">輪郭の不透明度</string>
+    <string name="core_icon_variant_description">アイコンの種類 %1$d</string>
+    <string name="core_add_icon">アイコンを追加</string>
+    <string name="core_fix">修正</string>
+    <string name="core_selected">選択済み</string>
+    <string name="core_shortcut_title">ショートカット：%1$s</string>
+    <string name="core_shortcut_which_app">ショートカットのアプリを選択</string>
+    <string name="core_open_which_app">開くアプリを選択</string>
+    <string name="core_no_apps_with_shortcuts">ホーム画面のショートカットを持つアプリが見つかりません。</string>
+    <string name="core_no_shortcuts">このアプリにショートカットはありません。別のアプリか通常の起動操作を選んでください。</string>
+    <string name="core_search_apps">アプリを検索…</string>
+    <string name="core_search_actions">操作を検索…</string>
+    <string name="core_search_nothing_found">見つかりませんでした。別のキーワードでお試しください。</string>
+    <string name="core_search_nothing_found_category">見つかりませんでした。別のキーワードやカテゴリでお試しください。</string>
+    <string name="core_category_island">カプセル</string>
+    <string name="core_category_media">メディア</string>
+    <string name="core_category_apps">アプリ</string>
+    <string name="core_back_to_actions">操作一覧に戻る</string>
+    <string name="core_a11y_preview_collapsed">カプセルのプレビュー：折りたたみ</string>
+    <string name="core_a11y_preview_expanded">カプセルのプレビュー：展開</string>
+    <string name="core_a11y_accent">アクセントカラー %1$d / %2$d</string>
+    <string name="core_a11y_expanded">展開</string>
+    <string name="core_a11y_collapsed">折りたたみ</string>
+    <string name="core_category_shortcuts">ショートカット</string>
+    <string name="core_category_navigation">ナビゲーション</string>
+    <string name="core_category_system">システム</string>
+    <string name="core_category_controls">操作</string>
+    <plurals name="core_unexpected_close_count">
+        <item quantity="other">過去 24 時間に %1$d 回予期せず終了しました</item>
+    </plurals>
+</resources>

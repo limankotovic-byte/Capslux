@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="studio_bordeaux_porcelain_hint">Porcelaine cerise et cuivre</string>
+    <string name="studio_polar_reef_hint">Récif bleu glacier et courants menthe</string>
+    <string name="studio_prism_overdrive_hint">Verre spectral à quatre couleurs</string>
+    <string name="studio_matcha_atelier_hint">Argile mate naturelle et verts de thé</string>
+    <string name="studio_scarlet_alloy_hint">Alliage brossé et commandes écarlates</string>
+    <string name="studio_opal_aura_hint">Lumière nacrée sur verre teinté</string>
+    <string name="studio_amber_terminal_hint">Instrumentation ambre et grille technique</string>
+    <string name="studio_paper_circuit_hint">Papier éditorial et encre noire</string>
+    <string name="studio_kintsugi_hint">Céramique laquée aux jointures dorées</string>
+    <string name="studio_mochi_clay_hint">Argile sculptée aux tons pastel</string>
+    <string name="studio_pop_fiction_hint">Cases de bande dessinée et trames de points</string>
+    <string name="studio_thermal_flux_hint">Cartes thermiques et contours fluides</string>
+    <string name="studio_copper_relic_hint">Cuivre patiné et bords mécaniques</string>
+    <string name="studio_holographic_chrome_hint">Chrome réfléchissant et facettes spectrales</string>
+    <string name="studio_cathedral_glass_hint">Verre coloré aux jointures métalliques</string>
+    <string name="studio_bioluminescence_hint">Lumière vivante et filaments organiques</string>
+    <string name="studio_lava_lounge_hint">Formes fluides chaudes et aplats rétro</string>
+    <string name="studio_midnight_bloom_hint">Pétales nocturnes veloutés et nervures délicates</string>
+    <string name="studio_collections_title">Collections</string>
+    <string name="studio_collection_standard">Standard</string>
+    <string name="studio_collection_premium">Premium</string>
+    <string name="studio_collection_art_house">Art et création</string>
+    <string name="studio_collection_unusual">Insolites</string>
+    <string name="studio_collection_standard_subtitle">Les essentiels du quotidien</string>
+    <string name="studio_collection_premium_subtitle">Matières et lumière</string>
+    <string name="studio_collection_art_house_subtitle">Éditions artistiques</string>
+    <string name="studio_collection_unusual_subtitle">Couleurs inattendues</string>
+    <string name="studio_collection_count">Thèmes : %1$d</string>
+    <string name="studio_sakura_reverie_hint">Sakura en fleur, lumière des étoiles et verre nacré sculpté</string>
+    <string name="studio_collection_thematic">Thématiques</string>
+    <string name="studio_collection_thematic_subtitle">Univers originaux</string>
+    <string name="studio_scene_motion">Art vivant</string>
+    <string name="studio_scene_static">Statique</string>
+    <string name="studio_scene_eco">Éco</string>
+    <string name="studio_scene_full">Complet</string>
+    <string name="studio_midnight_snowfall_hint">Lune dorée, lumières festives et neige qui s’accumule et réagit au toucher</string>
+    <string name="studio_rain_veil_hint">Ville pluvieuse, verre mouillé, gouttes glissantes et commandes en bulles liquides</string>
+</resources>

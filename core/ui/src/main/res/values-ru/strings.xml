@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Строки дизайн-системы: навигация, подписи ползунков, превью, выбор действий. -->
+<resources>
+    <string name="core_action_open">Открыть</string>
+    <string name="core_back">Назад</string>
+    <string name="core_reset">Сбросить</string>
+    <string name="core_support_project">Поддержать проект</string>
+
+    <string name="core_action_decrease">Уменьшить</string>
+    <string name="core_action_increase">Увеличить</string>
+    <string name="core_center_button">По центру</string>
+    <string name="core_center_island">Центрировать капсулу</string>
+    <string name="core_shift_up">Сдвинуть капсулу вверх</string>
+    <string name="core_shift_left">Сдвинуть капсулу влево</string>
+    <string name="core_shift_right">Сдвинуть капсулу вправо</string>
+    <string name="core_shift_down">Сдвинуть капсулу вниз</string>
+    <string name="core_percent_value">%1$d %%</string>
+
+    <string name="core_sample_charging_title">Зарядка началась</string>
+    <string name="core_sample_battery_value">Батарея %1$s</string>
+    <string name="core_sample_volume_title">Громкость</string>
+
+    <string name="core_section_background">Фон</string>
+    <string name="core_bg_opacity">Прозрачность фона</string>
+    <string name="core_corner_radius">Скругление углов</string>
+    <string name="core_shadow_intensity">Интенсивность тени</string>
+    <string name="core_section_outline">Контур</string>
+    <string name="core_outline_width">Толщина контура</string>
+    <string name="core_outline_opacity">Прозрачность контура</string>
+
+    <string name="core_icon_variant_description">Вариант значка %1$d</string>
+    <string name="core_add_icon">Добавить значок</string>
+    <string name="core_fix">Исправить</string>
+    <string name="core_selected">выбрано</string>
+    <plurals name="core_unexpected_close_count">
+        <item quantity="one">Неожиданно закрыт — %1$d раз за последние 24 часа</item>
+        <item quantity="few">Неожиданно закрыт — %1$d раза за последние 24 часа</item>
+        <item quantity="many">Неожиданно закрыт — %1$d раз за последние 24 часа</item>
+        <item quantity="other">Неожиданно закрыт — %1$d раз за последние 24 часа</item>
+    </plurals>
+
+    <string name="core_shortcut_title">Ярлык: %1$s</string>
+    <string name="core_shortcut_which_app">Ярлык какого приложения</string>
+    <string name="core_open_which_app">Какое приложение открыть</string>
+    <string name="core_no_apps_with_shortcuts">Приложений с ярлыком на рабочем столе не нашлось.</string>
+    <string name="core_no_shortcuts">У этого приложения нет ярлыков — выберите другое или обычное открытие.</string>
+    <string name="core_search_apps">Поиск приложения...</string>
+    <string name="core_search_actions">Поиск действий...</string>
+    <string name="core_search_nothing_found">Ничего не найдено. Попробуйте другое слово.</string>
+    <string name="core_search_nothing_found_category">Ничего не найдено. Попробуйте другое слово или категорию.</string>
+    <string name="core_category_island">Капсула</string>
+    <string name="core_category_media">Медиа</string>
+    <string name="core_category_apps">Приложения</string>
+    <string name="core_back_to_actions">К списку действий</string>
+
+    <!-- Подписи TalkBack (02 §10). -->
+    <string name="core_a11y_preview_collapsed">Предпросмотр капсулы: свёрнуто</string>
+    <string name="core_a11y_preview_expanded">Предпросмотр капсулы: развёрнуто</string>
+    <string name="core_a11y_accent">Цвет акцента %1$d из %2$d</string>
+    <string name="core_a11y_expanded">Развёрнуто</string>
+    <string name="core_a11y_collapsed">Свёрнуто</string>
+    <string name="core_category_shortcuts">Ярлыки</string>
+    <string name="core_category_navigation">Навигация</string>
+    <string name="core_category_system">Система</string>
+    <string name="core_category_controls">Управление</string>
+</resources>

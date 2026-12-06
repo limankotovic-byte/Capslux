@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="support_title">Dukung proyek</string>
+    <string name="support_subtitle">DIBUAT DENGAN SEPENUH HATI</string>
+    <string name="support_intro">Capslux sepenuhnya gratis, tanpa iklan, langganan, atau fitur terkunci. Jika kamu senang menggunakannya, kamu bisa membantu proyek ini berkembang dengan caramu sendiri.</string>
+    <string name="support_help_section">Dukungan kecil</string>
+    <string name="support_bullet">— %1$s</string>
+    <string name="support_help_review">Ceritakan tentang Capslux kepada teman</string>
+    <string name="support_help_bug">Bantu menyempurnakan Capslux</string>
+    <string name="support_help_translate">Bantu menerjemahkan</string>
+    <string name="support_help_idea">Bagikan ide atau laporkan bug</string>
+    <string name="support_help_star">Beri bintang di GitHub</string>
+    <string name="support_hint">Terima kasih sudah hadir. Sekecil apa pun dukunganmu, semuanya berarti.</string>
+    <string name="support_coffee">Secangkir kopi</string>
+    <string name="support_coffee_hint">Jika ingin berterima kasih kepada pengembang, kamu bisa mentraktirnya kopi. Tautan donasi akan ditambahkan nanti.</string>
+    <string name="support_share">Bagikan Capslux</string>
+    <string name="support_share_text">Capslux: kapsul kamera yang dapat disesuaikan dan Smart Halo, sepenuhnya gratis.</string>
+</resources>

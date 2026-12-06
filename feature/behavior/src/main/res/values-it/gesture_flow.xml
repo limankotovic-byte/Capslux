@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="behavior_flow_subtitle">Un modo più semplice per controllare la capsula</string>
+    <string name="behavior_flow_tap">Tocca</string>
+    <string name="behavior_flow_left">Scorri a sinistra</string>
+    <string name="behavior_flow_right">Scorri a destra</string>
+    <string name="behavior_flow_tutorial">Capsula, Halo e fotocamera condividono le azioni dei gesti. Scegli uno stato per visualizzare l’anteprima. La pressione prolungata apre sempre la cronologia delle notifiche.</string>
+    <string name="behavior_flow_custom">Gesti personalizzati</string>
+    <string name="behavior_flow_music">Gesti musicali</string>
+    <string name="behavior_flow_music_hint">Quando Halo è disattivato e la capsula riproduce musica, gli scorrimenti cambiano brano. Altrimenti si applicano le azioni selezionate.</string>
+    <string name="behavior_flow_fallback">Fuori dalla riproduzione musicale (o con gesti musicali disattivati)</string>
+    <string name="behavior_flow_dock_hint">Scegli le scorciatoie per Quick Dock. Assegna Quick Dock a qualsiasi gesto personalizzabile.</string>
+    <string name="behavior_flow_selected">Selezionato</string>
+    <string name="behavior_gesture_triple_tap">Triplo tocco</string>
+    <string name="behavior_camera_touch">Tocco fotocamera</string>
+    <string name="behavior_camera_touch_hint">Usa i gesti vicino alla fotocamera anche quando la capsula è nascosta.</string>
+    <string name="behavior_history_fixed">Cronologia notifiche</string>
+    <string name="behavior_halo_swipes">Halo è attivo. Gli scorrimenti eseguono le azioni selezionate; tocca l’anello per i controlli multimediali.</string>
+    <string name="behavior_scene_capsule">Capsula</string>
+    <string name="behavior_scene_camera">Fotocamera</string>
+    <string name="behavior_guide_state">1 · Scegli lo stato della fotocamera</string>
+    <string name="behavior_guide_gesture">2 · Scegli un gesto</string>
+    <string name="behavior_dock_capacity">%1$d di %2$d scorciatoie</string>
+    <string name="behavior_dock_add">Aggiungi scorciatoia</string>
+    <string name="behavior_short_tap">Tocca</string>
+    <string name="behavior_short_double">2 tocchi</string>
+    <string name="behavior_short_triple">3 tocchi</string>
+    <string name="behavior_short_hold">Tieni premuto</string>
+    <string name="behavior_short_left">Sinistra</string>
+    <string name="behavior_short_right">Destra</string>
+    <string name="behavior_app_search">Cerca un’app</string>
+    <string name="behavior_apps_loading">Caricamento app…</string>
+    <string name="behavior_apps_empty">Nessuna app corrispondente</string>
+    <string name="behavior_app_window_title">Scegli un’app</string>
+</resources>

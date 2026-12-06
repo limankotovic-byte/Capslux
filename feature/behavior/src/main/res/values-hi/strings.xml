@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="behavior_screen_title">व्यवहार</string>
+    <string name="behavior_screen_subtitle">टैप और जेस्चर</string>
+    <string name="behavior_reset_gestures">जेस्चर रीसेट करें</string>
+    <string name="behavior_taps_section">टैप और जेस्चर</string>
+    <string name="behavior_taps_hint">सिमटे कैप्सूल पर टैप करने पर क्या हो, यह चुनें।</string>
+    <string name="behavior_gesture_tap">टैप</string>
+    <string name="behavior_gesture_double_tap">दो बार टैप</string>
+    <string name="behavior_gesture_long_press">दबाकर रखें</string>
+    <string name="behavior_gesture_swipe_left">बाईं ओर स्वाइप</string>
+    <string name="behavior_gesture_swipe_right">दाईं ओर स्वाइप</string>
+    <string name="behavior_gesture_swipe_down">नीचे स्वाइप</string>
+    <string name="behavior_action_picker_title">जेस्चर का ऐक्शन चुनें</string>
+    <string name="behavior_gesture_missing">जेस्चर नहीं मिला</string>
+    <string name="behavior_back">वापस</string>
+    <string name="behavior_rules_section">नियम</string>
+    <string name="behavior_rules_row_title">नियम</string>
+    <string name="behavior_rules_hint">अपनी शर्तों के मुताबिक ऐक्शन अपने-आप चुनने के लिए जेस्चर को नियम ऐक्शन दें।</string>
+    <string name="behavior_rules_empty">कोई नियम नहीं</string>
+    <string name="behavior_rules_subtitle">%1$d नियम · %2$d चालू</string>
+    <string name="behavior_widget_section">विजेट</string>
+    <string name="behavior_widget_section_hint">फैले कार्ड के लिए विजेट चुनें।</string>
+    <string name="behavior_widget_title">कैप्सूल में विजेट</string>
+    <string name="behavior_widget_selected">विजेट चुना गया</string>
+    <string name="behavior_widget_not_selected">कोई विजेट नहीं चुना गया</string>
+    <string name="behavior_widget_screen_subtitle">कार्ड पर विजेट दिखाएँ</string>
+    <string name="behavior_widget_screen_hint">जेस्चर को विजेट ऐक्शन दें। सिस्टम की अनुमति की पुष्टि करने पर चुना विजेट कार्ड में दिखेगा।</string>
+    <string name="behavior_widget_current">मौजूदा विजेट</string>
+    <string name="behavior_widget_remove">हटाएँ</string>
+    <string name="behavior_widget_providers_empty">सिस्टम ने कोई विजेट उपलब्ध नहीं कराया</string>
+    <string name="behavior_widget_providers_hint">इंस्टॉल किए गए विजेट: सिस्टम का लिंक करने वाला डायलॉग खोलने के लिए किसी आइटम पर टैप करें।</string>
+    <string name="behavior_widget_none">नहीं चुना गया</string>
+    <string name="behavior_widget_unavailable">विजेट उपलब्ध नहीं है</string>
+    <string name="behavior_assign_selected">चुने गए जेस्चर को ऐक्शन दें</string>
+    <string name="behavior_feedback_section">फ़ीडबैक</string>
+    <string name="behavior_haptic">हैप्टिक फ़ीडबैक</string>
+    <string name="behavior_haptic_hint">ऐक्शन चलने पर हल्का वाइब्रेशन</string>
+    <string name="behavior_require_unlock">अनलॉक ज़रूरी है</string>
+    <string name="behavior_require_unlock_hint">स्क्रीन लॉक होने पर जेस्चर न चलाएँ</string>
+</resources>

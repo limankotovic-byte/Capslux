@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gold_diagnostics">Автоматическая диагностика</string>
+    <string name="gold_notification_access">Доступ к уведомлениям: музыка и алерты</string>
+    <string name="gold_notifications">Уведомления приложения</string>
+    <string name="gold_battery">Исключение из оптимизации батареи</string>
+    <string name="gold_screenshots">Доступ к изображениям: скриншоты</string>
+    <string name="gold_wifi">Геолокация: данные Wi-Fi</string>
+    <string name="gold_power">Энергосбережение</string>
+    <string name="gold_animations">Системные анимации</string>
+    <string name="gold_glass">Поддержка системного размытия</string>
+    <string name="gold_ram">Устройство с малым объёмом ОЗУ</string>
+    <string name="gold_ok">В норме</string>
+    <string name="gold_action">Проверить доступ</string>
+    <string name="gold_limited">Ограничено</string>
+    <string name="gold_unknown">Неизвестно</string>
+    <string name="gold_open_settings">Открыть настройки</string>
+    <string name="gold_glass_fallback">Если системное размытие недоступно или отклонено, используется оптическое стекло.</string>
+    <string name="gold_power_fallback">При энергосбережении ограничены непрерывные декоративные эффекты и системное размытие.</string>
+    <string name="gold_report_title">Просмотреть безопасный отчёт</string>
+    <string name="gold_share">Поделиться отчётом</string>
+    <string name="gold_report_privacy">Только технические состояния, коды событий и счётчики журнала. Без сообщений, идентификаторов и сырых логов. Ничего не отправляется автоматически.</string>
+    <string name="gold_share_failed">Не удалось открыть меню отправки.</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gold_diagnostics">Otomatik tanılama</string>
+    <string name="gold_notification_access">Bildirim erişimi: müzik ve uyarılar</string>
+    <string name="gold_notifications">Uygulama bildirimleri</string>
+    <string name="gold_battery">Pil optimizasyonu muafiyeti</string>
+    <string name="gold_screenshots">Görsel erişimi: ekran görüntüleri</string>
+    <string name="gold_wifi">Konum: Wi-Fi ayrıntıları</string>
+    <string name="gold_power">Pil tasarrufu</string>
+    <string name="gold_animations">Sistem animasyonları</string>
+    <string name="gold_glass">Sistem bulanıklığı desteği</string>
+    <string name="gold_ram">Düşük bellekli cihaz</string>
+    <string name="gold_ok">Tamam</string>
+    <string name="gold_action">Erişimi kontrol et</string>
+    <string name="gold_limited">Sınırlı</string>
+    <string name="gold_unknown">Bilinmiyor</string>
+    <string name="gold_open_settings">Ayarları aç</string>
+    <string name="gold_glass_fallback">Sistem bulanıklığı kullanılamazsa veya reddedilirse optik cam kullanılır.</string>
+    <string name="gold_power_fallback">Pil tasarrufu açıkken sürekli dekoratif efektler ve sistem bulanıklığı azaltılır.</string>
+    <string name="gold_report_title">Özel tanılama raporunu incele</string>
+    <string name="gold_share">Raporu paylaş</string>
+    <string name="gold_report_privacy">Yalnızca teknik durumlar, olay kodları ve günlük sayıları. Mesaj, tanımlayıcı veya ham günlük yok. Hiçbir şey otomatik gönderilmez.</string>
+    <string name="gold_share_failed">Paylaşım menüsü açılamadı.</string>
+</resources>

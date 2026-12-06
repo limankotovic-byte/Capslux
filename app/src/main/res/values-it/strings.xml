@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">Home</string>
+    <string name="nav_island">Capsula</string>
+    <string name="nav_behavior">Comportamento</string>
+    <string name="nav_settings">Impostazioni</string>
+    <string name="nav_support">Sostieni il progetto</string>
+    <string name="nav_support_short">Sostegno</string>
+    <string name="nav_back">Indietro</string>
+    <string name="unknown_screen">Schermata non trovata: %1$s</string>
+</resources>

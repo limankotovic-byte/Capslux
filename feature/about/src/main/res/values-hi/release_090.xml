@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_release_090_date">3 दिसंबर 2026</string>
+    <string name="about_090_languages">15 इंटरफ़ेस भाषाएँ, सेटिंग और कार्ड के अनुवाद अपडेट किए गए।</string>
+    <string name="about_090_themes">सभी थीम और ऐनिमेटेड थीम, साथ ही Sumi Noir, Bauhaus 1923 और Paper Dimension कलात्मक थीम। ऐनिमेशन का प्रदर्शन बेहतर किया गया।</string>
+    <string name="about_090_controls">नए जेस्चर और Quick Dock, कैमरा कैलिब्रेशन और कॉम्पैक्ट कैप्सूल की स्थिति में सुधार, कैलिब्रेशन प्रीसेट सहेजने की सुविधा।</string>
+    <string name="about_090_permissions">ऐप आइकन का चयन, बेहतर प्रारंभिक सेटअप गाइड और Android अनुमति सेटिंग तक सीधी पहुँच।</string>
+</resources>

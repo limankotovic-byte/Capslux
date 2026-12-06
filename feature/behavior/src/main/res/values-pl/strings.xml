@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="behavior_screen_title">Zachowanie</string>
+    <string name="behavior_screen_subtitle">Dotknięcia i gesty</string>
+    <string name="behavior_reset_gestures">Resetuj gesty</string>
+    <string name="behavior_taps_section">Dotknięcia i gesty</string>
+    <string name="behavior_taps_hint">Wybierz, co się stanie po dotknięciu zwiniętej kapsuły.</string>
+    <string name="behavior_gesture_tap">Dotknięcie</string>
+    <string name="behavior_gesture_double_tap">Podwójne dotknięcie</string>
+    <string name="behavior_gesture_long_press">Długie naciśnięcie</string>
+    <string name="behavior_gesture_swipe_left">Przesunięcie w lewo</string>
+    <string name="behavior_gesture_swipe_right">Przesunięcie w prawo</string>
+    <string name="behavior_gesture_swipe_down">Przesunięcie w dół</string>
+    <string name="behavior_action_picker_title">Wybierz działanie gestu</string>
+    <string name="behavior_gesture_missing">Nie znaleziono gestu</string>
+    <string name="behavior_back">Wstecz</string>
+    <string name="behavior_rules_section">Reguły</string>
+    <string name="behavior_rules_row_title">Reguły</string>
+    <string name="behavior_rules_hint">Przypisz Reguły do gestu, aby automatycznie wybrać działanie na podstawie warunków.</string>
+    <string name="behavior_rules_empty">Brak reguł</string>
+    <string name="behavior_rules_subtitle">Liczba reguł: %1$d · aktywne: %2$d</string>
+    <string name="behavior_widget_section">Widżet</string>
+    <string name="behavior_widget_section_hint">Wybierz widżet dla rozwiniętej karty.</string>
+    <string name="behavior_widget_title">Widżet w kapsule</string>
+    <string name="behavior_widget_selected">Wybrano widżet</string>
+    <string name="behavior_widget_not_selected">Nie wybrano widżetu</string>
+    <string name="behavior_widget_screen_subtitle">POKAŻ WIDŻET NA KARCIE</string>
+    <string name="behavior_widget_screen_hint">Przypisz Widżety do gestu. Wybrany widżet pojawi się na karcie po potwierdzeniu uprawnienia systemowego.</string>
+    <string name="behavior_widget_current">Bieżący widżet</string>
+    <string name="behavior_widget_remove">Usuń</string>
+    <string name="behavior_widget_providers_empty">System nie udostępnił widżetów</string>
+    <string name="behavior_widget_providers_hint">Zainstalowane widżety: dotknij pozycji, aby otworzyć systemowe okno powiązania.</string>
+    <string name="behavior_widget_none">Nie wybrano</string>
+    <string name="behavior_widget_unavailable">Widżet niedostępny</string>
+    <string name="behavior_assign_selected">Przypisz działanie do wybranego gestu</string>
+    <string name="behavior_feedback_section">Informacja zwrotna</string>
+    <string name="behavior_haptic">Reakcja haptyczna</string>
+    <string name="behavior_haptic_hint">Krótka wibracja przy wykonaniu działania</string>
+    <string name="behavior_require_unlock">Wymagaj odblokowania</string>
+    <string name="behavior_require_unlock_hint">Nie wykonuj gestów, gdy ekran jest zablokowany</string>
+</resources>

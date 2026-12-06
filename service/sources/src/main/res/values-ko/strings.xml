@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sources_state_on">켜짐</string>
+    <string name="sources_state_off">꺼짐</string>
+    <string name="sources_state_disconnected">연결 해제됨</string>
+    <string name="sources_ringer_silent">무음</string>
+    <string name="sources_ringer_vibrate">진동</string>
+    <string name="sources_ringer_normal">일반</string>
+    <string name="sources_dnd_off">꺼짐</string>
+    <string name="sources_dnd_total_silence">완전 무음</string>
+    <string name="sources_dnd_alarms_only">알람만</string>
+    <string name="sources_dnd_priority_only">우선순위만</string>
+    <string name="sources_sensor_camera">카메라</string>
+    <string name="sources_sensor_microphone">마이크</string>
+    <string name="sources_usb_mode_file_transfer">파일 전송</string>
+    <string name="sources_usb_mode_photo_transfer">사진 전송</string>
+    <string name="sources_usb_mode_tethering">USB 테더링</string>
+    <string name="sources_usb_mode_midi">MIDI</string>
+    <string name="sources_usb_mode_accessory">액세서리</string>
+    <string name="sources_usb_mode_audio_source">오디오 소스</string>
+    <string name="sources_usb_mode_network">네트워크</string>
+</resources>

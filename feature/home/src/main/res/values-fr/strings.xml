@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_status_disabled">Désactivée</string>
+    <string name="home_status_permission_needed">Autorisation requise</string>
+    <string name="home_status_active">Active</string>
+    <string name="home_preview_expanded">Carte déployée</string>
+    <string name="home_preview_collapsed_hint">Touchez l’aperçu pour déployer</string>
+    <string name="home_alerts_section">Alertes</string>
+    <string name="home_alerts_hint">Choisissez un événement pour personnaliser son apparence et sa durée d’affichage.</string>
+    <string name="home_alerts_enabled_count">Alertes actives : %1$d sur %2$d</string>
+    <string name="home_alerts_no_limit">Tous les types d’alertes sont gratuits.</string>
+    <string name="home_service_warning">Activez le service d’accessibilité pour afficher la capsule.</string>
+    <string name="home_accessibility_banner">Activez le service d’accessibilité pour utiliser la capsule.</string>
+    <string name="home_enable_service">Activer</string>
+    <string name="home_media_subtitle">Pochette, titre, progression et commandes de lecture</string>
+    <string name="home_group_battery">Batterie et alimentation</string>
+    <string name="home_group_network">Réseau et signal</string>
+    <string name="home_group_bluetooth_usb">Bluetooth et USB</string>
+    <string name="home_group_sound_screen">Son et écran</string>
+    <string name="home_group_privacy">Confidentialité</string>
+    <string name="home_group_apps">Applications</string>
+    <string name="home_group_media">Médias et musique</string>
+    <string name="home_back">Retour</string>
+    <string name="home_ongoing_title">Activités en direct</string>
+    <string name="home_ongoing_description">La navigation, les appels et les minuteurs restent dans la capsule tant que leurs notifications sont actives.</string>
+    <string name="home_ongoing_enabled">Afficher les activités en direct</string>
+    <string name="home_ongoing_sample_title">Itinéraire en cours</string>
+    <string name="home_ongoing_sample_detail">Prochain virage dans 400 m</string>
+    <string name="home_ongoing_customize">Personnaliser les événements en direct</string>
+    <string name="home_ongoing_close">Masquer les catégories</string>
+    <string name="home_ongoing_navigation">Navigation</string>
+    <string name="home_ongoing_calls">Appels en cours</string>
+    <string name="home_ongoing_timers">Minuteurs et chronomètres</string>
+    <string name="home_ongoing_other">Autres notifications persistantes</string>
+    <string name="home_ongoing_other_hint">Facultatif. Les tâches système et en arrière-plan peuvent aussi apparaître.</string>
+    <string name="home_ongoing_transfer_hint">Les transferts de fichiers et la musique conservent leurs intégrations spécifiques à Halo et aux médias.</string>
+    <string name="home_ongoing_running">En cours : %1$s</string>
+    <string name="home_ongoing_idle">Aucun événement en direct actif. L’aperçu ci-dessous est une démonstration.</string>
+    <string name="home_ongoing_collapsed">Repliée</string>
+    <string name="home_ongoing_expanded">Déployée</string>
+    <string name="home_ongoing_accent">Accent de la carte en direct</string>
+    <string name="home_ongoing_accent_theme">Thème</string>
+    <string name="home_ongoing_accent_blue">Bleu</string>
+    <string name="home_ongoing_accent_violet">Violet</string>
+    <string name="home_ongoing_accent_mint">Menthe</string>
+</resources>

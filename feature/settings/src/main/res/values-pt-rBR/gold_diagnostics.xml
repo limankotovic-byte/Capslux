@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gold_diagnostics">Diagnóstico automático</string>
+    <string name="gold_notification_access">Acesso às notificações: música e alertas</string>
+    <string name="gold_notifications">Notificações do app</string>
+    <string name="gold_battery">Exceção à otimização da bateria</string>
+    <string name="gold_screenshots">Acesso a imagens: capturas de tela</string>
+    <string name="gold_wifi">Localização: detalhes do Wi-Fi</string>
+    <string name="gold_power">Economia de bateria</string>
+    <string name="gold_animations">Animações do sistema</string>
+    <string name="gold_glass">Compatibilidade com desfoque do sistema</string>
+    <string name="gold_ram">Dispositivo com pouca memória</string>
+    <string name="gold_ok">OK</string>
+    <string name="gold_action">Verificar acesso</string>
+    <string name="gold_limited">Limitado</string>
+    <string name="gold_unknown">Desconhecido</string>
+    <string name="gold_open_settings">Abrir configurações</string>
+    <string name="gold_glass_fallback">O vidro óptico é usado quando o desfoque do sistema está indisponível ou é recusado.</string>
+    <string name="gold_power_fallback">Efeitos decorativos contínuos e desfoque do sistema são reduzidos durante a economia de bateria.</string>
+    <string name="gold_report_title">Revisar relatório de diagnóstico privado</string>
+    <string name="gold_share">Compartilhar relatório</string>
+    <string name="gold_report_privacy">Apenas estados técnicos, códigos de eventos e contagens de registros. Sem mensagens, identificadores ou logs brutos. Nada é enviado automaticamente.</string>
+    <string name="gold_share_failed">Não foi possível abrir o menu de compartilhamento.</string>
+</resources>

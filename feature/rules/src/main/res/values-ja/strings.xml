@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rules_screen_title">ルール</string>
+    <string name="rules_screen_subtitle">状況に応じて動作を変更</string>
+    <string name="rules_screen_hint">ジェスチャーに「ルール」を割り当てると、上から順に最初に一致したルールが実行されます。実行履歴はログに記録されます。</string>
+    <string name="rules_empty">まだルールがありません。たとえば「充電中 → ライト」のようなルールを追加してください。</string>
+    <string name="rules_add">ルールを追加</string>
+    <string name="rules_editor_new_title">新しいルール</string>
+    <string name="rules_editor_title">ルール</string>
+    <string name="rules_editor_subtitle">状況に応じて実行</string>
+    <string name="rules_editor_name_label">名前（任意）</string>
+    <string name="rules_editor_conditions_hint">複数の条件は AND で結合されます。条件のないルールは常に実行されるため、最後に配置してください。</string>
+    <string name="rules_editor_action_choose">動作を選択</string>
+    <string name="rules_editor_action">動作：%1$s</string>
+    <string name="rules_editor_save">保存</string>
+    <string name="rules_editor_delete">ルールを削除</string>
+    <string name="rules_editor_remove_condition">条件を削除</string>
+    <string name="rules_editor_add_app">アプリ</string>
+    <string name="rules_editor_add_time">時間</string>
+    <string name="rules_editor_add_state">状態</string>
+    <string name="rules_editor_time_hint">時刻は 09:00-18:00 の形式で指定します。終了時刻が開始時刻より早い場合は翌日にまたがります（22:00-06:00）。</string>
+    <string name="rules_editor_time_start">開始</string>
+    <string name="rules_editor_time_end">終了</string>
+    <string name="rules_editor_done">完了</string>
+    <string name="rules_error_no_action">ルールの動作を選択してください。</string>
+    <string name="rules_error_no_app">条件のアプリを選択してください。</string>
+    <string name="rules_error_bad_time">時間の条件は 09:00-18:00 の形式で入力してください。</string>
+    <string name="rules_error_no_state">条件の状態を選択してください。</string>
+    <string name="rules_otherwise">その他の場合</string>
+    <string name="rules_otherwise_hint">ジェスチャーのルールがどれも一致しない場合</string>
+    <string name="rules_use_shared">共通ルールを使用</string>
+    <string name="rules_error_need_condition">条件を追加するか、その他の場合の動作を設定してください。</string>
+</resources>

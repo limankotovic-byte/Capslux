@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sources_state_on">Увімкнено</string>
+    <string name="sources_state_off">Вимкнено</string>
+    <string name="sources_state_disconnected">Від’єднано</string>
+    <string name="sources_ringer_silent">Без звуку</string>
+    <string name="sources_ringer_vibrate">Вібрація</string>
+    <string name="sources_ringer_normal">Звичайний</string>
+    <string name="sources_dnd_off">Вимкнено</string>
+    <string name="sources_dnd_total_silence">Повна тиша</string>
+    <string name="sources_dnd_alarms_only">Лише будильники</string>
+    <string name="sources_dnd_priority_only">Лише пріоритетні</string>
+    <string name="sources_sensor_camera">Камера</string>
+    <string name="sources_sensor_microphone">Мікрофон</string>
+    <string name="sources_usb_mode_file_transfer">Передавання файлів</string>
+    <string name="sources_usb_mode_photo_transfer">Передавання фото</string>
+    <string name="sources_usb_mode_tethering">USB-модем</string>
+    <string name="sources_usb_mode_midi">MIDI</string>
+    <string name="sources_usb_mode_accessory">Аксесуар</string>
+    <string name="sources_usb_mode_audio_source">Джерело звуку</string>
+    <string name="sources_usb_mode_network">Мережа</string>
+</resources>

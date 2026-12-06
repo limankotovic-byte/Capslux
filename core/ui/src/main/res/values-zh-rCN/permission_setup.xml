@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_access_title">允许无障碍访问？</string>
+    <string name="setup_access_body">Capslux 使用无障碍服务在其他应用上方绘制灵动岛，并识别当前应用、窗口或触摸事件，以便隐藏或收起灵动岛。Android 授予该服务访问窗口内容的能力。你可以在 Android 设置中拒绝或撤销权限。通知预览需要单独授予通知使用权。</string>
+    <string name="setup_access_accept">同意，打开设置</string>
+    <string name="setup_access_decline">暂不</string>
+    <string name="setup_restricted_title">Android 不允许启用权限？</string>
+    <string name="setup_restricted_body">如果 Android 显示“受限设置”警告，请仅在信任此应用及其安装来源时按照以下步骤操作。否则请保持权限关闭。</string>
+    <string name="setup_background_title">后台运行稳定性（可选）</string>
+    <string name="setup_app_info">打开应用信息</string>
+    <string name="setup_open_manually">打开 Android 设置，手动搜索 Capslux。</string>
+    <string name="setup_oem_xiaomi">MIUI / HyperOS：在应用或安全中心中查找后台自启动。如果灵动岛意外停止，可考虑在应用电池设置中选择“不限制”。菜单名称因版本而异。</string>
+    <string name="setup_oem_coloros">ColorOS / realme UI / OxygenOS：如果灵动岛停止运行，请在应用或电池用量设置中查找自动启动和允许后台活动。菜单名称因版本而异。</string>
+    <string name="setup_oem_vivo">Funtouch OS / OriginOS：如果灵动岛停止运行，请在 iManager 或应用设置中查找自启动，并在电池设置中查找后台耗电管理。</string>
+    <string name="setup_oem_samsung">One UI：如果灵动岛停止运行，请打开应用信息 → 电池，并在可用时选择“不受限制”。在设置 → 电池（或电池和设备维护）→ 后台使用限制中，将 Capslux 从休眠和深度休眠应用中移除。必要时将其加入从不自动休眠的应用。这可能增加耗电量；名称因 One UI 版本而异。</string>
+    <string name="setup_oem_huawei">EMUI / MagicOS：如果灵动岛停止运行，请在电池或应用设置中查找应用启动管理，并在可用时允许 Capslux 后台活动及自动启动。</string>
+    <string name="setup_oem_transsion">HiOS / XOS / itel：如果灵动岛停止运行，请检查应用信息 → 电池，并查找自启动或后台管理。</string>
+    <string name="setup_oem_generic">Android：如果灵动岛停止运行，请检查应用信息 → 电池及后台用量。部分设备有额外的厂商设置。仅修改所需设置。</string>
+    <string name="setup_restricted_samsung_title">Samsung · 受限设置</string>
+    <string name="setup_restricted_step_open">1. 打开 Capslux 的应用信息页面。</string>
+    <string name="setup_restricted_step_samsung">2. 点击右上角三点菜单（更多选项），选择允许受限设置，并在提示时通过屏幕锁确认。</string>
+    <string name="setup_restricted_step_generic">2. 打开更多菜单（三点），选择允许受限设置，并在提示时确认。菜单因设备而异。</string>
+    <string name="setup_restricted_step_return">3. 返回 Capslux，打开下方尚未授予的权限。在 Android 设置中启用 Capslux，然后返回此处检查状态。</string>
+    <string name="setup_retry_accessibility">打开无障碍设置</string>
+    <string name="setup_retry_listener">打开通知使用权设置</string>
+    <string name="setup_restricted_missing">找不到菜单项？请先尝试正常开启权限。如果 Android 显示警告但仍无此选项，请使用可信安装来源或联系支持。请保持 Play Protect 开启。</string>
+</resources>

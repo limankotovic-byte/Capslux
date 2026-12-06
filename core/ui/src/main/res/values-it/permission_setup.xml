@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_access_title">Consentire l’accesso all’accessibilità?</string>
+    <string name="setup_access_body">Capslux usa l’accessibilità per disegnare l’isola sopra le altre app e identificare l’app attiva e gli eventi delle finestre o di tocco, così da nascondere o contrarre l’isola. Android concede al servizio la possibilità di accedere ai contenuti delle finestre. Puoi rifiutare o revocare l’accesso nelle impostazioni Android. Le anteprime delle notifiche richiedono un accesso separato alle notifiche.</string>
+    <string name="setup_access_accept">Accetto, apri impostazioni</string>
+    <string name="setup_access_decline">Non ora</string>
+    <string name="setup_restricted_title">Android impedisce di attivare l’accesso?</string>
+    <string name="setup_restricted_body">Se Android mostra un avviso di impostazioni con limitazioni, segui questi passaggi solo se ti fidi dell’app e della sua fonte di installazione. Altrimenti lascia l’accesso disattivato.</string>
+    <string name="setup_background_title">Affidabilità in background (facoltativa)</string>
+    <string name="setup_app_info">Apri informazioni app</string>
+    <string name="setup_open_manually">Apri le impostazioni Android e cerca Capslux manualmente.</string>
+    <string name="setup_oem_xiaomi">MIUI / HyperOS: cerca l’avvio automatico in background in App o Sicurezza. Se l’isola si arresta inaspettatamente, valuta Nessuna restrizione nelle impostazioni della batteria dell’app. I nomi dei menu variano secondo la versione.</string>
+    <string name="setup_oem_coloros">ColorOS / realme UI / OxygenOS: se l’isola si arresta, cerca Avvio automatico e Consenti attività in background in App o Utilizzo batteria. I nomi variano secondo la versione.</string>
+    <string name="setup_oem_vivo">Funtouch OS / OriginOS: se l’isola si arresta, cerca Avvio automatico in iManager o App e il consumo energetico in background nelle impostazioni della batteria.</string>
+    <string name="setup_oem_samsung">One UI: se l’isola si arresta, apri Informazioni app → Batteria e seleziona Senza restrizioni, se disponibile. In Impostazioni → Batteria (o Batteria e assistenza dispositivo) → Limiti per l’uso in background, rimuovi Capslux dalle app in sospensione e sospensione avanzata. Se necessario, aggiungila alle app che non vengono mai sospese automaticamente. Il consumo può aumentare; i nomi variano secondo la versione di One UI.</string>
+    <string name="setup_oem_huawei">EMUI / MagicOS: se l’isola si arresta, cerca Avvio app in Batteria o App e consenti attività in background e avvio automatico per Capslux, se disponibili.</string>
+    <string name="setup_oem_transsion">HiOS / XOS / itel: se l’isola si arresta, controlla Informazioni app → Batteria e cerca Avvio automatico o gestione in background.</string>
+    <string name="setup_oem_generic">Android: se l’isola si arresta, controlla Informazioni app → Batteria e utilizzo in background. Alcuni dispositivi hanno impostazioni aggiuntive del produttore. Modifica solo quelle necessarie.</string>
+    <string name="setup_restricted_samsung_title">Samsung · Impostazioni con limitazioni</string>
+    <string name="setup_restricted_step_open">1. Apri la pagina delle informazioni di Capslux.</string>
+    <string name="setup_restricted_step_samsung">2. Tocca il menu con tre puntini (Altre opzioni) in alto a destra, seleziona Consenti impostazioni con limitazioni e conferma con il blocco schermo, se richiesto.</string>
+    <string name="setup_restricted_step_generic">2. Apri il menu Altro (tre puntini), seleziona Consenti impostazioni con limitazioni e conferma, se richiesto. Il menu può variare in base al dispositivo.</string>
+    <string name="setup_restricted_step_return">3. Torna a Capslux e apri l’autorizzazione mancante qui sotto. Attiva Capslux nelle impostazioni Android e torna qui per controllarne lo stato.</string>
+    <string name="setup_retry_accessibility">Apri impostazioni di accessibilità</string>
+    <string name="setup_retry_listener">Apri accesso alle notifiche</string>
+    <string name="setup_restricted_missing">Non trovi la voce del menu? Prova prima ad aprire l’autorizzazione normalmente. Se Android mostra l’avviso ma la voce manca ancora, usa una fonte di installazione attendibile o contatta l’assistenza. Mantieni Play Protect attivo.</string>
+</resources>

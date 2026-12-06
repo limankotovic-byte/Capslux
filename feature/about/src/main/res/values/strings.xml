@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_title">About</string>
+    <string name="about_subtitle">Capslux</string>
+
+    <string name="about_what_title">What this is</string>
+    <string name="about_what_body">A little space around your camera for the things that matter. A customizable capsule, Smart Halo and animated themes.</string>
+    <string name="about_data_title">Data</string>
+    <string name="about_data_body">Settings are stored on the device. Network requests may load media artwork, check for updates, or measure VPN latency at your request. There is no analytics, account registration, or automatic transmission of notification content or diagnostic logs to the developer.</string>
+    <string name="about_license_title">License</string>
+    <string name="about_license_body">Apache License 2.0: the code may be freely used, modified, and distributed as long as the attribution notice is kept. Third-party components are listed in the NOTICE file and on the “Licenses” screen.</string>
+
+    <string name="about_added_section">Added by us</string>
+    <string name="about_bullet">— %1$s</string>
+    <string name="about_added_alerts">Alerts without a limit: all 32 are available at once, there is no paid version</string>
+    <string name="about_added_font">Typeface, size and text display settings</string>
+    <string name="about_added_onboarding">Permission onboarding on first launch</string>
+    <string name="about_added_support">A “Support the project” section instead of buying Pro</string>
+    <string name="about_added_second_capsule">A configurable second capsule: position, shape, and progress ring</string>
+    <string name="about_independence_hint">The independence disclaimer and the full list of differences are in the repository README.</string>
+
+    <string name="about_app_name">Capslux</string>
+    <string name="about_version_name">Version %1$s</string>
+    <string name="about_theme_name">Theme: %1$s</string>
+    <string name="about_theme_format">%1$s · %2$s</string>
+    <string name="about_mode_light">light</string>
+    <string name="about_mode_dark">dark</string>
+    <string name="about_mode_system">system</string>
+
+    <string name="about_licenses_title">Licenses</string>
+    <string name="about_licenses_subtitle">THIRD-PARTY COMPONENTS</string>
+    <string name="about_licenses_hint">Bundled fonts include their original copyright notices and OFL 1.1 licenses. See NOTICE for component attribution. Test and build tools are not included in the app.</string>
+    <string name="about_licenses_kotlin">Kotlin and kotlinx (stdlib)</string>
+    <string name="about_licenses_coroutines">KotlinX Coroutines and Serialization</string>
+    <string name="about_licenses_androidx">AndroidX, Jetpack Compose, and Material Components</string>
+    <string name="about_licenses_icons">Material Symbols and the Material icon set</string>
+    <string name="about_licenses_junit">JUnit 5 (tests only)</string>
+
+    <string name="about_whats_new_title">What\'s new</string>
+    <string name="about_whats_new_subtitle">CHANGES BY VERSION</string>
+    <string name="about_release_title">%1$s · %2$s · %3$s</string>
+    <string name="about_release_date">November 16, 2026</string>
+    <string name="about_release_item_overlay">Overlay core: a capsule around the camera and an expanding card above the system</string>
+    <string name="about_release_item_catalog">A catalog of 32 alerts in six groups — with no slot limit</string>
+    <string name="about_release_item_sources">Event sources: battery, network, Bluetooth and USB, sound, screen, apps</string>
+    <string name="about_release_item_media">Player media card: artwork, progress, and playback controls</string>
+    <string name="about_release_item_preview">Interactive capsule preview in settings</string>
+    <string name="about_release_item_font">Expanded font settings</string>
+    <string name="about_release_item_onboarding">Permission onboarding on first launch</string>
+    <string name="about_release_item_backup">Settings backup to a JSON file — free, with no paid version</string>
+    <string name="about_release_item_support">A “Support the project” section instead of buying Pro</string>
+    <string name="about_release_item_free">Every feature is available at once: no purchases, subscriptions, or license checks</string>
+
+    <plurals name="about_changes_count">
+        <item quantity="one">%1$d change</item>
+        <item quantity="other">%1$d changes</item>
+    </plurals>
+    <string name="about_licenses_liquid" translatable="false">Liquid (Colin McKee)</string>
+    <string name="about_developer">Developer</string>
+    <string name="about_star">Star on GitHub</string>
+    <string name="about_report">Report an issue</string>
+    <string name="about_report_hint">Includes manufacturer, model, Android and app version. No logs.</string>
+    <string name="about_email">Send email</string>
+    <string name="about_github_issue">Open GitHub Issues</string>
+    <string name="about_copy_report">Copy device details</string>
+    <string name="about_copied">Device details copied</string>
+    <string name="about_report_subject">Capslux bug report</string>
+    <string name="about_report_template">Describe the problem and steps to reproduce:\n\nDevice: %1$s\nAndroid: %2$s\nCapslux: %3$s</string>
+    <string name="about_privacy">Privacy Policy</string>
+    <string name="about_privacy_hint">What the app accesses and why</string>
+    <string name="about_policy">Privacy Policy for Capslux\nEffective date: 30 November 2026\n\nDeveloper: Liman Kot (limankotovic@gmail.com).\n\nCapslux provides an on-device camera capsule, Halo, and event cards. The app is designed without advertising, analytics, account registration, or a developer-operated data collection server.\n\nData and permissions\nAccessibility service uses window and interaction events to display and hide the overlay, identify the foreground app, and apply your visibility rules. It is not intended to record typed text, passwords, or screen content. Notification access processes notification content, app names, progress, media information and actions locally to display alerts, music, downloads and timers. Media controls use Android media sessions. Bluetooth access detects ordinary connection events. Network, phone and location permissions support connectivity and device-state indicators; Android may require location access for Wi-Fi information. Media image access supports screenshot detection where available. System settings and Do Not Disturb access enable the relevant optional controls. Foreground service, boot and notification permissions keep the capsule available and display service or update notices. Installation permission is used only for user-approved APK updates where supported.\n\nStorage and retention\nPreferences and diagnostic information are kept locally. Notification history is temporary; local diagnostic records are separate from bug reports. You can disable individual features, revoke permissions in Android Settings, clear app data or uninstall the app. Exported settings or reports remain wherever you choose to save or share them.\n\nNetwork and external services\nOptional VPN diagnostics open a TCP connection to the host and port you choose, only when you request a measurement; the destination may receive your IP address. Media artwork may be requested from URLs provided by your media player. If you manually check for updates or enable automatic checks, Capslux contacts the configured GitHub Releases endpoint. GitHub and artwork hosts may receive IP addresses and ordinary request metadata; update checks include the app version in the user agent. Update downloads and external links are handled by the relevant service or browser. GitHub and your email provider apply their own privacy policies. Capslux does not send notification content, Bluetooth identifiers, or diagnostic logs to the developer automatically.\n\nSupport\nWhen you choose to report a bug, the app prepares device manufacturer/model, Android version and Capslux version; no logs, notification content or unique device identifiers are attached by that action. Review the report before sending it by email or posting it to GitHub; public issues may be visible to anyone. Information you voluntarily send is used to respond and investigate issues. You may request deletion of information held by the developer by email, subject to applicable requirements and third-party platform controls.\nThe optional diagnostic report contains service status, permission checks, error counts and camera geometry. You can preview it before sharing; raw logs and notification content are not included. Nothing is sent automatically.\n\nControl and changes\nOptional permissions and automatic update checks can be turned off. This policy may change as features evolve; the current version is available in the app. Questions or privacy requests: limankotovic@gmail.com.</string>
+    <string name="about_updates">Updates</string>
+    <string name="about_check">Check for updates</string>
+    <string name="about_auto">Automatic update checks</string>
+    <string name="about_auto_hint">Check periodically in the background and notify when a newer release is found.</string>
+    <string name="about_update_disabled">Update source is not configured in this build.</string>
+    <string name="about_update_idle">Check GitHub Releases for a newer version.</string>
+    <string name="about_update_busy">Checking…</string>
+    <string name="about_update_latest">You are up to date.</string>
+    <string name="about_update_available">Version %1$s is available</string>
+    <string name="about_update_failed">Could not check for updates. Verify your connection and release access.</string>
+    <string name="about_update_open">Open release / download APK</string>
+    <string name="about_update_demo">Preview update (test only)</string>
+    <string name="about_update_demo_hint">Simulated release; no network request or download.</string>
+    <string name="about_update_channel">Capslux updates</string>
+    <string name="about_update_notice">A new version of Capslux is available: %1$s</string>
+    <string name="about_link_failed">No app could open this link.</string>
+    <string name="about_licenses_fonts">Comfortaa, Exo 2, Unbounded, JetBrains Mono</string>
+    <string name="about_licenses_work">AndroidX WorkManager, DataStore, Lifecycle</string>
+    <string name="about_release_071_date">November 30, 2026</string>
+    <string name="about_release_070_date">November 29, 2026</string>
+    <string name="about_release_060_date">November 28, 2026</string>
+    <string name="about_new_phoenix">Phoenix: the capsule unfolds and burns away in a wave of sparks from the camera.</string>
+    <string name="about_new_purr">Midnight Purr: lavender glass and cozy cats.</string>
+    <string name="about_new_store">StoreFlow: download progress, completion and installation cards for supported stores.</string>
+    <string name="about_new_rain">Rain Veil: darker glass, moving drops and subtle distant thunder.</string>
+    <string name="about_new_halo">Smart Halo and capsule work in symbiosis: coordinated transitions, event priorities and notification history.</string>
+    <string name="about_new_themes">Studio collections: Sakura Reverie, Midnight Snowfall, Rain Veil, Molten Rift, Abyssal Bloom, Fractal Elegance and Aquarelle Atelier.</string>
+    <string name="about_new_motion">A gallery of capsule motions, liquid companion transitions and a random animation option.</string>
+    <string name="about_new_notch">Support for centered waterdrop notches and V-shaped Halo.</string>
+    <string name="about_new_fonts">Bundled fonts and live previews for a more personal capsule.</string>
+    <string name="about_new_music">Music Halo with track progress and player controls.</string>
+    <string name="about_new_more_themes">New theme artwork: Molten Rift, Abyssal Bloom, Fractal Elegance and Aquarelle Atelier, plus refreshed launcher icons.</string>
+    <string name="about_download">Download APK</string>
+    <string name="about_update_auto_demo">Test automatic checks (simulation)</string>
+    <string name="about_update_demo_download">Download is disabled in preview.</string>
+    <string name="about_update_auto_disabled">Automatic checks are disabled until a public release source is configured.</string>
+    <string name="about_licenses_assets_heading">Fonts and icons</string>
+    <string name="about_licenses_libraries_heading">Libraries</string>
+    <string name="about_licenses_missing">Dependency inventory is missing in this build.</string>
+    <string name="about_licenses_unverified">License requires upstream verification</string>
+    <string name="about_licenses_group_count">%1$s · %2$d</string>
+    <string name="about_interval_12">12 hours</string>
+    <string name="about_interval_24">24 hours</string>
+    <string name="about_interval_72">3 days</string>
+    <string name="about_interval_168">1 week</string>
+    <string name="about_public_release_title">%1$s · First public release</string>
+    <string name="about_public_updates">Selectable automatic update check intervals.</string>
+    <string name="about_public_diagnostics">Optional, previewable diagnostic reports.</string>
+    <string name="about_update_store_managed">Updates are managed by your app store. Open it to check for new versions of Capslux.</string>
+    <string name="about_update_install">Install update</string>
+    <string name="about_update_install_permission">Allow Capslux to install unknown apps, then return and tap Install update again.</string>
+    <string name="about_update_apk_failed">The update could not be downloaded or verified. Check the official release.</string>
+</resources>

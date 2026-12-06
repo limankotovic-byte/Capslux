@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_icon_title">Icône de l’application</string>
+    <string name="app_icon_subtitle">Choisissez l’icône affichée sur l’écran d’accueil</string>
+    <string name="app_icon_current">Icône actuelle</string>
+    <string name="app_icon_default">Par défaut</string>
+    <string name="app_icon_gallery">Icônes disponibles</string>
+    <string name="app_icon_selected">✓ Sélectionnée</string>
+    <string name="app_icon_choose">Choisir</string>
+    <string name="app_icon_error">Impossible de changer l’icône. Réessayez.</string>
+    <string name="app_icon_launcher_hint">Votre lanceur peut actualiser l’icône plus tard. Si nécessaire, ajoutez-la de nouveau à l’écran d’accueil. Le thème et les réglages de la capsule ne changent pas.</string>
+</resources>

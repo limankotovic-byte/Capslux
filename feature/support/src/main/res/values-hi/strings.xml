@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="support_title">प्रोजेक्ट का समर्थन</string>
+    <string name="support_subtitle">प्यार से बनाया गया</string>
+    <string name="support_intro">Capslux पूरी तरह मुफ़्त है। न विज्ञापन, न सदस्यता, न ही कोई बंद सुविधा। अगर आपको यह पसंद है, तो अपने तरीके से इसके विकास में सहयोग कर सकते हैं।</string>
+    <string name="support_help_section">एक छोटा-सा सहयोग</string>
+    <string name="support_bullet">— %1$s</string>
+    <string name="support_help_review">दोस्तों को Capslux के बारे में बताएँ</string>
+    <string name="support_help_bug">Capslux को बेहतर बनाने में मदद करें</string>
+    <string name="support_help_translate">अनुवाद में सहयोग करें</string>
+    <string name="support_help_idea">सुझाव दें या गड़बड़ी की जानकारी दें</string>
+    <string name="support_help_star">GitHub पर स्टार दें</string>
+    <string name="support_hint">हमारे साथ होने के लिए धन्यवाद। आपका छोटा-सा सहयोग भी मायने रखता है।</string>
+    <string name="support_coffee">एक कप कॉफ़ी</string>
+    <string name="support_coffee_hint">अगर आप डेवलपर का शुक्रिया अदा करना चाहते हैं, तो उन्हें एक कप कॉफ़ी भेंट कर सकते हैं। दान के लिंक बाद में जोड़े जाएँगे।</string>
+    <string name="support_share">Capslux शेयर करें</string>
+    <string name="support_share_text">Capslux: कैमरे के पास अपनी पसंद के मुताबिक बदलने वाला मुफ़्त कैप्सूल और Smart Halo।</string>
+</resources>

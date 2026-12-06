@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_title">Backup</string>
+    <string name="backup_subtitle">JSON VIA SAF</string>
+    <string name="backup_file_section">Arquivo de configurações</string>
+    <string name="backup_file_hint">A exportação salva todas as configurações em kapsula-settings.json. Um backup completo substitui todas as configurações; um backup parcial substitui apenas as seções listadas no arquivo.</string>
+    <string name="backup_export">Exportar para arquivo</string>
+    <string name="backup_import">Importar de arquivo</string>
+    <string name="backup_privacy_hint">Você transfere o arquivo manualmente: as configurações nunca são enviadas à nuvem ou a um servidor.</string>
+    <string name="backup_current_section">Configurações atuais</string>
+    <string name="backup_alerts_row">Alertas ativados</string>
+    <string name="backup_theme_row">Tema</string>
+    <string name="backup_hidden_apps_row">Apps excluídos</string>
+    <string name="backup_gestures_row">Gestos atribuídos</string>
+    <string name="backup_alerts_count">%1$d de %2$d</string>
+    <string name="backup_theme_value">%1$s · %2$s</string>
+    <string name="backup_mode_light">claro</string>
+    <string name="backup_mode_dark">escuro</string>
+    <string name="backup_mode_system">do sistema</string>
+    <string name="backup_exported">Configurações salvas</string>
+    <string name="backup_imported">Configurações restauradas</string>
+    <string name="backup_failed_message">Falha: %1$s</string>
+    <string name="backup_missing_file">sem acesso ao arquivo selecionado</string>
+    <string name="backup_unreadable_file">não foi possível ler o arquivo selecionado</string>
+</resources>

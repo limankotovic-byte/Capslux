@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Строки компонента оповещений (02 §3, 08 §5): строка оповещения и карточка группы. -->
+<resources>
+    <string name="alerts_group_enabled_count">On: %1$d of %2$d</string>
+    <string name="alerts_duration_seconds">%1$d s</string>
+    <string name="alerts_disabled">Off</string>
+    <string name="alerts_permission_needed">Permission needed</string>
+    <string name="alerts_open_settings">Open alert settings</string>
+    <string name="alerts_expand_group">Expand group</string>
+    <string name="alerts_collapse_group">Collapse group</string>
+</resources>

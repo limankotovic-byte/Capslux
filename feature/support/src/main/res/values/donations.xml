@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Set only verified public donation destinations. Never add private keys or seed phrases. -->
+    <string name="support_paypal_url" translatable="false"></string>
+    <string name="support_crypto_network" translatable="false"></string>
+    <string name="support_crypto_address" translatable="false"></string>
+</resources>

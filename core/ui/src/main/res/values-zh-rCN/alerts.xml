@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alerts_group_enabled_count">已开启：%1$d / %2$d</string>
+    <string name="alerts_duration_seconds">%1$d 秒</string>
+    <string name="alerts_disabled">关闭</string>
+    <string name="alerts_permission_needed">需要权限</string>
+    <string name="alerts_open_settings">打开提醒设置</string>
+    <string name="alerts_expand_group">展开分组</string>
+    <string name="alerts_collapse_group">收起分组</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="behavior_flow_subtitle">Una forma más sencilla de controlar la cápsula</string>
+    <string name="behavior_flow_tap">Tocar</string>
+    <string name="behavior_flow_left">Deslizar a la izquierda</string>
+    <string name="behavior_flow_right">Deslizar a la derecha</string>
+    <string name="behavior_flow_tutorial">La cápsula, Halo y la cámara comparten los gestos asignados. Elige un estado para la vista previa. Mantener pulsado siempre abre el historial de notificaciones.</string>
+    <string name="behavior_flow_custom">Gestos personalizados</string>
+    <string name="behavior_flow_music">Gestos de música</string>
+    <string name="behavior_flow_music_hint">Si Halo está desactivado y hay música en la cápsula, los deslizamientos cambian de pista. En otros casos se aplican las acciones elegidas.</string>
+    <string name="behavior_flow_fallback">Fuera de la reproducción (o con gestos de música desactivados)</string>
+    <string name="behavior_flow_dock_hint">Elige accesos directos para Quick Dock. Asigna Quick Dock a cualquier gesto personalizable.</string>
+    <string name="behavior_flow_selected">Seleccionado</string>
+    <string name="behavior_gesture_triple_tap">Triple toque</string>
+    <string name="behavior_camera_touch">Toque en la cámara</string>
+    <string name="behavior_camera_touch_hint">Usa gestos cerca de la cámara incluso con la cápsula oculta.</string>
+    <string name="behavior_history_fixed">Historial de notificaciones</string>
+    <string name="behavior_halo_swipes">Halo está activado. Los deslizamientos ejecutan tus acciones elegidas; toca el anillo para controlar la reproducción.</string>
+    <string name="behavior_scene_capsule">Cápsula</string>
+    <string name="behavior_scene_camera">Cámara</string>
+    <string name="behavior_guide_state">1 · Elige el estado de la cámara</string>
+    <string name="behavior_guide_gesture">2 · Elige un gesto</string>
+    <string name="behavior_dock_capacity">%1$d de %2$d accesos directos</string>
+    <string name="behavior_dock_add">Añadir acceso directo</string>
+    <string name="behavior_short_tap">Tocar</string>
+    <string name="behavior_short_double">2 toques</string>
+    <string name="behavior_short_triple">3 toques</string>
+    <string name="behavior_short_hold">Mantener</string>
+    <string name="behavior_short_left">Izquierda</string>
+    <string name="behavior_short_right">Derecha</string>
+    <string name="behavior_app_search">Buscar una aplicación</string>
+    <string name="behavior_apps_loading">Cargando aplicaciones…</string>
+    <string name="behavior_apps_empty">No hay aplicaciones coincidentes</string>
+    <string name="behavior_app_window_title">Elegir una aplicación</string>
+</resources>

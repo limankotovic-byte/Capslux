@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="island_position_waterdrop">Краплеподібний виріз (центр)</string>
+    <string name="island_position_waterdrop_hint">Фіксований центр урівень із краєм дисплея. Острів розгортається симетрично, Halo використовує V-подібний контур.</string>
+    <string name="halo_waterdrop_auto">V-подібний контур вибирається автоматично для краплеподібного вирізу. Кругові переходи зберігаються для режиму отвору камери.</string>
+</resources>

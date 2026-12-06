@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_running_notification_title">सेवा की सूचना</string>
+    <string name="settings_running_notification_hint">स्थायी स्थिति छिपाने के लिए Android सेटिंग में यह सूचना श्रेणी बंद करें। कैप्सूल और पुनर्प्राप्ति सूचनाएँ सक्रिय रहेंगी।</string>
+</resources>

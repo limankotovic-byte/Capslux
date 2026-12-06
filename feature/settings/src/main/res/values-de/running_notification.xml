@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_running_notification_title">Statusbenachrichtigung</string>
+    <string name="settings_running_notification_hint">Deaktiviere diese Benachrichtigungskategorie in den Android-Einstellungen, um den dauerhaften Status auszublenden. Die Kapsel und Wiederherstellungshinweise bleiben aktiv.</string>
+</resources>

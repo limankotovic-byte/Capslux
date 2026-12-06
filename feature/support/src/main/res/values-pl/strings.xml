@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="support_title">Wesprzyj projekt</string>
+    <string name="support_subtitle">STWORZONE Z TROSKĄ</string>
+    <string name="support_intro">Capslux jest całkowicie darmowy. Bez reklam, subskrypcji i zablokowanych funkcji. Jeśli lubisz z niego korzystać, możesz wesprzeć jego rozwój na swój sposób.</string>
+    <string name="support_help_section">Mały gest wsparcia</string>
+    <string name="support_bullet">— %1$s</string>
+    <string name="support_help_review">Opowiedz znajomym o Capslux</string>
+    <string name="support_help_bug">Pomóż ulepszyć Capslux</string>
+    <string name="support_help_translate">Pomóż w tłumaczeniu</string>
+    <string name="support_help_idea">Podziel się pomysłem lub zgłoś błąd</string>
+    <string name="support_help_star">Daj gwiazdkę na GitHubie</string>
+    <string name="support_hint">Dziękujemy, że tu jesteś. Każdy, nawet najmniejszy gest wsparcia, ma znaczenie.</string>
+    <string name="support_coffee">Filiżanka kawy</string>
+    <string name="support_coffee_hint">Jeśli chcesz podziękować twórcy, możesz postawić mu kawę. Linki do darowizn pojawią się później.</string>
+    <string name="support_share">Udostępnij Capslux</string>
+    <string name="support_share_text">Capslux: darmowa, konfigurowalna kapsuła przy aparacie i Smart Halo.</string>
+</resources>

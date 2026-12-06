@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Настройки</string>
+    <string name="settings_subtitle">Мониторинг, разрешения и справка</string>
+    <string name="settings_reliability_title">Мониторинг Capslux</string>
+    <string name="settings_reliability_subtitle">СОСТОЯНИЕ СЛУЖБЫ И ИСТОРИЯ</string>
+    <string name="settings_service_running">Работает без сбоев</string>
+    <string name="settings_service_disabled_hint">Включите службу доступности</string>
+    <string name="settings_service_enabled">Служба включена</string>
+    <string name="settings_service_disabled">Служба выключена</string>
+    <string name="settings_reliability_status_subtitle">Для работы капсулы нужна активная служба доступности</string>
+    <string name="settings_refresh">Обновить</string>
+    <string name="settings_journal_empty">Журнал пуст</string>
+    <string name="settings_reliability_loading">Проверяем состояние службы…</string>
+    <string name="settings_island_disabled">Капсула выключена</string>
+    <string name="settings_service_connecting">Подключение к службе…</string>
+    <string name="settings_island_responding">Капсула работает</string>
+    <string name="settings_service_not_responding">Капсула не отвечает</string>
+    <string name="settings_keep_alive_on">работает</string>
+    <string name="settings_keep_alive_off">не запущена</string>
+    <string name="settings_reliability_summary">Фоновая служба: %1$s · Запусков за 24 ч: %2$d</string>
+    <string name="settings_process_history">Причины закрытия процесса</string>
+    <string name="settings_process_history_empty">Android не сообщил о закрытиях процесса за последние 24 часа.</string>
+    <string name="settings_process_exit_entry">%1$s · %2$s</string>
+    <string name="settings_process_journal">Журнал событий</string>
+
+
+    <string name="settings_backup_title">Резервное копирование</string>
+    <string name="settings_backup_subtitle">Сохранение и восстановление настроек</string>
+    <string name="settings_whats_new_title">Что нового</string>
+    <string name="settings_whats_new_subtitle">Последние изменения</string>
+    <string name="settings_about_title">О приложении</string>
+    <string name="settings_about_subtitle">Разработчик и конфиденциальность</string>
+    <string name="settings_permissions_title">Разрешения</string>
+    <string name="settings_permissions_subtitle">Что уже выдано и что нужно</string>
+    <string name="settings_licenses_title">Лицензии открытого ПО</string>
+    <string name="settings_licenses_subtitle">Открытый код и сторонние библиотеки</string>
+    <string name="settings_support_title">Поддержать проект</string>
+    <string name="settings_support_subtitle">Звёздочки, идеи и чашечка кофе</string>
+
+    <string name="settings_free_note">capslux — открытая версия острова. Все функции доступны бесплатно, покупок и лицензионных проверок нет.</string>
+
+    <string name="settings_permissions_screen_subtitle">ПО ОДНОМУ, С ОБЪЯСНЕНИЕМ</string>
+    <string name="settings_permissions_reject_hint">Вы сами выбираете нужные функции. Для отображения островка нужна только служба доступности.</string>
+    <string name="settings_permission_accessibility_title">Служба доступности</string>
+    <string name="settings_permission_accessibility_subtitle">Необходима для отображения капсулы поверх приложений</string>
+    <string name="settings_permission_listener_title">Доступ к уведомлениям</string>
+    <string name="settings_permission_listener_subtitle">Медиа и текущие события: название, исполнитель, обложка</string>
+    <string name="settings_permission_notifications_title">Уведомления</string>
+    <string name="settings_permission_notifications_subtitle">Android 13+: без него уведомление службы не видно</string>
+    <string name="settings_permission_battery_title">Оптимизация батареи</string>
+    <string name="settings_permission_battery_subtitle">Иначе система может закрыть службу в фоне</string>
+    <string name="settings_permission_dnd_title">Не беспокоить</string>
+    <string name="settings_permission_dnd_subtitle">Режим «не беспокоить» и режим звонка</string>
+    <string name="settings_permission_location_title">Геолокация</string>
+    <string name="settings_permission_location_subtitle">Название сети Wi-Fi и событие «геолокация активна». Оповещения о подключении Wi-Fi работают без этого доступа.</string>
+    <string name="settings_permission_images_title">Изображения (скриншоты)</string>
+    <string name="settings_permission_images_subtitle">Чтение папки Screenshots для оповещения о скриншоте</string>
+    <string name="settings_permission_action_open">Открыть</string>
+    <string name="settings_permission_action_allow">Разрешить</string>
+    <string name="settings_permission_granted">Выдано</string>
+    <string name="settings_permission_required">Нужно разрешение</string>
+    <string name="settings_permissions_refresh">Обновить статусы</string>
+    <string name="settings_vpn_diagnostics_title">Диагностика VPN</string>
+    <string name="settings_vpn_diagnostics_hint">Android не показывает сервер другого VPN-клиента. Можно указать адрес и порт для измерения времени TCP-подключения из карточки. Это не ICMP-пинг.</string>
+    <string name="settings_vpn_probe_host">Хост или IP (необязательно)</string>
+    <string name="settings_vpn_probe_port">TCP-порт</string>
+    <string name="settings_neon_dark_skin_hint">Quantum Night — тёмная тема со спокойными поверхностями и сине-фиолетовыми капсульными акцентами. Для светлого оформления выберите другую палитру.</string>
+    <string name="settings_language_title">Язык приложения</string>
+    <string name="settings_language_system">Язык системы</string>
+    <string name="settings_language_close">Закрыть</string>
+    <string name="settings_permission_group_core">Основное разрешение</string>
+    <string name="settings_permission_group_core_hint">Нужно только для отображения островка поверх приложений.</string>
+    <string name="settings_permission_group_recommended">Рекомендуемые</string>
+    <string name="settings_permission_group_recommended_hint">Для музыки, событий и стабильной работы в фоне. Их можно пропустить.</string>
+    <string name="settings_permission_group_optional">Дополнительные функции</string>
+    <string name="settings_permission_group_optional_hint">Выдавайте доступ только для нужных функций. Без них островок продолжает работать.</string>
+    <string name="settings_permission_recommended_status">Рекомендуется · не выдано</string>
+    <string name="settings_permission_optional_status">Необязательно · не выдано</string>
+    <string name="settings_updates_title">Обновления</string>
+    <string name="settings_updates_subtitle">Проверка новых версий и автопроверка</string>
+</resources>

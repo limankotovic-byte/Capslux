@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_icon_title">アプリアイコン</string>
+    <string name="app_icon_subtitle">ホーム画面に表示するアイコンを選択</string>
+    <string name="app_icon_current">現在のアイコン</string>
+    <string name="app_icon_default">デフォルト</string>
+    <string name="app_icon_gallery">選べるアイコン</string>
+    <string name="app_icon_selected">✓ 選択済み</string>
+    <string name="app_icon_choose">選択</string>
+    <string name="app_icon_error">アイコンを変更できませんでした。もう一度お試しください。</string>
+    <string name="app_icon_launcher_hint">ランチャーでの反映には時間がかかる場合があります。必要に応じてホーム画面に追加し直してください。テーマとカプセルの設定は変わりません。</string>
+</resources>

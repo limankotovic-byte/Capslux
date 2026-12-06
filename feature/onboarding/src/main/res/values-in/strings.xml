@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_welcome_title">Capslux di layarmu</string>
+    <string name="onboarding_welcome_description">Capslux menampilkan pengisian daya, jaringan, volume, dan media dalam kapsul di dekat kamera. Kamu bisa melewati izin apa pun.</string>
+    <string name="onboarding_accessibility_title">Layanan aksesibilitas</string>
+    <string name="onboarding_accessibility_description">Aktifkan layanan aksesibilitas agar kapsul dapat tampil di atas aplikasi lain.</string>
+    <string name="onboarding_listener_title">Akses notifikasi</string>
+    <string name="onboarding_listener_description">Akses diperlukan untuk musik, peristiwa, dan pratinjau notifikasi. Isi notifikasi tetap tersimpan di perangkatmu.</string>
+    <string name="onboarding_notifications_title">Notifikasi Android</string>
+    <string name="onboarding_notifications_description">Tanpa izin ini, layanan tetap berjalan, tetapi notifikasinya tidak muncul di panel notifikasi.</string>
+    <string name="onboarding_battery_title">Pengoptimalan baterai</string>
+    <string name="onboarding_battery_description">Ponsel mungkin menghentikan layanan latar belakang untuk menghemat baterai. Mengecualikan Capslux dari pengoptimalan membantu kapsul tetap aktif.</string>
+    <string name="onboarding_done_title">Semua siap</string>
+    <string name="onboarding_done_description">Capslux akan meminta izin lainnya ketika kamu mengaktifkan notifikasi yang memerlukannya.</string>
+    <string name="onboarding_progress">Langkah %1$d dari %2$d</string>
+    <string name="onboarding_permissions_optional">Izin diminta satu per satu. Kamu dapat melewati izin apa pun dan mengaturnya nanti.</string>
+    <string name="onboarding_permissions_location">Akses dapat diperiksa dan diubah kapan saja melalui Setelan → Izin.</string>
+    <string name="onboarding_start">Mulai</string>
+    <string name="onboarding_granted">Diizinkan</string>
+    <string name="onboarding_required">Izin diperlukan</string>
+    <string name="onboarding_refresh">Perbarui status</string>
+    <string name="onboarding_skip">Lewati</string>
+    <string name="onboarding_next">Berikutnya</string>
+    <string name="onboarding_finish">Selesai</string>
+    <string name="onboarding_open_accessibility">Buka setelan aksesibilitas</string>
+    <string name="onboarding_accessibility_hint">Setelah mengaktifkan layanan, kembali ke sini dan perbarui status.</string>
+    <string name="onboarding_open_listener">Buka setelan akses notifikasi</string>
+    <string name="onboarding_allow_notifications">Izinkan notifikasi</string>
+    <string name="onboarding_open_battery">Buka daftar aplikasi</string>
+</resources>

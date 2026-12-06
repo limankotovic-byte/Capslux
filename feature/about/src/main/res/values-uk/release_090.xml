@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_release_090_date">3 грудня 2026</string>
+    <string name="about_090_languages">15 мов інтерфейсу: оновлено переклади налаштувань і карток.</string>
+    <string name="about_090_themes">Усі тематичні й анімовані теми, а також художні Sumi Noir, Bauhaus 1923 і Paper Dimension. Оптимізовано анімації.</string>
+    <string name="about_090_controls">Оновлені жести й Quick Dock, покращене калібрування камери та розташування компактної капсули, збереження пресетів.</string>
+    <string name="about_090_permissions">Вибір іконки застосунку, покращений посібник першого запуску та прямі переходи до системних налаштувань дозволів.</string>
+</resources>

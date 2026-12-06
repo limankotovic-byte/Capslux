@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="behavior_screen_title">Comportement</string>
+    <string name="behavior_screen_subtitle">Appuis et gestes</string>
+    <string name="behavior_reset_gestures">Réinitialiser les gestes</string>
+    <string name="behavior_taps_section">Appuis et gestes</string>
+    <string name="behavior_taps_hint">Choisissez l’action effectuée en touchant la capsule repliée.</string>
+    <string name="behavior_gesture_tap">Appui</string>
+    <string name="behavior_gesture_double_tap">Double appui</string>
+    <string name="behavior_gesture_long_press">Appui prolongé</string>
+    <string name="behavior_gesture_swipe_left">Balayer vers la gauche</string>
+    <string name="behavior_gesture_swipe_right">Balayer vers la droite</string>
+    <string name="behavior_gesture_swipe_down">Balayer vers le bas</string>
+    <string name="behavior_action_picker_title">Choisir l’action du geste</string>
+    <string name="behavior_gesture_missing">Geste introuvable</string>
+    <string name="behavior_back">Retour</string>
+    <string name="behavior_rules_section">Règles</string>
+    <string name="behavior_rules_row_title">Règles</string>
+    <string name="behavior_rules_hint">Attribuez Règles à un geste pour choisir automatiquement une action selon vos conditions.</string>
+    <string name="behavior_rules_empty">Aucune règle</string>
+    <string name="behavior_rules_subtitle">%1$d règle(s) · %2$d actives</string>
+    <string name="behavior_widget_section">Widget</string>
+    <string name="behavior_widget_section_hint">Choisissez un widget pour la carte déployée.</string>
+    <string name="behavior_widget_title">Widget dans la capsule</string>
+    <string name="behavior_widget_selected">Widget sélectionné</string>
+    <string name="behavior_widget_not_selected">Aucun widget sélectionné</string>
+    <string name="behavior_widget_screen_subtitle">AFFICHER LE WIDGET SUR LA CARTE</string>
+    <string name="behavior_widget_screen_hint">Attribuez Widgets à un geste. Le widget choisi apparaît sur la carte après confirmation de l’autorisation système.</string>
+    <string name="behavior_widget_current">Widget actuel</string>
+    <string name="behavior_widget_remove">Retirer</string>
+    <string name="behavior_widget_providers_empty">Le système ne fournit aucun widget</string>
+    <string name="behavior_widget_providers_hint">Widgets installés : touchez une ligne pour ouvrir la fenêtre d’association système.</string>
+    <string name="behavior_widget_none">Non sélectionné</string>
+    <string name="behavior_widget_unavailable">Widget indisponible</string>
+    <string name="behavior_assign_selected">Attribuer une action au geste sélectionné</string>
+    <string name="behavior_feedback_section">Retour tactile</string>
+    <string name="behavior_haptic">Retour haptique</string>
+    <string name="behavior_haptic_hint">Courte vibration à l’exécution d’une action</string>
+    <string name="behavior_require_unlock">Exiger le déverrouillage</string>
+    <string name="behavior_require_unlock_hint">Ne pas exécuter les gestes lorsque l’écran est verrouillé</string>
+</resources>

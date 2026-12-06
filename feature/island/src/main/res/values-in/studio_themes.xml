@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="studio_bordeaux_porcelain_hint">Porselen ceri dan tembaga</string>
+    <string name="studio_polar_reef_hint">Terumbu biru es dan arus mint</string>
+    <string name="studio_prism_overdrive_hint">Kaca spektral empat warna</string>
+    <string name="studio_matcha_atelier_hint">Tanah liat matte alami dan hijau teh</string>
+    <string name="studio_scarlet_alloy_hint">Logam berserat dan kontrol merah skarlet</string>
+    <string name="studio_opal_aura_hint">Cahaya mutiara pada kaca berwarna</string>
+    <string name="studio_amber_terminal_hint">Instrumen amber dan kisi teknis</string>
+    <string name="studio_paper_circuit_hint">Kertas editorial dan tinta hitam</string>
+    <string name="studio_kintsugi_hint">Pernis keramik dengan sambungan emas</string>
+    <string name="studio_mochi_clay_hint">Tanah liat pastel yang dibentuk lembut</string>
+    <string name="studio_pop_fiction_hint">Panel komik dan titik halftone</string>
+    <string name="studio_thermal_flux_hint">Peta panas dan kontur mengalir</string>
+    <string name="studio_copper_relic_hint">Tembaga berpatina dan tepi mekanis</string>
+    <string name="studio_holographic_chrome_hint">Krom reflektif dan faset spektral</string>
+    <string name="studio_cathedral_glass_hint">Kaca warna-warni dipisahkan sambungan logam</string>
+    <string name="studio_bioluminescence_hint">Cahaya hidup dan filamen organik</string>
+    <string name="studio_lava_lounge_hint">Bentuk cair hangat dan blok warna retro</string>
+    <string name="studio_midnight_bloom_hint">Kelopak malam beludru dan urat daun halus</string>
+    <string name="studio_collections_title">Koleksi</string>
+    <string name="studio_collection_standard">Standar</string>
+    <string name="studio_collection_premium">Premium</string>
+    <string name="studio_collection_art_house">Seni</string>
+    <string name="studio_collection_unusual">Unik</string>
+    <string name="studio_collection_standard_subtitle">Pilihan sehari-hari</string>
+    <string name="studio_collection_premium_subtitle">Material dan cahaya</string>
+    <string name="studio_collection_art_house_subtitle">Edisi artistik</string>
+    <string name="studio_collection_unusual_subtitle">Warna tak terduga</string>
+    <string name="studio_collection_count">Tema: %1$d</string>
+    <string name="studio_sakura_reverie_hint">Sakura mekar, cahaya bintang, dan kaca mutiara</string>
+    <string name="studio_collection_thematic">Tematik</string>
+    <string name="studio_collection_thematic_subtitle">Dunia orisinal</string>
+    <string name="studio_scene_motion">Seni hidup</string>
+    <string name="studio_scene_static">Statis</string>
+    <string name="studio_scene_eco">Hemat</string>
+    <string name="studio_scene_full">Penuh</string>
+    <string name="studio_midnight_snowfall_hint">Bulan keemasan, lampu perayaan, dan timbunan salju yang merespons sentuhan</string>
+    <string name="studio_rain_veil_hint">Kota hujan, kaca basah, tetesan mengalir, dan kontrol gelembung cair</string>
+</resources>

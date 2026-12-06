@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_welcome_title">Capslux en tu pantalla</string>
+    <string name="onboarding_welcome_description">Capslux muestra la carga, la red, el volumen y la reproducción multimedia en una cápsula junto a la cámara. Puedes omitir cualquier permiso.</string>
+    <string name="onboarding_accessibility_title">Servicio de accesibilidad</string>
+    <string name="onboarding_accessibility_description">Activa el servicio de accesibilidad para mostrar la cápsula sobre otras aplicaciones.</string>
+    <string name="onboarding_listener_title">Acceso a notificaciones</string>
+    <string name="onboarding_listener_description">Es necesario para la música, los eventos y las vistas previas de notificaciones. El contenido de las notificaciones permanece en tu dispositivo.</string>
+    <string name="onboarding_notifications_title">Notificaciones de Android</string>
+    <string name="onboarding_notifications_description">Sin este permiso, el servicio sigue funcionando, pero su notificación no aparece en el panel de notificaciones.</string>
+    <string name="onboarding_battery_title">Optimización de batería</string>
+    <string name="onboarding_battery_description">El teléfono puede detener servicios en segundo plano para ahorrar batería. Excluir Capslux de la optimización ayuda a mantener la cápsula activa.</string>
+    <string name="onboarding_done_title">Todo listo</string>
+    <string name="onboarding_done_description">Capslux solicitará los permisos restantes cuando actives avisos que los necesiten.</string>
+    <string name="onboarding_progress">Paso %1$d de %2$d</string>
+    <string name="onboarding_permissions_optional">Los permisos se solicitan de uno en uno. Puedes omitir cualquiera y configurarlo más adelante.</string>
+    <string name="onboarding_permissions_location">Puedes revisar y cambiar los permisos en cualquier momento desde Ajustes → Permisos.</string>
+    <string name="onboarding_start">Empezar</string>
+    <string name="onboarding_granted">Concedido</string>
+    <string name="onboarding_required">Se necesita permiso</string>
+    <string name="onboarding_refresh">Actualizar estado</string>
+    <string name="onboarding_skip">Omitir</string>
+    <string name="onboarding_next">Siguiente</string>
+    <string name="onboarding_finish">Finalizar</string>
+    <string name="onboarding_open_accessibility">Abrir ajustes de accesibilidad</string>
+    <string name="onboarding_accessibility_hint">Después de activar el servicio, vuelve aquí y actualiza el estado.</string>
+    <string name="onboarding_open_listener">Abrir ajustes de acceso a notificaciones</string>
+    <string name="onboarding_allow_notifications">Permitir notificaciones</string>
+    <string name="onboarding_open_battery">Abrir lista de aplicaciones</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_access_title">Zugriff auf Bedienungshilfen erlauben?</string>
+    <string name="setup_access_body">Capslux nutzt Bedienungshilfen, um die Insel über anderen Apps darzustellen und die aktive App sowie Fenster- oder Berührungsereignisse zu erkennen, damit sich die Insel ausblenden oder einklappen lässt. Android gewährt dem Dienst die Möglichkeit, auf Fensterinhalte zuzugreifen. Du kannst den Zugriff in den Android-Einstellungen ablehnen oder widerrufen. Benachrichtigungsvorschauen benötigen einen separaten Benachrichtigungszugriff.</string>
+    <string name="setup_access_accept">Einverstanden, Einstellungen öffnen</string>
+    <string name="setup_access_decline">Jetzt nicht</string>
+    <string name="setup_restricted_title">Android verweigert die Aktivierung?</string>
+    <string name="setup_restricted_body">Wenn Android vor eingeschränkten Einstellungen warnt, folge diesen Schritten nur, wenn du der App und ihrer Installationsquelle vertraust. Lass den Zugriff andernfalls deaktiviert.</string>
+    <string name="setup_background_title">Zuverlässigkeit im Hintergrund (optional)</string>
+    <string name="setup_app_info">App-Info öffnen</string>
+    <string name="setup_open_manually">Öffne die Android-Einstellungen und suche manuell nach Capslux.</string>
+    <string name="setup_oem_xiaomi">MIUI / HyperOS: Suche in Apps oder Sicherheit nach Hintergrund-Autostart. Wenn die Insel unerwartet stoppt, erwäge Keine Einschränkungen in den Akkueinstellungen der App. Menünamen unterscheiden sich je nach Version.</string>
+    <string name="setup_oem_coloros">ColorOS / realme UI / OxygenOS: Wenn die Insel stoppt, suche in Apps oder Akkuverbrauch nach Autostart und Hintergrundaktivität zulassen. Menünamen unterscheiden sich je nach Version.</string>
+    <string name="setup_oem_vivo">Funtouch OS / OriginOS: Wenn die Insel stoppt, suche in iManager oder Apps nach Autostart und in den Akkueinstellungen nach dem Energieverbrauch im Hintergrund.</string>
+    <string name="setup_oem_samsung">One UI: Wenn die Insel stoppt, öffne App-Info → Akku und wähle, sofern verfügbar, Uneingeschränkt. Entferne Capslux unter Einstellungen → Akku (oder Akku und Gerätewartung) → Grenzen der Hintergrundnutzung aus den Apps im Standby und tiefen Standby. Füge die App bei Bedarf zu den Apps hinzu, die nie automatisch in Standby versetzt werden. Das kann den Akkuverbrauch erhöhen; Namen variieren je nach One-UI-Version.</string>
+    <string name="setup_oem_huawei">EMUI / MagicOS: Wenn die Insel stoppt, suche unter Akku oder Apps nach App-Start und erlaube, sofern verfügbar, Hintergrundaktivität und Autostart für Capslux.</string>
+    <string name="setup_oem_transsion">HiOS / XOS / itel: Wenn die Insel stoppt, prüfe App-Info → Akku und suche nach Autostart oder Hintergrundverwaltung.</string>
+    <string name="setup_oem_generic">Android: Wenn die Insel stoppt, prüfe App-Info → Akku und die Hintergrundnutzung. Manche Geräte haben zusätzliche Herstellereinstellungen. Ändere nur, was du benötigst.</string>
+    <string name="setup_restricted_samsung_title">Samsung · Eingeschränkte Einstellungen</string>
+    <string name="setup_restricted_step_open">1. Öffne die App-Info von Capslux.</string>
+    <string name="setup_restricted_step_samsung">2. Tippe oben rechts auf das Drei-Punkte-Menü (Weitere Optionen), wähle Eingeschränkte Einstellungen zulassen und bestätige bei Aufforderung mit deiner Displaysperre.</string>
+    <string name="setup_restricted_step_generic">2. Öffne das Menü Weitere Optionen (drei Punkte), wähle Eingeschränkte Einstellungen zulassen und bestätige bei Aufforderung. Das Menü kann je nach Gerät variieren.</string>
+    <string name="setup_restricted_step_return">3. Kehre zu Capslux zurück und öffne unten die fehlende Berechtigung. Aktiviere Capslux in den Android-Einstellungen und kehre zur Statusprüfung hierher zurück.</string>
+    <string name="setup_retry_accessibility">Bedienungshilfen öffnen</string>
+    <string name="setup_retry_listener">Benachrichtigungszugriff öffnen</string>
+    <string name="setup_restricted_missing">Menüpunkt fehlt? Versuche zuerst, die Berechtigung wie gewohnt zu öffnen. Wenn Android warnt, die Option aber weiterhin fehlt, nutze eine vertrauenswürdige Installationsquelle oder kontaktiere den Support. Lass Play Protect aktiviert.</string>
+</resources>

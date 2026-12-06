@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="behavior_screen_title">Behavior</string>
+    <string name="behavior_screen_subtitle">Taps and gestures</string>
+    <string name="behavior_reset_gestures">Reset gestures</string>
+    <string name="behavior_taps_section">Taps and gestures</string>
+    <string name="behavior_taps_hint">Choose what happens when you tap the collapsed capsule.</string>
+
+    <string name="behavior_gesture_tap">Tap</string>
+    <string name="behavior_gesture_double_tap">Double tap</string>
+    <string name="behavior_gesture_long_press">Long press</string>
+    <string name="behavior_gesture_swipe_left">Swipe left</string>
+    <string name="behavior_gesture_swipe_right">Swipe right</string>
+    <string name="behavior_gesture_swipe_down">Swipe down</string>
+
+    <string name="behavior_action_picker_title">Choose what the gesture does</string>
+    <string name="behavior_gesture_missing">Gesture not found</string>
+    <string name="behavior_back">Back</string>
+
+    <string name="behavior_rules_section">Rules</string>
+    <string name="behavior_rules_row_title">Rules</string>
+    <string name="behavior_rules_hint">Assign Rules to a gesture to choose an action automatically based on your conditions.</string>
+    <string name="behavior_rules_empty">No rules</string>
+    <string name="behavior_rules_subtitle">%1$d rule(s) · %2$d enabled</string>
+
+    <string name="behavior_widget_section">Widget</string>
+    <string name="behavior_widget_section_hint">Choose a widget for the expanded card.</string>
+    <string name="behavior_widget_title">Widget in capsule</string>
+    <string name="behavior_widget_selected">Widget selected</string>
+    <string name="behavior_widget_not_selected">No widget selected</string>
+
+    <string name="behavior_widget_screen_subtitle">SHOW THE WIDGET ON THE CARD</string>
+    <string name="behavior_widget_screen_hint">Assign Widgets to a gesture. The selected widget appears in the card after you confirm the system permission.</string>
+    <string name="behavior_widget_current">Current widget</string>
+    <string name="behavior_widget_remove">Remove</string>
+    <string name="behavior_widget_providers_empty">The system provided no widgets</string>
+    <string name="behavior_widget_providers_hint">Installed widgets: tap a row to open the system binding dialog.</string>
+    <string name="behavior_widget_none">Not selected</string>
+    <string name="behavior_widget_unavailable">Widget unavailable</string>
+    <string name="behavior_assign_selected">Assign action to selected gesture</string>
+    <string name="behavior_feedback_section">Feedback</string>
+    <string name="behavior_haptic">Haptic feedback</string>
+    <string name="behavior_haptic_hint">Short vibration when an action runs</string>
+    <string name="behavior_require_unlock">Require unlock</string>
+    <string name="behavior_require_unlock_hint">Do not execute gestures while the screen is locked</string>
+    <string name="behavior_flow_subtitle">A simpler way to control the capsule</string>
+    <string name="behavior_flow_tap">Tap</string>
+    <string name="behavior_flow_left">Swipe left</string>
+    <string name="behavior_flow_right">Swipe right</string>
+    <string name="behavior_flow_tutorial">Capsule, Halo and camera share gesture assignments. Choose a state to preview. Hold always opens notification history.</string>
+    <string name="behavior_flow_custom">Custom gestures</string>
+    <string name="behavior_flow_music">Music gestures</string>
+    <string name="behavior_flow_music_hint">When Halo is disabled and music is playing in the capsule, swipes change tracks. Otherwise your selected actions apply.</string>
+    <string name="behavior_flow_fallback">Outside music (or when music gestures are off)</string>
+    <string name="behavior_flow_dock_hint">Choose shortcuts for Quick Dock. Assign Quick Dock to any customizable gesture.</string>
+    <string name="behavior_flow_selected">Selected</string>
+    <string name="behavior_gesture_triple_tap">Triple tap</string>
+    <string name="behavior_camera_touch">Camera touch</string>
+    <string name="behavior_camera_touch_hint">Use gestures near the camera even when the capsule is hidden.</string>
+    <string name="behavior_history_fixed">Notification history</string>
+    <string name="behavior_halo_swipes">Halo is enabled. Swipes use your selected actions; tap the ring for media controls.</string>
+    <string name="behavior_scene_capsule">Capsule</string>
+    <string name="behavior_scene_camera">Camera</string>
+    <string name="behavior_guide_state">1 · Choose camera state</string>
+    <string name="behavior_guide_gesture">2 · Choose a gesture</string>
+    <string name="behavior_dock_capacity">%1$d of %2$d shortcuts</string>
+    <string name="behavior_dock_add">Add shortcut</string>
+    <string name="behavior_short_tap">Tap</string>
+    <string name="behavior_short_double">2 taps</string>
+    <string name="behavior_short_triple">3 taps</string>
+    <string name="behavior_short_hold">Hold</string>
+    <string name="behavior_short_left">Left</string>
+    <string name="behavior_short_right">Right</string>
+    <string name="behavior_app_search">Find an app</string>
+    <string name="behavior_apps_loading">Loading apps…</string>
+    <string name="behavior_apps_empty">No matching apps</string>
+    <string name="behavior_app_window_title">Choose an app</string>
+</resources>

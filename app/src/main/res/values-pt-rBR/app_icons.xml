@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_icon_title">Ícone do app</string>
+    <string name="app_icon_subtitle">Escolha o ícone exibido na tela inicial</string>
+    <string name="app_icon_current">Ícone atual</string>
+    <string name="app_icon_default">Padrão</string>
+    <string name="app_icon_gallery">Ícones disponíveis</string>
+    <string name="app_icon_selected">✓ Selecionado</string>
+    <string name="app_icon_choose">Escolher</string>
+    <string name="app_icon_error">Não foi possível alterar o ícone. Tente novamente.</string>
+    <string name="app_icon_launcher_hint">O inicializador pode demorar a atualizar o ícone. Se necessário, adicione-o novamente à tela inicial. As configurações do tema e da cápsula não mudam.</string>
+</resources>

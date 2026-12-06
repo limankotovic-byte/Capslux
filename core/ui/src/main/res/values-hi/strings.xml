@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_action_open">खोलें</string>
+    <string name="core_back">वापस</string>
+    <string name="core_reset">रीसेट करें</string>
+    <string name="core_support_project">प्रोजेक्ट का समर्थन</string>
+    <string name="core_action_decrease">कम करें</string>
+    <string name="core_action_increase">बढ़ाएँ</string>
+    <string name="core_center_button">बीच में</string>
+    <string name="core_center_island">कैप्सूल को बीच में रखें</string>
+    <string name="core_shift_up">कैप्सूल ऊपर ले जाएँ</string>
+    <string name="core_shift_left">कैप्सूल बाईं ओर ले जाएँ</string>
+    <string name="core_shift_right">कैप्सूल दाईं ओर ले जाएँ</string>
+    <string name="core_shift_down">कैप्सूल नीचे ले जाएँ</string>
+    <string name="core_percent_value">%1$d %%</string>
+    <string name="core_sample_charging_title">चार्जिंग शुरू हुई</string>
+    <string name="core_sample_battery_value">बैटरी %1$s</string>
+    <string name="core_sample_volume_title">वॉल्यूम</string>
+    <string name="core_section_background">बैकग्राउंड</string>
+    <string name="core_bg_opacity">बैकग्राउंड की अपारदर्शिता</string>
+    <string name="core_corner_radius">कोनों का गोलापन</string>
+    <string name="core_shadow_intensity">छाया की तीव्रता</string>
+    <string name="core_section_outline">बॉर्डर</string>
+    <string name="core_outline_width">बॉर्डर की चौड़ाई</string>
+    <string name="core_outline_opacity">बॉर्डर की अपारदर्शिता</string>
+    <string name="core_icon_variant_description">आइकॉन का रूप %1$d</string>
+    <string name="core_add_icon">आइकॉन जोड़ें</string>
+    <string name="core_fix">ठीक करें</string>
+    <string name="core_selected">चुना गया</string>
+    <string name="core_shortcut_title">शॉर्टकट: %1$s</string>
+    <string name="core_shortcut_which_app">शॉर्टकट के लिए ऐप चुनें</string>
+    <string name="core_open_which_app">खोलने के लिए ऐप चुनें</string>
+    <string name="core_no_apps_with_shortcuts">होम स्क्रीन शॉर्टकट वाले ऐप्स नहीं मिले।</string>
+    <string name="core_no_shortcuts">इस ऐप में शॉर्टकट नहीं हैं। दूसरा ऐप चुनें या सामान्य खोलने का ऐक्शन इस्तेमाल करें।</string>
+    <string name="core_search_apps">ऐप्स खोजें…</string>
+    <string name="core_search_actions">ऐक्शन खोजें…</string>
+    <string name="core_search_nothing_found">कुछ नहीं मिला। कोई दूसरा शब्द आज़माएँ।</string>
+    <string name="core_search_nothing_found_category">कुछ नहीं मिला। दूसरा शब्द या कैटेगरी आज़माएँ।</string>
+    <string name="core_category_island">कैप्सूल</string>
+    <string name="core_category_media">मीडिया</string>
+    <string name="core_category_apps">ऐप्स</string>
+    <string name="core_back_to_actions">ऐक्शन पर वापस जाएँ</string>
+    <string name="core_a11y_preview_collapsed">कैप्सूल प्रीव्यू: सिमटा हुआ</string>
+    <string name="core_a11y_preview_expanded">कैप्सूल प्रीव्यू: फैला हुआ</string>
+    <string name="core_a11y_accent">ऐक्सेंट रंग %2$d में से %1$d</string>
+    <string name="core_a11y_expanded">फैला हुआ</string>
+    <string name="core_a11y_collapsed">सिमटा हुआ</string>
+    <string name="core_category_shortcuts">शॉर्टकट</string>
+    <string name="core_category_navigation">नेविगेशन</string>
+    <string name="core_category_system">सिस्टम</string>
+    <string name="core_category_controls">कंट्रोल</string>
+    <plurals name="core_unexpected_close_count">
+        <item quantity="one">पिछले 24 घंटों में अचानक %1$d बार बंद हुआ</item>
+        <item quantity="other">पिछले 24 घंटों में अचानक %1$d बार बंद हुआ</item>
+    </plurals>
+</resources>

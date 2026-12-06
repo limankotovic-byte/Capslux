@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_permission_group_core">Essencial</string>
+    <string name="settings_permission_group_core_hint">Necessário apenas para exibir a ilha sobre outros aplicativos.</string>
+    <string name="settings_permission_group_recommended">Recomendado</string>
+    <string name="settings_permission_group_recommended_hint">Para música, notificações em tempo real e funcionamento confiável em segundo plano. Você pode ignorar essas permissões.</string>
+    <string name="settings_permission_group_optional">Recursos opcionais</string>
+    <string name="settings_permission_group_optional_hint">Ative apenas os recursos desejados. A ilha continua funcionando sem essas permissões.</string>
+    <string name="settings_permission_recommended_status">Recomendado · não concedido</string>
+    <string name="settings_permission_optional_status">Opcional · não concedido</string>
+</resources>

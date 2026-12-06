@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="notification_listener_label">Capslux медіа</string>
+    <string name="telegram_notification_title">Telegram</string>
+    <string name="telegram_notification_private">Нове повідомлення</string>
+    <string name="ongoing_countdown_title">Зворотний відлік</string>
+    <string name="ongoing_stopwatch_title">Секундомір</string>
+</resources>

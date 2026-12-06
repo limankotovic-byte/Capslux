@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="halo_scene_when">Когда показывать Halo</string>
+    <string name="halo_scene_idle">Тихое свечение в ожидании</string>
+    <string name="halo_scene_idle_hint">Неподвижное кольцо, когда нет подходящих событий. Без имитации прогресса и постоянной анимации.</string>
+    <string name="halo_scene_priority">Какое событие важнее?</string>
+    <string name="halo_scene_transfer">Сначала загрузки</string>
+    <string name="halo_scene_music">Сначала музыка</string>
+    <string name="halo_scene_reminder">Сначала импульсы сообщений</string>
+    <string name="halo_scene_transfer_hint">Загрузки и передачи удерживают кольцо. Без них действуют обычные правила музыки, зарядки и напоминаний.</string>
+    <string name="halo_scene_music_hint">Играющая музыка может занять кольцо после передачи прогресса из капсулы. На паузе она снова уступает место.</string>
+    <string name="halo_scene_reminder_hint">Непрочитанное сообщение занимает кольцо на время короткого импульса, затем возвращается текущая загрузка.</string>
+    <string name="halo_scene_event_advanced">Расширенные эффекты событий</string>
+    <string name="halo_scene_orbit_preview">Предпросмотр перехода Orbit</string>
+    <string name="halo_scene_advanced_colors">Расширенные палитры и градиенты</string>
+    <string name="halo_scene_transition">Переход от камеры</string>
+    <string name="halo_scene_orbit">Orbit</string>
+    <string name="halo_scene_liquid">Liquid Morph</string>
+    <string name="halo_scene_legacy">Классическое слияние</string>
+    <string name="halo_scene_liquid_hint">Активное кольцо вытягивается в контур капсулы и возвращается к камере при закрытии.</string>
+    <string name="halo_scene_legacy_hint">Прежние настройки слияния и затухания.</string>
+    <string name="halo_scene_transition_preview">Живой предпросмотр перехода</string>
+    <string name="halo_scene_gallery_hint">Нажмите на кольцо, чтобы увидеть его движение.</string>
+    <string name="halo_scene_fit_camera">По контуру камеры</string>
+    <string name="halo_scene_fit_camera_hint">Использовать калибровку капсулы без зазора. Отключите для ручного радиуса и отступа. Толщина и свечение настраиваются отдельно.</string>
+    <string name="halo_scene_ripple">Ripple · волна</string>
+    <string name="halo_scene_particles">Particles · частицы</string>
+    <string name="halo_scene_ripple_hint">Мягкие волны сопровождают переход капсулы и возвращаются к объективу.</string>
+    <string name="halo_scene_particles_hint">Частицы света собираются к капсуле и возвращаются вместе с ней.</string>
+</resources>

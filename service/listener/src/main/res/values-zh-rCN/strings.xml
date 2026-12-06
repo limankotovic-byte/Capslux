@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="notification_listener_label">Capslux 媒体</string>
+    <string name="telegram_notification_title">Telegram</string>
+    <string name="telegram_notification_private">新消息</string>
+    <string name="ongoing_countdown_title">倒计时</string>
+    <string name="ongoing_stopwatch_title">秒表</string>
+</resources>

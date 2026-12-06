@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="behavior_screen_title">Davranış</string>
+    <string name="behavior_screen_subtitle">Dokunuşlar ve hareketler</string>
+    <string name="behavior_reset_gestures">Hareketleri sıfırla</string>
+    <string name="behavior_taps_section">Dokunuşlar ve hareketler</string>
+    <string name="behavior_taps_hint">Daraltılmış kapsüle dokunduğunda ne olacağını seç.</string>
+    <string name="behavior_gesture_tap">Dokunma</string>
+    <string name="behavior_gesture_double_tap">Çift dokunma</string>
+    <string name="behavior_gesture_long_press">Uzun basma</string>
+    <string name="behavior_gesture_swipe_left">Sola kaydır</string>
+    <string name="behavior_gesture_swipe_right">Sağa kaydır</string>
+    <string name="behavior_gesture_swipe_down">Aşağı kaydır</string>
+    <string name="behavior_action_picker_title">Hareketin eylemini seç</string>
+    <string name="behavior_gesture_missing">Hareket bulunamadı</string>
+    <string name="behavior_back">Geri</string>
+    <string name="behavior_rules_section">Kurallar</string>
+    <string name="behavior_rules_row_title">Kurallar</string>
+    <string name="behavior_rules_hint">Koşullarına göre otomatik eylem seçmek için bir harekete Kurallar eylemini ata.</string>
+    <string name="behavior_rules_empty">Kural yok</string>
+    <string name="behavior_rules_subtitle">%1$d kural · %2$d etkin</string>
+    <string name="behavior_widget_section">Widget</string>
+    <string name="behavior_widget_section_hint">Genişletilmiş kart için bir widget seç.</string>
+    <string name="behavior_widget_title">Kapsülde widget</string>
+    <string name="behavior_widget_selected">Widget seçildi</string>
+    <string name="behavior_widget_not_selected">Widget seçilmedi</string>
+    <string name="behavior_widget_screen_subtitle">WIDGET’I KARTTA GÖSTER</string>
+    <string name="behavior_widget_screen_hint">Bir harekete Widget eylemini ata. Sistem iznini onayladıktan sonra seçilen widget kartta görünür.</string>
+    <string name="behavior_widget_current">Geçerli widget</string>
+    <string name="behavior_widget_remove">Kaldır</string>
+    <string name="behavior_widget_providers_empty">Sistem widget sağlamadı</string>
+    <string name="behavior_widget_providers_hint">Yüklü widget’lar: sistem bağlama penceresini açmak için bir öğeye dokun.</string>
+    <string name="behavior_widget_none">Seçilmedi</string>
+    <string name="behavior_widget_unavailable">Widget kullanılamıyor</string>
+    <string name="behavior_assign_selected">Seçili harekete eylem ata</string>
+    <string name="behavior_feedback_section">Geri bildirim</string>
+    <string name="behavior_haptic">Dokunsal geri bildirim</string>
+    <string name="behavior_haptic_hint">Eylem çalıştığında kısa titreşim</string>
+    <string name="behavior_require_unlock">Kilit açılması gerekli</string>
+    <string name="behavior_require_unlock_hint">Ekran kilitliyken hareketleri çalıştırma</string>
+</resources>

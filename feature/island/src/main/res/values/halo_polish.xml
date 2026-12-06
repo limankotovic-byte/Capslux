@@ -1,0 +1,17 @@
+<resources>
+    <string name="halo_polish_presets">Palettes</string>
+    <string name="halo_polish_downloads">Downloads and transfers</string>
+    <string name="halo_polish_legacy_transition">Classic transition settings</string>
+    <string name="halo_polish_behavior">Behavior</string>
+    <string name="halo_polish_behavior_hint">Priorities, visibility, applications and resource use</string>
+    <string name="halo_polish_calls">Calls</string>
+    <string name="halo_polish_result">Completion and errors</string>
+    <string name="halo_polish_notice_effect">Notification effect</string>
+    <string name="halo_polish_download_effect">Download effect</string>
+    <string name="halo_polish_transfer_effect">Transfer effect</string>
+    <string name="halo_polish_call_effect">Call effect</string>
+    <string name="halo_polish_charge_effect">Charging effect</string>
+    <string name="halo_polish_error_effect">Error effect</string>
+    <string name="halo_polish_completion_effect">Completion effect</string>
+    <string name="halo_polish_music_effect">Music effect</string>
+</resources>

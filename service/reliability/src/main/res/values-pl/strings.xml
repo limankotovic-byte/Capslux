@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reliability_channel_name">Stan kapsuły</string>
+    <string name="reliability_channel_description">Powiadomienia o stanie kapsuły i przywracaniu usługi</string>
+    <string name="reliability_service_title">Kapsuła działa</string>
+    <string name="reliability_service_connected">Usługa ułatwień dostępu połączona</string>
+    <string name="reliability_service_disconnected">Usługa ułatwień dostępu wyłączona. Otwórz Kapslux</string>
+    <string name="reliability_alert_title">Kapsuła zatrzymała się</string>
+    <string name="reliability_alert_text">Otwórz Kapslux, aby przywrócić kapsułę na ekranie</string>
+    <string name="reliability_fix_enable_island">Włącz kapsułę na ekranie głównym</string>
+    <string name="reliability_fix_enable_accessibility">Włącz usługę ułatwień dostępu w ustawieniach Androida</string>
+    <string name="reliability_fix_queued">Sprawdzanie w kolejce</string>
+    <string name="reliability_fix_not_scheduled">Nie udało się zaplanować sprawdzania</string>
+    <string name="reliability_exit_unknown">Nieznany powód</string>
+    <string name="reliability_exit_exit_self">Aplikacja zakończyła działanie samodzielnie</string>
+    <string name="reliability_exit_signaled">Zatrzymano sygnałem systemowym</string>
+    <string name="reliability_exit_low_memory">Brak pamięci</string>
+    <string name="reliability_exit_crash">Awaria aplikacji</string>
+    <string name="reliability_exit_crash_native">Awaria kodu natywnego</string>
+    <string name="reliability_exit_anr">Aplikacja nie odpowiadała</string>
+    <string name="reliability_exit_initialization_failure">Błąd uruchamiania</string>
+    <string name="reliability_exit_permission_change">Zmieniono uprawnienia</string>
+    <string name="reliability_exit_excessive_resource_usage">Nadmierne zużycie zasobów</string>
+    <string name="reliability_exit_user_requested">Zamknięto przez użytkownika</string>
+    <string name="reliability_exit_user_stopped">Zatrzymano przez użytkownika</string>
+    <string name="reliability_exit_dependency_died">Zależna usługa zatrzymana</string>
+    <string name="reliability_exit_other">Inny powód</string>
+    <string name="reliability_exit_freezer">Zamrożono przez system</string>
+    <string name="reliability_exit_package_state_change">Zmieniono stan pakietu</string>
+    <string name="reliability_exit_package_updated">Zaktualizowano aplikację</string>
+    <string name="reliability_exit_unknown_code">Powód zakończenia %1$d</string>
+</resources>

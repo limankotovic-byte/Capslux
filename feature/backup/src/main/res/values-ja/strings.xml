@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_title">バックアップ</string>
+    <string name="backup_subtitle">SAF 経由の JSON</string>
+    <string name="backup_file_section">設定ファイル</string>
+    <string name="backup_file_hint">エクスポートすると、すべての設定が kapsula-settings.json に保存されます。完全バックアップは全設定を、部分バックアップはファイルに記載された項目のみを上書きします。</string>
+    <string name="backup_export">ファイルにエクスポート</string>
+    <string name="backup_import">ファイルからインポート</string>
+    <string name="backup_privacy_hint">ファイルは手動で移動します。設定がクラウドやサーバーに送信されることはありません。</string>
+    <string name="backup_current_section">現在の設定</string>
+    <string name="backup_alerts_row">有効な通知</string>
+    <string name="backup_theme_row">テーマ</string>
+    <string name="backup_hidden_apps_row">除外したアプリ</string>
+    <string name="backup_gestures_row">割り当てたジェスチャー</string>
+    <string name="backup_alerts_count">%2$d 件中 %1$d 件</string>
+    <string name="backup_theme_value">%1$s · %2$s</string>
+    <string name="backup_mode_light">ライト</string>
+    <string name="backup_mode_dark">ダーク</string>
+    <string name="backup_mode_system">システム設定</string>
+    <string name="backup_exported">設定を保存しました</string>
+    <string name="backup_imported">設定を復元しました</string>
+    <string name="backup_failed_message">失敗しました：%1$s</string>
+    <string name="backup_missing_file">選択したファイルにアクセスできません</string>
+    <string name="backup_unreadable_file">選択したファイルを読み込めませんでした</string>
+</resources>

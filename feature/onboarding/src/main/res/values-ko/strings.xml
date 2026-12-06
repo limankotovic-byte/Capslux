@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_welcome_title">화면 위의 Capslux</string>
+    <string name="onboarding_welcome_description">Capslux는 카메라 근처의 캡슐에 충전, 네트워크, 볼륨, 미디어 정보를 표시합니다. 모든 권한은 건너뛸 수 있습니다.</string>
+    <string name="onboarding_accessibility_title">접근성 서비스</string>
+    <string name="onboarding_accessibility_description">다른 앱 위에 캡슐을 표시하려면 접근성 서비스를 활성화하세요.</string>
+    <string name="onboarding_listener_title">알림 접근 권한</string>
+    <string name="onboarding_listener_description">음악, 이벤트, 알림 미리 보기에 필요합니다. 알림 내용은 기기에만 보관됩니다.</string>
+    <string name="onboarding_notifications_title">Android 알림</string>
+    <string name="onboarding_notifications_description">이 권한이 없어도 서비스는 실행되지만 알림 창에 서비스 알림이 표시되지 않습니다.</string>
+    <string name="onboarding_battery_title">배터리 최적화</string>
+    <string name="onboarding_battery_description">휴대전화는 배터리를 절약하기 위해 백그라운드 서비스를 중지할 수 있습니다. Capslux를 최적화 대상에서 제외하면 캡슐을 안정적으로 실행하는 데 도움이 됩니다.</string>
+    <string name="onboarding_done_title">준비 완료</string>
+    <string name="onboarding_done_description">추가 권한이 필요한 알림을 활성화하면 Capslux가 해당 권한을 요청합니다.</string>
+    <string name="onboarding_progress">%2$d단계 중 %1$d단계</string>
+    <string name="onboarding_permissions_optional">권한은 하나씩 요청합니다. 건너뛴 권한은 나중에 설정할 수 있습니다.</string>
+    <string name="onboarding_permissions_location">설정 → 권한에서 언제든지 권한을 확인하고 변경할 수 있습니다.</string>
+    <string name="onboarding_start">시작하기</string>
+    <string name="onboarding_granted">허용됨</string>
+    <string name="onboarding_required">권한 필요</string>
+    <string name="onboarding_refresh">상태 새로고침</string>
+    <string name="onboarding_skip">건너뛰기</string>
+    <string name="onboarding_next">다음</string>
+    <string name="onboarding_finish">완료</string>
+    <string name="onboarding_open_accessibility">접근성 설정 열기</string>
+    <string name="onboarding_accessibility_hint">서비스를 활성화한 뒤 이 화면으로 돌아와 상태를 새로고침하세요.</string>
+    <string name="onboarding_open_listener">알림 접근 설정 열기</string>
+    <string name="onboarding_allow_notifications">알림 허용</string>
+    <string name="onboarding_open_battery">앱 목록 열기</string>
+</resources>

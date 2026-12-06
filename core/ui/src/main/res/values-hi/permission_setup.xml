@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_access_title">सुलभता ऐक्सेस की अनुमति दें?</string>
+    <string name="setup_access_body">Capslux दूसरे ऐप्स के ऊपर आइलैंड दिखाने और सक्रिय ऐप, विंडो या टच इवेंट पहचानने के लिए सुलभता सेवा का उपयोग करता है, ताकि आइलैंड को छिपाया या समेटा जा सके। Android इस सेवा को विंडो की सामग्री ऐक्सेस करने की क्षमता देता है। आप Android सेटिंग्स में ऐक्सेस अस्वीकार या वापस ले सकते हैं। नोटिफ़िकेशन प्रीव्यू के लिए अलग नोटिफ़िकेशन ऐक्सेस चाहिए।</string>
+    <string name="setup_access_accept">सहमत हूँ, सेटिंग्स खोलें</string>
+    <string name="setup_access_decline">अभी नहीं</string>
+    <string name="setup_restricted_title">Android ऐक्सेस चालू नहीं करने दे रहा?</string>
+    <string name="setup_restricted_body">अगर Android प्रतिबंधित सेटिंग्स की चेतावनी दिखाए, तो ये कदम तभी अपनाएँ जब आपको ऐप और इसके इंस्टॉलेशन स्रोत पर भरोसा हो। वरना ऐक्सेस बंद रखें।</string>
+    <string name="setup_background_title">बैकग्राउंड में स्थिर संचालन (वैकल्पिक)</string>
+    <string name="setup_app_info">ऐप की जानकारी खोलें</string>
+    <string name="setup_open_manually">Android सेटिंग्स खोलकर Capslux को खुद खोजें।</string>
+    <string name="setup_oem_xiaomi">MIUI / HyperOS: ऐप्स या सुरक्षा में बैकग्राउंड ऑटोस्टार्ट खोजें। अगर आइलैंड अचानक रुक जाए, तो ऐप की बैटरी सेटिंग्स में कोई प्रतिबंध नहीं विकल्प पर विचार करें। मेन्यू के नाम वर्शन के अनुसार बदलते हैं।</string>
+    <string name="setup_oem_coloros">ColorOS / realme UI / OxygenOS: आइलैंड रुकने पर ऐप्स या बैटरी उपयोग में ऑटो लॉन्च और बैकग्राउंड गतिविधि की अनुमति खोजें। मेन्यू के नाम वर्शन के अनुसार बदलते हैं।</string>
+    <string name="setup_oem_vivo">Funtouch OS / OriginOS: आइलैंड रुकने पर iManager या ऐप्स में ऑटोस्टार्ट और बैटरी सेटिंग्स में बैकग्राउंड बिजली खपत खोजें।</string>
+    <string name="setup_oem_samsung">One UI: आइलैंड रुकने पर ऐप की जानकारी → बैटरी खोलें और उपलब्ध हो तो अप्रतिबंधित चुनें। सेटिंग्स → बैटरी (या बैटरी और डिवाइस केयर) → बैकग्राउंड उपयोग सीमाएँ में Capslux को स्लीपिंग और डीप स्लीपिंग ऐप्स से हटाएँ। ज़रूरत होने पर कभी अपने आप स्लीप न होने वाले ऐप्स में जोड़ें। इससे बैटरी खपत बढ़ सकती है; नाम One UI वर्शन पर निर्भर करते हैं।</string>
+    <string name="setup_oem_huawei">EMUI / MagicOS: आइलैंड रुकने पर बैटरी या ऐप्स में ऐप लॉन्च खोजें और उपलब्ध होने पर Capslux की बैकग्राउंड गतिविधि और ऑटो लॉन्च की अनुमति दें।</string>
+    <string name="setup_oem_transsion">HiOS / XOS / itel: आइलैंड रुकने पर ऐप की जानकारी → बैटरी जाँचें और ऑटोस्टार्ट या बैकग्राउंड प्रबंधन खोजें।</string>
+    <string name="setup_oem_generic">Android: आइलैंड रुकने पर ऐप की जानकारी → बैटरी और बैकग्राउंड उपयोग जाँचें। कुछ डिवाइस में निर्माता की अतिरिक्त सेटिंग्स होती हैं। केवल ज़रूरी सेटिंग्स बदलें।</string>
+    <string name="setup_restricted_samsung_title">Samsung · प्रतिबंधित सेटिंग्स</string>
+    <string name="setup_restricted_step_open">1. Capslux ऐप की जानकारी वाला पेज खोलें।</string>
+    <string name="setup_restricted_step_samsung">2. ऊपर दाईं ओर तीन बिंदु वाला मेन्यू (अन्य विकल्प) खोलें, प्रतिबंधित सेटिंग्स की अनुमति दें चुनें और माँगे जाने पर स्क्रीन लॉक से पुष्टि करें।</string>
+    <string name="setup_restricted_step_generic">2. अन्य मेन्यू (तीन बिंदु) खोलें, प्रतिबंधित सेटिंग्स की अनुमति दें चुनें और माँगे जाने पर पुष्टि करें। मेन्यू डिवाइस के अनुसार बदल सकता है।</string>
+    <string name="setup_restricted_step_return">3. Capslux पर वापस आएँ और नीचे बाकी अनुमति खोलें। Android सेटिंग्स में Capslux चालू करें और स्थिति जाँचने के लिए यहाँ लौटें।</string>
+    <string name="setup_retry_accessibility">सुलभता सेटिंग्स खोलें</string>
+    <string name="setup_retry_listener">नोटिफ़िकेशन ऐक्सेस खोलें</string>
+    <string name="setup_restricted_missing">मेन्यू विकल्प नहीं है? पहले सामान्य तरीके से अनुमति खोलने की कोशिश करें। अगर Android चेतावनी दिखाता है लेकिन विकल्प अब भी नहीं है, तो भरोसेमंद इंस्टॉलेशन स्रोत इस्तेमाल करें या सहायता से संपर्क करें। Play Protect चालू रखें।</string>
+</resources>

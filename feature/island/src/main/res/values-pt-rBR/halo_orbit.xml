@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="halo_orbit_handoff">Orbit · transição coordenada</string>
+    <string name="halo_orbit_handoff_hint">O anel se retrai ao redor da câmera quando a cápsula aparece e é redesenhado quando ela fecha. Desative para usar as transições de fusão anteriores.</string>
+</resources>

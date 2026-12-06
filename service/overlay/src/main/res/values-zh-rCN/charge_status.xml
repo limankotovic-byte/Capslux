@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="overlay_charge_fast">快速充电（估算）</string>
+    <string name="overlay_charge_slow">慢速充电（估算）</string>
+    <string name="overlay_charge_normal">充电中</string>
+    <string name="overlay_charge_full">已充满</string>
+    <string name="overlay_charge_paused">充电已暂停</string>
+</resources>

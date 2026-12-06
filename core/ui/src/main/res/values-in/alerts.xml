@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alerts_group_enabled_count">Aktif: %1$d dari %2$d</string>
+    <string name="alerts_duration_seconds">%1$d dtk</string>
+    <string name="alerts_disabled">Nonaktif</string>
+    <string name="alerts_permission_needed">Perlu izin</string>
+    <string name="alerts_open_settings">Buka setelan peringatan</string>
+    <string name="alerts_expand_group">Perluas grup</string>
+    <string name="alerts_collapse_group">Ciutkan grup</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="island_position_waterdrop">Encoche goutte d’eau (centrée)</string>
+    <string name="island_position_waterdrop_hint">Fixée au centre, au ras du bord de l’écran. L’île s’ouvre symétriquement et Halo adopte un contour en V.</string>
+    <string name="halo_waterdrop_auto">Le contour en V est sélectionné automatiquement pour l’encoche goutte d’eau. Les transitions circulaires sont conservées pour la caméra poinçonnée.</string>
+</resources>

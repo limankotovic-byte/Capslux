@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">홈</string>
+    <string name="nav_island">캡슐</string>
+    <string name="nav_behavior">동작</string>
+    <string name="nav_settings">설정</string>
+    <string name="nav_support">프로젝트 후원</string>
+    <string name="nav_support_short">후원</string>
+    <string name="nav_back">뒤로</string>
+    <string name="unknown_screen">화면을 찾을 수 없습니다: %1$s</string>
+</resources>

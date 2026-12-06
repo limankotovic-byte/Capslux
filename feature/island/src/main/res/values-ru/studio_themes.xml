@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="studio_bordeaux_porcelain_hint">Вишнёвый фарфор и медь</string>
+    <string name="studio_polar_reef_hint">Ледяной риф и мятные течения</string>
+    <string name="studio_prism_overdrive_hint">Четырёхцветное спектральное стекло</string>
+    <string name="studio_matcha_atelier_hint">Матовая керамика и чайная зелень</string>
+    <string name="studio_scarlet_alloy_hint">Шлифованный металл и алые элементы</string>
+    <string name="studio_opal_aura_hint">Перламутровые отражения в стекле</string>
+    <string name="studio_amber_terminal_hint">Янтарные приборы и техническая сетка</string>
+    <string name="studio_paper_circuit_hint">Бумага, чёрная тушь и строгая типографика</string>
+    <string name="studio_kintsugi_hint">Лакированная керамика с золотыми прожилками</string>
+    <string name="studio_mochi_clay_hint">Мягкий объёмный пастельный пластилин</string>
+    <string name="studio_pop_fiction_hint">Комиксовые панели и растровые точки</string>
+    <string name="studio_thermal_flux_hint">Тепловые поля и текучие контуры</string>
+    <string name="studio_copper_relic_hint">Патинированная медь и механические ободки</string>
+    <string name="studio_holographic_chrome_hint">Зеркальный хром и спектральные грани</string>
+    <string name="studio_cathedral_glass_hint">Цветной витраж с металлическими швами</string>
+    <string name="studio_bioluminescence_hint">Живой свет и органические нити</string>
+    <string name="studio_lava_lounge_hint">Тёплые жидкие формы и ретро-цвета</string>
+    <string name="studio_midnight_bloom_hint">Бархатные ночные лепестки и тонкие листья</string>
+    <string name="studio_collections_title">Коллекции</string>
+    <string name="studio_collection_standard">Стандартные</string>
+    <string name="studio_collection_premium">Премиальные</string>
+    <string name="studio_collection_art_house">Art House</string>
+    <string name="studio_collection_unusual">Необычные</string>
+    <string name="studio_collection_standard_subtitle">На каждый день</string>
+    <string name="studio_collection_premium_subtitle">Материалы и свет</string>
+    <string name="studio_collection_art_house_subtitle">Авторский дизайн</string>
+    <string name="studio_collection_unusual_subtitle">Нестандартные цвета</string>
+    <string name="studio_collection_count">Тем: %1$d</string>
+    <string name="studio_sakura_reverie_hint">Цветущая сакура, звёзды и объёмное жемчужное стекло</string>
+    <string name="studio_collection_thematic">Тематические</string>
+    <string name="studio_collection_thematic_subtitle">Собственные вселенные</string>
+    <string name="studio_scene_motion">Живое оформление</string>
+    <string name="studio_scene_static">Статика</string>
+    <string name="studio_scene_eco">Эко</string>
+    <string name="studio_scene_full">Макс</string>
+    <string name="studio_midnight_snowfall_hint">Золотая луна, праздничные огоньки и снег, который копится и осыпается от касания</string>
+    <string name="studio_rain_veil_hint">Дождливый город, мокрое стекло, стекающие капли и водяные бегунки</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_title">Sicherung</string>
+    <string name="backup_subtitle">JSON ÜBER SAF</string>
+    <string name="backup_file_section">Einstellungsdatei</string>
+    <string name="backup_file_hint">Beim Export werden alle Einstellungen in kapsula-settings.json gespeichert. Eine vollständige Sicherung ersetzt alle Einstellungen, eine Teilsicherung nur die in der Datei aufgeführten Bereiche.</string>
+    <string name="backup_export">In Datei exportieren</string>
+    <string name="backup_import">Aus Datei importieren</string>
+    <string name="backup_privacy_hint">Du überträgst die Datei selbst. Einstellungen werden weder in die Cloud noch an einen Server gesendet.</string>
+    <string name="backup_current_section">Aktuelle Einstellungen</string>
+    <string name="backup_alerts_row">Aktive Hinweise</string>
+    <string name="backup_theme_row">Design</string>
+    <string name="backup_hidden_apps_row">Ausgeschlossene Apps</string>
+    <string name="backup_gestures_row">Zugewiesene Gesten</string>
+    <string name="backup_alerts_count">%1$d von %2$d</string>
+    <string name="backup_theme_value">%1$s · %2$s</string>
+    <string name="backup_mode_light">hell</string>
+    <string name="backup_mode_dark">dunkel</string>
+    <string name="backup_mode_system">System</string>
+    <string name="backup_exported">Einstellungen gespeichert</string>
+    <string name="backup_imported">Einstellungen wiederhergestellt</string>
+    <string name="backup_failed_message">Fehler: %1$s</string>
+    <string name="backup_missing_file">kein Zugriff auf die ausgewählte Datei</string>
+    <string name="backup_unreadable_file">ausgewählte Datei konnte nicht gelesen werden</string>
+</resources>

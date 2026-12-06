@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="halo_polish_presets">Paletler</string>
+    <string name="halo_polish_downloads">İndirmeler ve aktarımlar</string>
+    <string name="halo_polish_legacy_transition">Klasik geçiş ayarları</string>
+    <string name="halo_polish_behavior">Davranış</string>
+    <string name="halo_polish_behavior_hint">Öncelikler, görünürlük, uygulamalar ve kaynak kullanımı</string>
+    <string name="halo_polish_calls">Aramalar</string>
+    <string name="halo_polish_result">Tamamlanma ve hatalar</string>
+    <string name="halo_polish_notice_effect">Bildirim efekti</string>
+    <string name="halo_polish_download_effect">İndirme efekti</string>
+    <string name="halo_polish_transfer_effect">Aktarım efekti</string>
+    <string name="halo_polish_call_effect">Arama efekti</string>
+    <string name="halo_polish_charge_effect">Şarj efekti</string>
+    <string name="halo_polish_error_effect">Hata efekti</string>
+    <string name="halo_polish_completion_effect">Tamamlanma efekti</string>
+    <string name="halo_polish_music_effect">Müzik efekti</string>
+</resources>

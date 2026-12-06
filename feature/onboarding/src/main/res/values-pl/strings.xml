@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_welcome_title">Capslux na Twoim ekranie</string>
+    <string name="onboarding_welcome_description">Capslux pokazuje ładowanie, sieć, głośność i multimedia w kapsule przy aparacie. Każde uprawnienie możesz pominąć.</string>
+    <string name="onboarding_accessibility_title">Usługa ułatwień dostępu</string>
+    <string name="onboarding_accessibility_description">Włącz usługę ułatwień dostępu, aby wyświetlać kapsułę nad innymi aplikacjami.</string>
+    <string name="onboarding_listener_title">Dostęp do powiadomień</string>
+    <string name="onboarding_listener_description">Potrzebny do muzyki, zdarzeń i podglądu powiadomień. Treść powiadomień pozostaje na Twoim urządzeniu.</string>
+    <string name="onboarding_notifications_title">Powiadomienia Androida</string>
+    <string name="onboarding_notifications_description">Bez tego uprawnienia usługa nadal działa, ale jej powiadomienie nie pojawia się w panelu powiadomień.</string>
+    <string name="onboarding_battery_title">Optymalizacja baterii</string>
+    <string name="onboarding_battery_description">Telefon może zatrzymywać usługi w tle, aby oszczędzać energię. Wyłączenie optymalizacji dla Capslux pomaga utrzymać kapsułę w działaniu.</string>
+    <string name="onboarding_done_title">Wszystko gotowe</string>
+    <string name="onboarding_done_description">Capslux poprosi o pozostałe uprawnienia, gdy włączysz alerty, które ich wymagają.</string>
+    <string name="onboarding_progress">Krok %1$d z %2$d</string>
+    <string name="onboarding_permissions_optional">Uprawnienia są wymagane pojedynczo. Każde możesz pominąć i wrócić do niego później.</string>
+    <string name="onboarding_permissions_location">Dostęp możesz w każdej chwili sprawdzić i zmienić w menu Ustawienia → Uprawnienia.</string>
+    <string name="onboarding_start">Rozpocznij</string>
+    <string name="onboarding_granted">Przyznano</string>
+    <string name="onboarding_required">Wymagane uprawnienie</string>
+    <string name="onboarding_refresh">Odśwież stan</string>
+    <string name="onboarding_skip">Pomiń</string>
+    <string name="onboarding_next">Dalej</string>
+    <string name="onboarding_finish">Zakończ</string>
+    <string name="onboarding_open_accessibility">Otwórz ustawienia ułatwień dostępu</string>
+    <string name="onboarding_accessibility_hint">Po włączeniu usługi wróć tutaj i odśwież stan.</string>
+    <string name="onboarding_open_listener">Otwórz ustawienia dostępu do powiadomień</string>
+    <string name="onboarding_allow_notifications">Zezwól na powiadomienia</string>
+    <string name="onboarding_open_battery">Otwórz listę aplikacji</string>
+</resources>

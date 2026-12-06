@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="support_title">프로젝트 후원</string>
+    <string name="support_subtitle">정성을 담아</string>
+    <string name="support_intro">Capslux는 완전히 무료입니다. 광고, 구독, 잠긴 기능도 없습니다. 마음에 드신다면 자신만의 방식으로 프로젝트의 성장을 도와주세요.</string>
+    <string name="support_help_section">작은 응원</string>
+    <string name="support_bullet">— %1$s</string>
+    <string name="support_help_review">친구에게 Capslux 소개하기</string>
+    <string name="support_help_bug">Capslux 개선에 참여하기</string>
+    <string name="support_help_translate">번역에 참여하기</string>
+    <string name="support_help_idea">아이디어 제안 또는 오류 신고</string>
+    <string name="support_help_star">GitHub에서 스타 누르기</string>
+    <string name="support_hint">함께해 주셔서 감사합니다. 작은 응원 하나하나가 큰 힘이 됩니다.</string>
+    <string name="support_coffee">커피 한 잔</string>
+    <string name="support_coffee_hint">개발자에게 감사의 마음을 전하고 싶다면 커피 한 잔을 선물해 주세요. 후원 링크는 추후 추가됩니다.</string>
+    <string name="support_share">Capslux 공유</string>
+    <string name="support_share_text">Capslux: 자유롭게 꾸밀 수 있는 무료 카메라 캡슐과 Smart Halo.</string>
+</resources>

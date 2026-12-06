@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reliability_channel_name">Стан капсули</string>
+    <string name="reliability_channel_description">Сповіщення про стан капсули та відновлення служби</string>
+    <string name="reliability_service_title">Капсула працює</string>
+    <string name="reliability_service_connected">Службу спеціальних можливостей підключено</string>
+    <string name="reliability_service_disconnected">Службу спеціальних можливостей вимкнено. Відкрийте Kapslux</string>
+    <string name="reliability_alert_title">Капсула зупинилася</string>
+    <string name="reliability_alert_text">Відкрийте Kapslux, щоб повернути капсулу на екран</string>
+    <string name="reliability_fix_enable_island">Увімкніть капсулу на головному екрані</string>
+    <string name="reliability_fix_enable_accessibility">Увімкніть службу спеціальних можливостей у налаштуваннях Android</string>
+    <string name="reliability_fix_queued">Перевірку поставлено в чергу</string>
+    <string name="reliability_fix_not_scheduled">Не вдалося запланувати перевірку</string>
+    <string name="reliability_exit_unknown">Невідома причина</string>
+    <string name="reliability_exit_exit_self">Застосунок завершив роботу самостійно</string>
+    <string name="reliability_exit_signaled">Зупинено сигналом системи</string>
+    <string name="reliability_exit_low_memory">Бракує пам’яті</string>
+    <string name="reliability_exit_crash">Збій застосунку</string>
+    <string name="reliability_exit_crash_native">Збій нативного коду</string>
+    <string name="reliability_exit_anr">Застосунок не відповідав</string>
+    <string name="reliability_exit_initialization_failure">Помилка запуску</string>
+    <string name="reliability_exit_permission_change">Дозволи змінено</string>
+    <string name="reliability_exit_excessive_resource_usage">Надмірне використання ресурсів</string>
+    <string name="reliability_exit_user_requested">Закрито користувачем</string>
+    <string name="reliability_exit_user_stopped">Зупинено користувачем</string>
+    <string name="reliability_exit_dependency_died">Залежну службу зупинено</string>
+    <string name="reliability_exit_other">Інша причина</string>
+    <string name="reliability_exit_freezer">Заморожено системою</string>
+    <string name="reliability_exit_package_state_change">Стан пакета змінено</string>
+    <string name="reliability_exit_package_updated">Застосунок оновлено</string>
+    <string name="reliability_exit_unknown_code">Причина завершення %1$d</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="island_position_waterdrop">Muesca de gota (centro)</string>
+    <string name="island_position_waterdrop_hint">Centro fijo, al ras del borde de la pantalla. La isla se abre simétricamente y Halo usa un contorno en V.</string>
+    <string name="halo_waterdrop_auto">El contorno en V se selecciona automáticamente para la muesca de gota. Las transiciones circulares se conservan para la cámara perforada.</string>
+</resources>

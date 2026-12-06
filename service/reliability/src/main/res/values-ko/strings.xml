@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reliability_channel_name">캡슐 상태</string>
+    <string name="reliability_channel_description">캡슐 상태 및 서비스 복구 알림</string>
+    <string name="reliability_service_title">캡슐이 실행 중입니다</string>
+    <string name="reliability_service_connected">접근성 서비스 연결됨</string>
+    <string name="reliability_service_disconnected">접근성 서비스가 꺼져 있습니다. Kapslux를 열어 주세요</string>
+    <string name="reliability_alert_title">캡슐이 중지되었습니다</string>
+    <string name="reliability_alert_text">Kapslux를 열어 캡슐을 화면에 다시 표시하세요</string>
+    <string name="reliability_fix_enable_island">홈 화면에서 캡슐을 켜세요</string>
+    <string name="reliability_fix_enable_accessibility">Android 설정에서 접근성 서비스를 켜세요</string>
+    <string name="reliability_fix_queued">확인 작업 대기 중</string>
+    <string name="reliability_fix_not_scheduled">확인 작업을 예약하지 못했습니다</string>
+    <string name="reliability_exit_unknown">알 수 없는 이유</string>
+    <string name="reliability_exit_exit_self">앱이 자체 종료됨</string>
+    <string name="reliability_exit_signaled">시스템 신호로 중지됨</string>
+    <string name="reliability_exit_low_memory">메모리 부족</string>
+    <string name="reliability_exit_crash">앱 충돌</string>
+    <string name="reliability_exit_crash_native">네이티브 코드 충돌</string>
+    <string name="reliability_exit_anr">앱이 응답하지 않음</string>
+    <string name="reliability_exit_initialization_failure">시작 실패</string>
+    <string name="reliability_exit_permission_change">권한 변경됨</string>
+    <string name="reliability_exit_excessive_resource_usage">과도한 리소스 사용</string>
+    <string name="reliability_exit_user_requested">사용자가 닫음</string>
+    <string name="reliability_exit_user_stopped">사용자가 중지함</string>
+    <string name="reliability_exit_dependency_died">종속 서비스 중지됨</string>
+    <string name="reliability_exit_other">기타 이유</string>
+    <string name="reliability_exit_freezer">시스템에서 일시 정지함</string>
+    <string name="reliability_exit_package_state_change">패키지 상태 변경됨</string>
+    <string name="reliability_exit_package_updated">앱 업데이트됨</string>
+    <string name="reliability_exit_unknown_code">종료 사유 %1$d</string>
+</resources>

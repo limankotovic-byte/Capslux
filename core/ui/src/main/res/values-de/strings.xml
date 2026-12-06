@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_action_open">Öffnen</string>
+    <string name="core_back">Zurück</string>
+    <string name="core_reset">Zurücksetzen</string>
+    <string name="core_support_project">Projekt unterstützen</string>
+    <string name="core_action_decrease">Verringern</string>
+    <string name="core_action_increase">Erhöhen</string>
+    <string name="core_center_button">Zentrieren</string>
+    <string name="core_center_island">Kapsel zentrieren</string>
+    <string name="core_shift_up">Kapsel nach oben verschieben</string>
+    <string name="core_shift_left">Kapsel nach links verschieben</string>
+    <string name="core_shift_right">Kapsel nach rechts verschieben</string>
+    <string name="core_shift_down">Kapsel nach unten verschieben</string>
+    <string name="core_percent_value">%1$d %%</string>
+    <string name="core_sample_charging_title">Ladevorgang gestartet</string>
+    <string name="core_sample_battery_value">Akku %1$s</string>
+    <string name="core_sample_volume_title">Lautstärke</string>
+    <string name="core_section_background">Hintergrund</string>
+    <string name="core_bg_opacity">Hintergrunddeckkraft</string>
+    <string name="core_corner_radius">Eckenradius</string>
+    <string name="core_shadow_intensity">Schattenintensität</string>
+    <string name="core_section_outline">Kontur</string>
+    <string name="core_outline_width">Konturbreite</string>
+    <string name="core_outline_opacity">Konturdeckkraft</string>
+    <string name="core_icon_variant_description">Symbolvariante %1$d</string>
+    <string name="core_add_icon">Symbol hinzufügen</string>
+    <string name="core_fix">Beheben</string>
+    <string name="core_selected">ausgewählt</string>
+    <string name="core_shortcut_title">Verknüpfung: %1$s</string>
+    <string name="core_shortcut_which_app">App für Verknüpfung auswählen</string>
+    <string name="core_open_which_app">Zu öffnende App auswählen</string>
+    <string name="core_no_apps_with_shortcuts">Keine Apps mit Startbildschirm-Verknüpfung gefunden.</string>
+    <string name="core_no_shortcuts">Diese App hat keine Verknüpfungen. Wähle eine andere App oder die normale Öffnen-Aktion.</string>
+    <string name="core_search_apps">Apps suchen…</string>
+    <string name="core_search_actions">Aktionen suchen…</string>
+    <string name="core_search_nothing_found">Nichts gefunden. Versuche ein anderes Wort.</string>
+    <string name="core_search_nothing_found_category">Nichts gefunden. Versuche ein anderes Wort oder eine andere Kategorie.</string>
+    <string name="core_category_island">Kapsel</string>
+    <string name="core_category_media">Medien</string>
+    <string name="core_category_apps">Apps</string>
+    <string name="core_back_to_actions">Zurück zu den Aktionen</string>
+    <string name="core_a11y_preview_collapsed">Kapselvorschau: eingeklappt</string>
+    <string name="core_a11y_preview_expanded">Kapselvorschau: ausgeklappt</string>
+    <string name="core_a11y_accent">Akzentfarbe %1$d von %2$d</string>
+    <string name="core_a11y_expanded">Ausgeklappt</string>
+    <string name="core_a11y_collapsed">Eingeklappt</string>
+    <string name="core_category_shortcuts">Verknüpfungen</string>
+    <string name="core_category_navigation">Navigation</string>
+    <string name="core_category_system">System</string>
+    <string name="core_category_controls">Steuerung</string>
+    <plurals name="core_unexpected_close_count">
+        <item quantity="one">In den letzten 24 Stunden %1$d-mal unerwartet beendet</item>
+        <item quantity="other">In den letzten 24 Stunden %1$d-mal unerwartet beendet</item>
+    </plurals>
+</resources>

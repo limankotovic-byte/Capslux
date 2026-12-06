@@ -1,0 +1,17 @@
+<resources>
+    <string name="halo_polish_presets">Готовые палитры</string>
+    <string name="halo_polish_downloads">Загрузки и передачи</string>
+    <string name="halo_polish_legacy_transition">Настройки классического перехода</string>
+    <string name="halo_polish_behavior">Поведение</string>
+    <string name="halo_polish_behavior_hint">Приоритеты, видимость, приложения и экономия ресурсов</string>
+    <string name="halo_polish_calls">Звонки</string>
+    <string name="halo_polish_result">Завершение и ошибки</string>
+    <string name="halo_polish_notice_effect">Эффект уведомления</string>
+    <string name="halo_polish_download_effect">Эффект загрузки</string>
+    <string name="halo_polish_transfer_effect">Эффект передачи</string>
+    <string name="halo_polish_call_effect">Эффект звонка</string>
+    <string name="halo_polish_charge_effect">Эффект зарядки</string>
+    <string name="halo_polish_error_effect">Эффект ошибки</string>
+    <string name="halo_polish_completion_effect">Эффект завершения</string>
+    <string name="halo_polish_music_effect">Эффект музыки</string>
+</resources>

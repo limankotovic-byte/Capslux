@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sources_state_on">Attivo</string>
+    <string name="sources_state_off">Disattivato</string>
+    <string name="sources_state_disconnected">Disconnesso</string>
+    <string name="sources_ringer_silent">Silenzioso</string>
+    <string name="sources_ringer_vibrate">Vibrazione</string>
+    <string name="sources_ringer_normal">Normale</string>
+    <string name="sources_dnd_off">Disattivato</string>
+    <string name="sources_dnd_total_silence">Silenzio totale</string>
+    <string name="sources_dnd_alarms_only">Solo sveglie</string>
+    <string name="sources_dnd_priority_only">Solo priorità</string>
+    <string name="sources_sensor_camera">Fotocamera</string>
+    <string name="sources_sensor_microphone">Microfono</string>
+    <string name="sources_usb_mode_file_transfer">Trasferimento file</string>
+    <string name="sources_usb_mode_photo_transfer">Trasferimento foto</string>
+    <string name="sources_usb_mode_tethering">Tethering USB</string>
+    <string name="sources_usb_mode_midi">MIDI</string>
+    <string name="sources_usb_mode_accessory">Accessorio</string>
+    <string name="sources_usb_mode_audio_source">Sorgente audio</string>
+    <string name="sources_usb_mode_network">Rete</string>
+</resources>

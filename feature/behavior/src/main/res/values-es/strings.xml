@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="behavior_screen_title">Comportamiento</string>
+    <string name="behavior_screen_subtitle">Toques y gestos</string>
+    <string name="behavior_reset_gestures">Restablecer gestos</string>
+    <string name="behavior_taps_section">Toques y gestos</string>
+    <string name="behavior_taps_hint">Elige qué ocurre al tocar la cápsula contraída.</string>
+    <string name="behavior_gesture_tap">Toque</string>
+    <string name="behavior_gesture_double_tap">Doble toque</string>
+    <string name="behavior_gesture_long_press">Pulsación prolongada</string>
+    <string name="behavior_gesture_swipe_left">Deslizar a la izquierda</string>
+    <string name="behavior_gesture_swipe_right">Deslizar a la derecha</string>
+    <string name="behavior_gesture_swipe_down">Deslizar hacia abajo</string>
+    <string name="behavior_action_picker_title">Elegir la acción del gesto</string>
+    <string name="behavior_gesture_missing">Gesto no encontrado</string>
+    <string name="behavior_back">Volver</string>
+    <string name="behavior_rules_section">Reglas</string>
+    <string name="behavior_rules_row_title">Reglas</string>
+    <string name="behavior_rules_hint">Asigna Reglas a un gesto para elegir automáticamente una acción según tus condiciones.</string>
+    <string name="behavior_rules_empty">Sin reglas</string>
+    <string name="behavior_rules_subtitle">%1$d regla(s) · %2$d activadas</string>
+    <string name="behavior_widget_section">Widget</string>
+    <string name="behavior_widget_section_hint">Elige un widget para la tarjeta desplegada.</string>
+    <string name="behavior_widget_title">Widget en la cápsula</string>
+    <string name="behavior_widget_selected">Widget seleccionado</string>
+    <string name="behavior_widget_not_selected">Ningún widget seleccionado</string>
+    <string name="behavior_widget_screen_subtitle">MOSTRAR EL WIDGET EN LA TARJETA</string>
+    <string name="behavior_widget_screen_hint">Asigna Widgets a un gesto. El widget elegido aparecerá en la tarjeta tras confirmar el permiso del sistema.</string>
+    <string name="behavior_widget_current">Widget actual</string>
+    <string name="behavior_widget_remove">Quitar</string>
+    <string name="behavior_widget_providers_empty">El sistema no ofrece widgets</string>
+    <string name="behavior_widget_providers_hint">Widgets instalados: toca uno para abrir el diálogo de vinculación del sistema.</string>
+    <string name="behavior_widget_none">Sin seleccionar</string>
+    <string name="behavior_widget_unavailable">Widget no disponible</string>
+    <string name="behavior_assign_selected">Asignar acción al gesto seleccionado</string>
+    <string name="behavior_feedback_section">Respuesta</string>
+    <string name="behavior_haptic">Respuesta háptica</string>
+    <string name="behavior_haptic_hint">Vibración breve al ejecutar una acción</string>
+    <string name="behavior_require_unlock">Requerir desbloqueo</string>
+    <string name="behavior_require_unlock_hint">No ejecutar gestos con la pantalla bloqueada</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="island_position_defaults">기본값 복원</string>
+    <string name="island_position_preset_title">보정 프리셋</string>
+    <string name="island_position_preset_hint">카메라 정렬과 캡슐 크기를 저장합니다. 프리셋은 설정 백업에 포함됩니다.</string>
+    <string name="island_position_preset_saved">프리셋이 저장되었습니다. 기본값을 복원해도 유지됩니다.</string>
+    <string name="island_position_preset_save">프리셋 저장</string>
+    <string name="island_position_preset_update">프리셋 업데이트</string>
+    <string name="island_position_preset_restore">저장된 프리셋 적용</string>
+    <string name="island_position_preset_delete">프리셋 삭제</string>
+</resources>

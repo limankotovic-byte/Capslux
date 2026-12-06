@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gold_diagnostics">अपने-आप जाँच</string>
+    <string name="gold_notification_access">सूचना ऐक्सेस: संगीत और अलर्ट</string>
+    <string name="gold_notifications">ऐप की सूचनाएँ</string>
+    <string name="gold_battery">बैटरी ऑप्टिमाइज़ेशन से छूट</string>
+    <string name="gold_screenshots">इमेज ऐक्सेस: स्क्रीनशॉट</string>
+    <string name="gold_wifi">लोकेशन: Wi-Fi की जानकारी</string>
+    <string name="gold_power">बैटरी सेवर</string>
+    <string name="gold_animations">सिस्टम ऐनिमेशन</string>
+    <string name="gold_glass">सिस्टम ब्लर का सपोर्ट</string>
+    <string name="gold_ram">कम मेमोरी वाला डिवाइस</string>
+    <string name="gold_ok">ठीक</string>
+    <string name="gold_action">ऐक्सेस जाँचें</string>
+    <string name="gold_limited">सीमित</string>
+    <string name="gold_unknown">अज्ञात</string>
+    <string name="gold_open_settings">सेटिंग्स खोलें</string>
+    <string name="gold_glass_fallback">सिस्टम ब्लर उपलब्ध न हो या अस्वीकार हो तो ऑप्टिकल ग्लास इस्तेमाल होता है।</string>
+    <string name="gold_power_fallback">बैटरी सेवर चालू होने पर लगातार सजावटी इफ़ेक्ट और सिस्टम ब्लर कम किए जाते हैं।</string>
+    <string name="gold_report_title">निजी डायग्नोस्टिक रिपोर्ट देखें</string>
+    <string name="gold_share">रिपोर्ट शेयर करें</string>
+    <string name="gold_report_privacy">सिर्फ़ तकनीकी स्थिति, इवेंट कोड और लॉग की गिनती। कोई संदेश, पहचानकर्ता या रॉ लॉग नहीं। कुछ भी अपने-आप नहीं भेजा जाता।</string>
+    <string name="gold_share_failed">शेयर मेन्यू नहीं खुल सका।</string>
+</resources>

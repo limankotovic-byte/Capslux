@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reliability_channel_name">Capsule status</string>
+    <string name="reliability_channel_description">Capsule status and service recovery notifications</string>
+    <string name="reliability_service_title">Capsule is running</string>
+    <string name="reliability_service_connected">Accessibility service connected</string>
+    <string name="reliability_service_disconnected">Accessibility service is off — open kapslux</string>
+    <string name="reliability_alert_title">Capsule stopped</string>
+    <string name="reliability_alert_text">Open kapslux to bring the capsule back on screen</string>
+    <string name="reliability_fix_enable_island">Enable the capsule on the home screen</string>
+    <string name="reliability_fix_enable_accessibility">Enable the accessibility service in Android settings</string>
+    <string name="reliability_fix_queued">Check queued</string>
+    <string name="reliability_fix_not_scheduled">Could not schedule the check</string>
+
+    <!-- Причины смерти процесса в журнале «Центра надёжности» (06 §3.5). -->
+    <string name="reliability_exit_unknown">Unknown reason</string>
+    <string name="reliability_exit_exit_self">App exited on its own</string>
+    <string name="reliability_exit_signaled">Stopped by a system signal</string>
+    <string name="reliability_exit_low_memory">Out of memory</string>
+    <string name="reliability_exit_crash">App crash</string>
+    <string name="reliability_exit_crash_native">Native crash</string>
+    <string name="reliability_exit_anr">App was not responding</string>
+    <string name="reliability_exit_initialization_failure">Startup failure</string>
+    <string name="reliability_exit_permission_change">Permissions changed</string>
+    <string name="reliability_exit_excessive_resource_usage">Excessive resource usage</string>
+    <string name="reliability_exit_user_requested">Closed by the user</string>
+    <string name="reliability_exit_user_stopped">Stopped by the user</string>
+    <string name="reliability_exit_dependency_died">Dependency stopped</string>
+    <string name="reliability_exit_other">Other reason</string>
+    <string name="reliability_exit_freezer">Frozen by the system</string>
+    <string name="reliability_exit_package_state_change">Package state changed</string>
+    <string name="reliability_exit_package_updated">App updated</string>
+    <string name="reliability_exit_unknown_code">Exit reason %1$d</string>
+</resources>

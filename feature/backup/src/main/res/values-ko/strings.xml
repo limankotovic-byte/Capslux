@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_title">백업</string>
+    <string name="backup_subtitle">SAF를 통한 JSON</string>
+    <string name="backup_file_section">설정 파일</string>
+    <string name="backup_file_hint">내보내면 모든 설정이 kapsula-settings.json에 저장됩니다. 전체 백업은 모든 설정을, 부분 백업은 파일에 명시된 항목만 덮어씁니다.</string>
+    <string name="backup_export">파일로 내보내기</string>
+    <string name="backup_import">파일에서 가져오기</string>
+    <string name="backup_privacy_hint">파일은 직접 옮깁니다. 설정은 클라우드나 서버로 전송되지 않습니다.</string>
+    <string name="backup_current_section">현재 설정</string>
+    <string name="backup_alerts_row">활성화된 알림</string>
+    <string name="backup_theme_row">테마</string>
+    <string name="backup_hidden_apps_row">제외된 앱</string>
+    <string name="backup_gestures_row">지정된 제스처</string>
+    <string name="backup_alerts_count">%2$d개 중 %1$d개</string>
+    <string name="backup_theme_value">%1$s · %2$s</string>
+    <string name="backup_mode_light">라이트</string>
+    <string name="backup_mode_dark">다크</string>
+    <string name="backup_mode_system">시스템 설정</string>
+    <string name="backup_exported">설정을 저장했습니다</string>
+    <string name="backup_imported">설정을 복원했습니다</string>
+    <string name="backup_failed_message">실패: %1$s</string>
+    <string name="backup_missing_file">선택한 파일에 접근할 수 없음</string>
+    <string name="backup_unreadable_file">선택한 파일을 읽을 수 없음</string>
+</resources>

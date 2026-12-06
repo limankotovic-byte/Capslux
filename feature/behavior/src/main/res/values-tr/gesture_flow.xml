@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="behavior_flow_subtitle">Kapsülü kontrol etmenin daha kolay yolu</string>
+    <string name="behavior_flow_tap">Dokun</string>
+    <string name="behavior_flow_left">Sola kaydır</string>
+    <string name="behavior_flow_right">Sağa kaydır</string>
+    <string name="behavior_flow_tutorial">Kapsül, Halo ve kamera hareket atamalarını paylaşır. Önizleme için bir durum seçin. Basılı tutmak her zaman bildirim geçmişini açar.</string>
+    <string name="behavior_flow_custom">Özel hareketler</string>
+    <string name="behavior_flow_music">Müzik hareketleri</string>
+    <string name="behavior_flow_music_hint">Halo kapalıyken kapsülde müzik çalıyorsa kaydırma hareketleri parçayı değiştirir. Diğer durumlarda seçtiğiniz eylemler uygulanır.</string>
+    <string name="behavior_flow_fallback">Müzik çalmıyorken (veya müzik hareketleri kapalıyken)</string>
+    <string name="behavior_flow_dock_hint">Quick Dock için kısayollar seçin. Quick Dock işlevini özelleştirilebilir herhangi bir harekete atayın.</string>
+    <string name="behavior_flow_selected">Seçildi</string>
+    <string name="behavior_gesture_triple_tap">Üç kez dokun</string>
+    <string name="behavior_camera_touch">Kamera dokunuşu</string>
+    <string name="behavior_camera_touch_hint">Kapsül gizliyken bile kameranın yakınındaki hareketleri kullanın.</string>
+    <string name="behavior_history_fixed">Bildirim geçmişi</string>
+    <string name="behavior_halo_swipes">Halo açık. Kaydırmalar seçtiğiniz eylemleri çalıştırır; medya kontrolleri için halkaya dokunun.</string>
+    <string name="behavior_scene_capsule">Kapsül</string>
+    <string name="behavior_scene_camera">Kamera</string>
+    <string name="behavior_guide_state">1 · Kamera durumunu seçin</string>
+    <string name="behavior_guide_gesture">2 · Hareket seçin</string>
+    <string name="behavior_dock_capacity">%2$d kısayoldan %1$d tanesi</string>
+    <string name="behavior_dock_add">Kısayol ekle</string>
+    <string name="behavior_short_tap">Dokun</string>
+    <string name="behavior_short_double">2 dokunuş</string>
+    <string name="behavior_short_triple">3 dokunuş</string>
+    <string name="behavior_short_hold">Basılı tut</string>
+    <string name="behavior_short_left">Sol</string>
+    <string name="behavior_short_right">Sağ</string>
+    <string name="behavior_app_search">Uygulama ara</string>
+    <string name="behavior_apps_loading">Uygulamalar yükleniyor…</string>
+    <string name="behavior_apps_empty">Eşleşen uygulama yok</string>
+    <string name="behavior_app_window_title">Uygulama seç</string>
+</resources>

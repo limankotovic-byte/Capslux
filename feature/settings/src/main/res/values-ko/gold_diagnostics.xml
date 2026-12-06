@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gold_diagnostics">자동 진단</string>
+    <string name="gold_notification_access">알림 접근 권한: 음악 및 알림</string>
+    <string name="gold_notifications">앱 알림</string>
+    <string name="gold_battery">배터리 최적화 예외</string>
+    <string name="gold_screenshots">이미지 접근: 스크린샷</string>
+    <string name="gold_wifi">위치: Wi-Fi 정보</string>
+    <string name="gold_power">배터리 절약 모드</string>
+    <string name="gold_animations">시스템 애니메이션</string>
+    <string name="gold_glass">시스템 흐림 지원</string>
+    <string name="gold_ram">메모리가 적은 기기</string>
+    <string name="gold_ok">정상</string>
+    <string name="gold_action">권한 확인</string>
+    <string name="gold_limited">제한됨</string>
+    <string name="gold_unknown">알 수 없음</string>
+    <string name="gold_open_settings">설정 열기</string>
+    <string name="gold_glass_fallback">시스템 흐림을 사용할 수 없거나 거부된 경우 광학 유리를 사용합니다.</string>
+    <string name="gold_power_fallback">배터리 절약 모드에서는 지속적인 장식 효과와 시스템 흐림이 줄어듭니다.</string>
+    <string name="gold_report_title">비공개 진단 보고서 검토</string>
+    <string name="gold_share">보고서 공유</string>
+    <string name="gold_report_privacy">기술적 상태, 이벤트 코드, 로그 개수만 포함됩니다. 메시지, 식별자 또는 원본 로그는 없습니다. 자동 전송하지 않습니다.</string>
+    <string name="gold_share_failed">공유 메뉴를 열 수 없습니다.</string>
+</resources>

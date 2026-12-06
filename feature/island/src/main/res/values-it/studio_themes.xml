@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="studio_bordeaux_porcelain_hint">Porcellana ciliegia e rame</string>
+    <string name="studio_polar_reef_hint">Barriera azzurro ghiaccio e correnti menta</string>
+    <string name="studio_prism_overdrive_hint">Vetro spettrale a quattro colori</string>
+    <string name="studio_matcha_atelier_hint">Argilla opaca naturale e verdi del tè</string>
+    <string name="studio_scarlet_alloy_hint">Lega spazzolata e controlli scarlatti</string>
+    <string name="studio_opal_aura_hint">Luce madreperlacea su vetro colorato</string>
+    <string name="studio_amber_terminal_hint">Strumentazione ambra e griglia tecnica</string>
+    <string name="studio_paper_circuit_hint">Carta editoriale e inchiostro nero</string>
+    <string name="studio_kintsugi_hint">Ceramica laccata con giunture dorate</string>
+    <string name="studio_mochi_clay_hint">Argilla modellata in morbide tinte pastello</string>
+    <string name="studio_pop_fiction_hint">Vignette a fumetti e punti retinati</string>
+    <string name="studio_thermal_flux_hint">Mappe termiche e contorni fluidi</string>
+    <string name="studio_copper_relic_hint">Rame patinato e bordi meccanici</string>
+    <string name="studio_holographic_chrome_hint">Cromo riflettente e faccette spettrali</string>
+    <string name="studio_cathedral_glass_hint">Vetri colorati divisi da giunture metalliche</string>
+    <string name="studio_bioluminescence_hint">Luce viva e filamenti organici</string>
+    <string name="studio_lava_lounge_hint">Forme fluide calde e blocchi di colore rétro</string>
+    <string name="studio_midnight_bloom_hint">Petali notturni vellutati e sottili nervature</string>
+    <string name="studio_collections_title">Collezioni</string>
+    <string name="studio_collection_standard">Standard</string>
+    <string name="studio_collection_premium">Premium</string>
+    <string name="studio_collection_art_house">Art House</string>
+    <string name="studio_collection_unusual">Insoliti</string>
+    <string name="studio_collection_standard_subtitle">Essenziali quotidiani</string>
+    <string name="studio_collection_premium_subtitle">Materiali e luce</string>
+    <string name="studio_collection_art_house_subtitle">Edizioni artistiche</string>
+    <string name="studio_collection_unusual_subtitle">Colori inaspettati</string>
+    <string name="studio_collection_count">Temi: %1$d</string>
+    <string name="studio_sakura_reverie_hint">Sakura in fiore, luce stellare e vetro perlato scolpito</string>
+    <string name="studio_collection_thematic">Tematici</string>
+    <string name="studio_collection_thematic_subtitle">Mondi originali</string>
+    <string name="studio_scene_motion">Arte viva</string>
+    <string name="studio_scene_static">Statico</string>
+    <string name="studio_scene_eco">Risparmio</string>
+    <string name="studio_scene_full">Completo</string>
+    <string name="studio_midnight_snowfall_hint">Luna dorata, luci festive e neve che si accumula e reagisce al tocco</string>
+    <string name="studio_rain_veil_hint">Città piovosa, vetro bagnato, gocce scorrevoli e controlli a bolle liquide</string>
+</resources>

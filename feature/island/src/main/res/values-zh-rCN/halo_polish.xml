@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="halo_polish_presets">配色</string>
+    <string name="halo_polish_downloads">下载和传输</string>
+    <string name="halo_polish_legacy_transition">经典过渡设置</string>
+    <string name="halo_polish_behavior">交互</string>
+    <string name="halo_polish_behavior_hint">优先级、可见性、应用与资源使用</string>
+    <string name="halo_polish_calls">通话</string>
+    <string name="halo_polish_result">完成和错误</string>
+    <string name="halo_polish_notice_effect">通知效果</string>
+    <string name="halo_polish_download_effect">下载效果</string>
+    <string name="halo_polish_transfer_effect">传输效果</string>
+    <string name="halo_polish_call_effect">通话效果</string>
+    <string name="halo_polish_charge_effect">充电效果</string>
+    <string name="halo_polish_error_effect">错误效果</string>
+    <string name="halo_polish_completion_effect">完成效果</string>
+    <string name="halo_polish_music_effect">音乐效果</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">Start</string>
+    <string name="nav_island">Kapsel</string>
+    <string name="nav_behavior">Verhalten</string>
+    <string name="nav_settings">Einstellungen</string>
+    <string name="nav_support">Projekt unterstützen</string>
+    <string name="nav_support_short">Unterstützen</string>
+    <string name="nav_back">Zurück</string>
+    <string name="unknown_screen">Ansicht nicht gefunden: %1$s</string>
+</resources>

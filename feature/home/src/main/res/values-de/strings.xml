@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_status_disabled">Aus</string>
+    <string name="home_status_permission_needed">Berechtigung erforderlich</string>
+    <string name="home_status_active">Aktiv</string>
+    <string name="home_preview_expanded">Karte ausgeklappt</string>
+    <string name="home_preview_collapsed_hint">Tippe auf die Vorschau zum Ausklappen</string>
+    <string name="home_alerts_section">Hinweise</string>
+    <string name="home_alerts_hint">Wähle ein Ereignis, um Aussehen und Anzeigedauer anzupassen.</string>
+    <string name="home_alerts_enabled_count">Aktive Hinweise: %1$d von %2$d</string>
+    <string name="home_alerts_no_limit">Alle Hinweisarten sind kostenlos verfügbar.</string>
+    <string name="home_service_warning">Aktiviere den Bedienungshilfedienst, um die Kapsel anzuzeigen.</string>
+    <string name="home_accessibility_banner">Aktiviere den Bedienungshilfedienst, um die Kapsel zu nutzen.</string>
+    <string name="home_enable_service">Aktivieren</string>
+    <string name="home_media_subtitle">Cover, Titel, Fortschritt und Wiedergabesteuerung</string>
+    <string name="home_group_battery">Akku und Energie</string>
+    <string name="home_group_network">Netzwerk und Signal</string>
+    <string name="home_group_bluetooth_usb">Bluetooth und USB</string>
+    <string name="home_group_sound_screen">Ton und Anzeige</string>
+    <string name="home_group_privacy">Datenschutz</string>
+    <string name="home_group_apps">Apps</string>
+    <string name="home_group_media">Medien und Musik</string>
+    <string name="home_back">Zurück</string>
+    <string name="home_ongoing_title">Live-Aktivitäten</string>
+    <string name="home_ongoing_description">Navigation, Anrufe und Timer bleiben in der Kapsel, solange ihre Benachrichtigungen aktiv sind.</string>
+    <string name="home_ongoing_enabled">Live-Aktivitäten anzeigen</string>
+    <string name="home_ongoing_sample_title">Route läuft</string>
+    <string name="home_ongoing_sample_detail">Nächste Abbiegung in 400 m</string>
+    <string name="home_ongoing_customize">Live-Ereignisse anpassen</string>
+    <string name="home_ongoing_close">Kategorien ausblenden</string>
+    <string name="home_ongoing_navigation">Navigation</string>
+    <string name="home_ongoing_calls">Laufende Anrufe</string>
+    <string name="home_ongoing_timers">Timer und Stoppuhren</string>
+    <string name="home_ongoing_other">Weitere dauerhafte Benachrichtigungen</string>
+    <string name="home_ongoing_other_hint">Optional. Auch System- und Hintergrundaufgaben können erscheinen.</string>
+    <string name="home_ongoing_transfer_hint">Dateiübertragungen und Musik nutzen weiterhin ihre speziellen Halo- und Medienintegrationen.</string>
+    <string name="home_ongoing_running">Jetzt: %1$s</string>
+    <string name="home_ongoing_idle">Kein aktives Live-Ereignis. Die folgende Vorschau ist eine Demo.</string>
+    <string name="home_ongoing_collapsed">Eingeklappt</string>
+    <string name="home_ongoing_expanded">Ausgeklappt</string>
+    <string name="home_ongoing_accent">Akzent der Live-Karte</string>
+    <string name="home_ongoing_accent_theme">Design</string>
+    <string name="home_ongoing_accent_blue">Blau</string>
+    <string name="home_ongoing_accent_violet">Violett</string>
+    <string name="home_ongoing_accent_mint">Mint</string>
+</resources>

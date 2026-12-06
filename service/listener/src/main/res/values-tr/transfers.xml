@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transfer_sending">Dosyalar gönderiliyor</string>
+    <string name="transfer_receiving">İndiriliyor</string>
+    <string name="transfer_bluetooth">Bluetooth aktarımı</string>
+    <string name="transfer_kde_to_pc">KDE Connect uygulamasına gönderiliyor</string>
+    <string name="transfer_kde_from_pc">KDE Connect uygulamasından alınıyor</string>
+    <string name="transfer_percent">%1$d%%</string>
+    <string name="transfer_amount">%1$s / %2$s</string>
+    <string name="transfer_source_kde">KDE Connect</string>
+    <string name="transfer_source_app">Uygulama bildirimi</string>
+    <string name="transfer_size_kb">%1$s KB</string>
+    <string name="transfer_size_mb">%1$s MB</string>
+    <string name="transfer_size_gb">%1$s GB</string>
+    <string name="transfer_speed_kb">%1$s KB/sn</string>
+    <string name="transfer_speed_mb">%1$s MB/sn</string>
+    <string name="transfer_speed_gb">%1$s GB/sn</string>
+    <string name="store_downloading">Uygulama indiriliyor</string>
+    <string name="store_installed">Yüklendi</string>
+    <string name="store_updated">Güncellendi</string>
+    <string name="transfer_download_completed">İndirme tamamlandı</string>
+</resources>

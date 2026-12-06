@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="island_position_defaults">Przywróć ustawienia domyślne</string>
+    <string name="island_position_preset_title">Profil kalibracji</string>
+    <string name="island_position_preset_hint">Zapisz położenie względem aparatu i rozmiar kapsuły. Profil jest uwzględniany w kopiach ustawień.</string>
+    <string name="island_position_preset_saved">Profil zapisano. Przywrócenie ustawień domyślnych go zachowa.</string>
+    <string name="island_position_preset_save">Zapisz profil</string>
+    <string name="island_position_preset_update">Zaktualizuj profil</string>
+    <string name="island_position_preset_restore">Zastosuj zapisany profil</string>
+    <string name="island_position_preset_delete">Usuń profil</string>
+</resources>

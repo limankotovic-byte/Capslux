@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">Головна</string>
+    <string name="nav_island">Капсула</string>
+    <string name="nav_behavior">Поведінка</string>
+    <string name="nav_settings">Налаштування</string>
+    <string name="nav_support">Підтримати проєкт</string>
+    <string name="nav_support_short">Підтримка</string>
+    <string name="nav_back">Назад</string>
+    <string name="unknown_screen">Не вдалося знайти екран: %1$s</string>
+</resources>

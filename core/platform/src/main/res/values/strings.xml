@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Названия оповещений каталога (05 §1). Ключ: alerts_title_<id оповещения>. -->
+<resources>
+    <string name="alerts_title_charging_started">Charging started</string>
+    <string name="alerts_title_charging_stopped">Charging stopped</string>
+    <string name="alerts_title_battery_full">Battery full</string>
+    <string name="alerts_title_battery_low">Battery low</string>
+    <string name="alerts_title_power_save_changed">Power saving</string>
+
+    <string name="alerts_title_wifi_connected">Wi-Fi connected</string>
+    <string name="alerts_title_wifi_disconnected">Wi-Fi disconnected</string>
+    <string name="alerts_title_airplane_enabled">Airplane mode on</string>
+    <string name="alerts_title_airplane_disabled">Airplane mode off</string>
+    <string name="alerts_title_hotspot_enabled">Hotspot on</string>
+    <string name="alerts_title_hotspot_disabled">Hotspot off</string>
+    <string name="alerts_title_vpn_connected">VPN connected</string>
+    <string name="alerts_title_vpn_disconnected">VPN disconnected</string>
+    <string name="alerts_title_no_signal">No signal</string>
+
+    <string name="alerts_title_bluetooth_connected">Bluetooth connected</string>
+    <string name="alerts_title_bluetooth_disconnected">Bluetooth disconnected</string>
+    <string name="alerts_title_usb_connected">USB connected</string>
+    <string name="alerts_title_usb_disconnected">USB disconnected</string>
+    <string name="alerts_title_usb_mode_changed">USB mode changed</string>
+
+    <string name="alerts_title_volume_changed">Volume</string>
+    <string name="alerts_title_ringer_changed">Ringer mode</string>
+    <string name="alerts_title_dnd_changed">Do not disturb</string>
+    <string name="alerts_title_alarm_ringing">Alarm</string>
+    <string name="alerts_title_flashlight_on">Flashlight</string>
+    <string name="alerts_title_brightness_changed">Brightness</string>
+    <string name="alerts_title_rotation_locked">Rotation lock</string>
+
+    <string name="alerts_title_screenshot_taken">Screenshot taken</string>
+    <string name="alerts_title_screen_recording">Screen recording</string>
+    <string name="alerts_title_privacy_sensors">Camera or microphone in use</string>
+    <string name="alerts_title_location_active">Location in use</string>
+
+    <string name="alerts_title_app_installed">App installed</string>
+    <string name="alerts_title_app_removed">App removed</string>
+
+    <string name="alerts_title_media">Media</string>
+
+    <!-- Названия действий жеста каталога (02 §5.1). Ключ: action_<id действия>_title/subtitle. -->
+    <string name="action_rules_title">Rules</string>
+    <string name="action_rules_subtitle">A different action depending on the situation</string>
+    <string name="action_companion_swap_title">Swap events</string>
+    <string name="action_companion_swap_subtitle">Swap places with the dot</string>
+    <string name="action_widgets_title">Widgets</string>
+    <string name="action_widgets_subtitle">Show a widget in the capsule</string>
+    <string name="action_island_expand_title">Expand capsule</string>
+    <string name="action_island_expand_subtitle">Open the expanded capsule</string>
+    <string name="action_island_collapse_title">Collapse capsule</string>
+    <string name="action_island_collapse_subtitle">Return the capsule to icons</string>
+    <string name="action_none_title">Nothing</string>
+    <string name="action_none_subtitle">Ignore the gesture</string>
+    <string name="action_media_toggle_title">Pause and play</string>
+    <string name="action_media_toggle_subtitle">Stop or resume</string>
+    <string name="action_media_next_title">Next track</string>
+    <string name="action_media_next_subtitle">Go to the next track in the queue</string>
+    <string name="action_media_previous_title">Previous track</string>
+    <string name="action_media_previous_subtitle">Go back to the previous track</string>
+    <string name="action_media_seek_forward_title">Seek forward</string>
+    <string name="action_media_seek_forward_subtitle">Skip the track forward</string>
+    <string name="action_media_seek_back_title">Seek back</string>
+    <string name="action_media_seek_back_subtitle">Skip the track back</string>
+    <string name="action_volume_up_title">Volume up</string>
+    <string name="action_volume_up_subtitle">Raise the volume by one step</string>
+    <string name="action_volume_down_title">Volume down</string>
+    <string name="action_volume_down_subtitle">Lower the volume by one step</string>
+    <string name="action_volume_mute_title">Mute</string>
+    <string name="action_volume_mute_subtitle">Silence until the gesture is repeated</string>
+    <string name="action_open_app_title">Open app</string>
+    <string name="action_open_app_subtitle">Launch the selected app</string>
+    <string name="action_app_shortcut_title">App shortcut</string>
+    <string name="action_app_shortcut_subtitle">Open a shortcut from the list</string>
+    <string name="action_search_title">Search</string>
+    <string name="action_search_subtitle">Search in the expanded card</string>
+    <string name="action_nav_back_title">Back</string>
+    <string name="action_nav_back_subtitle">System back action</string>
+    <string name="action_nav_home_title">Home</string>
+    <string name="action_nav_home_subtitle">Return to the home screen</string>
+    <string name="action_nav_recents_title">Recents</string>
+    <string name="action_nav_recents_subtitle">List of recent apps</string>
+    <string name="action_nav_shade_title">Notification shade</string>
+    <string name="action_nav_shade_subtitle">Pull down the notification panel</string>
+    <string name="action_nav_quick_settings_title">Quick settings</string>
+    <string name="action_nav_quick_settings_subtitle">Open the quick settings panel</string>
+    <string name="action_lock_screen_title">Lock screen</string>
+    <string name="action_lock_screen_subtitle">Turn off and lock the screen</string>
+    <string name="action_screenshot_title">Screenshot</string>
+    <string name="action_screenshot_subtitle">Capture the current screen</string>
+    <string name="action_torch_title">Flashlight</string>
+    <string name="action_torch_subtitle">Turn the flash on or off</string>
+    <string name="action_wifi_title">Wi-Fi</string>
+    <string name="action_wifi_subtitle">Turn Wi-Fi on or off</string>
+    <string name="action_bluetooth_title">Bluetooth</string>
+    <string name="action_bluetooth_subtitle">Turn Bluetooth on or off</string>
+    <string name="action_settings_title">Settings</string>
+    <string name="action_settings_subtitle">Open kapslux settings</string>
+
+    <!-- Состояния устройства как условие правила (05 §4.1). Ключ: rule_state_<ключ>_title/subtitle. -->
+    <string name="rule_state_charging_title">Charging</string>
+    <string name="rule_state_charging_subtitle">The device is connected to power</string>
+    <string name="rule_state_power_save_title">Power saving</string>
+    <string name="rule_state_power_save_subtitle">Battery saver mode is on</string>
+    <string name="rule_state_silent_title">Silent or vibrate</string>
+    <string name="rule_state_silent_subtitle">Ringer mode is not “normal”</string>
+    <string name="rule_state_screen_off_title">Screen off</string>
+    <string name="rule_state_screen_off_subtitle">The phone is in a pocket or on a table</string>
+    <string name="rule_state_headphones_title">Headphones connected</string>
+    <string name="rule_state_headphones_subtitle">Wired or Bluetooth</string>
+    <string name="rule_state_battery_low_title">Battery low</string>
+    <string name="rule_state_battery_low_subtitle">The battery is below a quarter</string>
+
+    <!-- Формулировки правил (02 §5.1): «Всегда», «Если ... и ... → действие». -->
+    <string name="rules_text_always">Always</string>
+    <string name="rules_text_if">If %1$s</string>
+    <string name="rules_text_and">" and "</string>
+    <string name="rules_text_app">app %1$s</string>
+    <string name="rules_text_time">time %1$s</string>
+    <string name="rules_text_rule">%1$s → %2$s</string>
+    <string name="alerts_title_nfc_enabled">NFC on</string>
+    <string name="alerts_title_nfc_disabled">NFC off</string>
+    <string name="alerts_title_location_enabled">Location on</string>
+    <string name="alerts_title_location_disabled">Location off</string>
+    <string name="alerts_title_mobile_data_enabled">Mobile data on</string>
+    <string name="alerts_title_mobile_data_disabled">Mobile data off</string>
+    <string name="alerts_title_camera_active">Camera in use</string>
+    <string name="alerts_title_camera_inactive">Camera released</string>
+</resources>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_status_disabled">Kapalı</string>
+    <string name="home_status_permission_needed">İzin gerekli</string>
+    <string name="home_status_active">Etkin</string>
+    <string name="home_preview_expanded">Kart genişletildi</string>
+    <string name="home_preview_collapsed_hint">Genişletmek için önizlemeye dokun</string>
+    <string name="home_alerts_section">Uyarılar</string>
+    <string name="home_alerts_hint">Görünümünü ve gösterim süresini özelleştirmek için bir olay seç.</string>
+    <string name="home_alerts_enabled_count">Etkin uyarılar: %2$d uyarıdan %1$d</string>
+    <string name="home_alerts_no_limit">Tüm uyarı türleri ücretsizdir.</string>
+    <string name="home_service_warning">Kapsülü göstermek için erişilebilirlik hizmetini etkinleştir.</string>
+    <string name="home_accessibility_banner">Kapsülü kullanmak için erişilebilirlik hizmetini etkinleştir.</string>
+    <string name="home_enable_service">Etkinleştir</string>
+    <string name="home_media_subtitle">Kapak görseli, başlık, ilerleme ve oynatma denetimleri</string>
+    <string name="home_group_battery">Pil ve güç</string>
+    <string name="home_group_network">Ağ ve sinyal</string>
+    <string name="home_group_bluetooth_usb">Bluetooth ve USB</string>
+    <string name="home_group_sound_screen">Ses ve ekran</string>
+    <string name="home_group_privacy">Gizlilik</string>
+    <string name="home_group_apps">Uygulamalar</string>
+    <string name="home_group_media">Medya ve müzik</string>
+    <string name="home_back">Geri</string>
+    <string name="home_ongoing_title">Canlı etkinlikler</string>
+    <string name="home_ongoing_description">Gezinme, aramalar ve zamanlayıcılar, bildirimleri etkin olduğu sürece kapsülde kalır.</string>
+    <string name="home_ongoing_enabled">Canlı etkinlikleri göster</string>
+    <string name="home_ongoing_sample_title">Rota devam ediyor</string>
+    <string name="home_ongoing_sample_detail">Sonraki dönüş 400 m sonra</string>
+    <string name="home_ongoing_customize">Canlı etkinlikleri özelleştir</string>
+    <string name="home_ongoing_close">Kategorileri gizle</string>
+    <string name="home_ongoing_navigation">Gezinme</string>
+    <string name="home_ongoing_calls">Devam eden aramalar</string>
+    <string name="home_ongoing_timers">Zamanlayıcılar ve kronometreler</string>
+    <string name="home_ongoing_other">Diğer kalıcı bildirimler</string>
+    <string name="home_ongoing_other_hint">İsteğe bağlıdır. Sistem ve arka plan görevleri de görünebilir.</string>
+    <string name="home_ongoing_transfer_hint">Dosya aktarımları ve müzik, özel Halo ve medya entegrasyonlarını kullanmaya devam eder.</string>
+    <string name="home_ongoing_running">Şu anda: %1$s</string>
+    <string name="home_ongoing_idle">Etkin canlı olay yok. Aşağıdaki önizleme bir demodur.</string>
+    <string name="home_ongoing_collapsed">Daraltılmış</string>
+    <string name="home_ongoing_expanded">Genişletilmiş</string>
+    <string name="home_ongoing_accent">Canlı kart vurgu rengi</string>
+    <string name="home_ongoing_accent_theme">Tema</string>
+    <string name="home_ongoing_accent_blue">Mavi</string>
+    <string name="home_ongoing_accent_violet">Mor</string>
+    <string name="home_ongoing_accent_mint">Nane yeşili</string>
+</resources>

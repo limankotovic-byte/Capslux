@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_status_disabled">꺼짐</string>
+    <string name="home_status_permission_needed">권한 필요</string>
+    <string name="home_status_active">활성</string>
+    <string name="home_preview_expanded">카드 펼쳐짐</string>
+    <string name="home_preview_collapsed_hint">미리보기를 눌러 펼치기</string>
+    <string name="home_alerts_section">알림</string>
+    <string name="home_alerts_hint">이벤트를 선택해 모양과 표시 시간을 설정하세요.</string>
+    <string name="home_alerts_enabled_count">켜진 알림: %2$d개 중 %1$d개</string>
+    <string name="home_alerts_no_limit">모든 알림 유형을 무료로 사용할 수 있습니다.</string>
+    <string name="home_service_warning">캡슐을 표시하려면 접근성 서비스를 활성화하세요.</string>
+    <string name="home_accessibility_banner">캡슐을 사용하려면 접근성 서비스를 활성화하세요.</string>
+    <string name="home_enable_service">켜기</string>
+    <string name="home_media_subtitle">앨범 표지, 제목, 진행률 및 재생 제어</string>
+    <string name="home_group_battery">배터리 및 전원</string>
+    <string name="home_group_network">네트워크 및 신호</string>
+    <string name="home_group_bluetooth_usb">Bluetooth 및 USB</string>
+    <string name="home_group_sound_screen">소리 및 화면</string>
+    <string name="home_group_privacy">개인정보 보호</string>
+    <string name="home_group_apps">앱</string>
+    <string name="home_group_media">미디어 및 음악</string>
+    <string name="home_back">뒤로</string>
+    <string name="home_ongoing_title">실시간 활동</string>
+    <string name="home_ongoing_description">내비게이션, 통화, 타이머는 해당 알림이 활성 상태인 동안 캡슐에 계속 표시됩니다.</string>
+    <string name="home_ongoing_enabled">실시간 활동 표시</string>
+    <string name="home_ongoing_sample_title">경로 안내 중</string>
+    <string name="home_ongoing_sample_detail">400m 후 회전</string>
+    <string name="home_ongoing_customize">실시간 이벤트 맞춤 설정</string>
+    <string name="home_ongoing_close">카테고리 숨기기</string>
+    <string name="home_ongoing_navigation">내비게이션</string>
+    <string name="home_ongoing_calls">통화 중</string>
+    <string name="home_ongoing_timers">타이머 및 스톱워치</string>
+    <string name="home_ongoing_other">기타 상시 알림</string>
+    <string name="home_ongoing_other_hint">선택 사항입니다. 시스템 및 백그라운드 작업도 표시될 수 있습니다.</string>
+    <string name="home_ongoing_transfer_hint">파일 전송과 음악은 기존의 전용 Halo 및 미디어 연동을 계속 사용합니다.</string>
+    <string name="home_ongoing_running">현재: %1$s</string>
+    <string name="home_ongoing_idle">활성 실시간 이벤트가 없습니다. 아래 미리보기는 데모입니다.</string>
+    <string name="home_ongoing_collapsed">접힘</string>
+    <string name="home_ongoing_expanded">펼쳐짐</string>
+    <string name="home_ongoing_accent">실시간 카드 강조색</string>
+    <string name="home_ongoing_accent_theme">테마</string>
+    <string name="home_ongoing_accent_blue">파랑</string>
+    <string name="home_ongoing_accent_violet">보라</string>
+    <string name="home_ongoing_accent_mint">민트</string>
+</resources>

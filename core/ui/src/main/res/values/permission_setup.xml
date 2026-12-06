@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_access_title">Allow accessibility access?</string>
+    <string name="setup_access_body">Capslux uses Accessibility to draw the island over other apps and identify the active app and window or touch events so the island can hide or collapse. Android grants this service the ability to access window contents. You can decline or revoke access in Android Settings. Notification previews require separate notification access.</string>
+    <string name="setup_access_accept">I agree — open settings</string>
+    <string name="setup_access_decline">Not now</string>
+    <string name="setup_restricted_title">Android refuses to enable access?</string>
+    <string name="setup_restricted_body">If Android shows a Restricted settings warning, follow these steps only if you trust this app and its installation source. Otherwise leave access disabled.</string>
+    <string name="setup_background_title">Background reliability (optional)</string>
+    <string name="setup_app_info">Open app info</string>
+    <string name="setup_open_manually">Open Android Settings and search for Capslux manually.</string>
+    <string name="setup_oem_xiaomi">MIUI / HyperOS: look for Background autostart in Apps or Security. In the app battery settings, consider No restrictions if the island stops unexpectedly. Menu names vary by version.</string>
+    <string name="setup_oem_coloros">ColorOS / realme UI / OxygenOS: look for Auto launch and Allow background activity in Apps or Battery usage if the island stops. Menu names vary by version.</string>
+    <string name="setup_oem_vivo">Funtouch OS / OriginOS: look for Autostart in iManager or Apps and background power consumption in Battery settings if the island stops.</string>
+    <string name="setup_oem_samsung">One UI: if the island stops, open App info → Battery and select Unrestricted if available. In Settings → Battery (or Battery and device care) → Background usage limits, remove Capslux from Sleeping and Deep sleeping apps. If necessary, add it to Never auto sleeping apps. This may increase battery use; names vary by One UI version.</string>
+    <string name="setup_oem_huawei">EMUI / MagicOS: if the island stops, look for App launch in Battery or Apps, and allow background activity and auto-launch for Capslux if available.</string>
+    <string name="setup_oem_transsion">HiOS / XOS / itel: check App info → Battery and search for Autostart or background management if the island stops.</string>
+    <string name="setup_oem_generic">Android: if the island stops, check App info → Battery and background usage. Some devices have extra vendor settings. Change only the settings you need.</string>
+    <string name="setup_restricted_samsung_title">Samsung · Restricted settings</string>
+    <string name="setup_restricted_step_open">1. Open the Capslux app info page.</string>
+    <string name="setup_restricted_step_samsung">2. Tap the three-dot menu (More options) in the upper-right corner, select Allow restricted settings and confirm with your screen lock if asked.</string>
+    <string name="setup_restricted_step_generic">2. Open the More menu (three dots), select Allow restricted settings and confirm if asked. The menu can vary by device.</string>
+    <string name="setup_restricted_step_return">3. Return to Capslux and open the missing permission below. Enable Capslux in Android settings and return here to check its status.</string>
+    <string name="setup_retry_accessibility">Open Accessibility settings</string>
+    <string name="setup_retry_listener">Open notification access</string>
+    <string name="setup_restricted_missing">No menu item? First try opening the permission normally. If Android shows the warning but the option is still missing, use a trusted installation source or contact support. Keep Play Protect enabled.</string>
+</resources>

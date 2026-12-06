@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_icon_title">Icona dell’app</string>
+    <string name="app_icon_subtitle">Scegli l’icona mostrata nella schermata Home</string>
+    <string name="app_icon_current">Icona attuale</string>
+    <string name="app_icon_default">Predefinita</string>
+    <string name="app_icon_gallery">Icone disponibili</string>
+    <string name="app_icon_selected">✓ Selezionata</string>
+    <string name="app_icon_choose">Scegli</string>
+    <string name="app_icon_error">Impossibile cambiare l’icona. Riprova.</string>
+    <string name="app_icon_launcher_hint">Il launcher potrebbe aggiornare l’icona in seguito. Se necessario, aggiungila di nuovo alla schermata Home. Il tema e le impostazioni della capsula non cambiano.</string>
+</resources>

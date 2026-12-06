@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="overlay_charge_fast">Fast charging (est.)</string>
+    <string name="overlay_charge_slow">Slow charging (est.)</string>
+    <string name="overlay_charge_normal">Charging</string>
+    <string name="overlay_charge_full">Fully charged</string>
+    <string name="overlay_charge_paused">Charging paused</string>
+</resources>

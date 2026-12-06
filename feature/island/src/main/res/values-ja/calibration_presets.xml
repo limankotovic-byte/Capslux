@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="island_position_defaults">初期設定に戻す</string>
+    <string name="island_position_preset_title">位置調整プリセット</string>
+    <string name="island_position_preset_hint">カメラの位置合わせとカプセルのサイズを保存します。プリセットは設定のバックアップに含まれます。</string>
+    <string name="island_position_preset_saved">プリセットを保存しました。初期設定に戻しても保持されます。</string>
+    <string name="island_position_preset_save">プリセットを保存</string>
+    <string name="island_position_preset_update">プリセットを更新</string>
+    <string name="island_position_preset_restore">保存したプリセットを適用</string>
+    <string name="island_position_preset_delete">プリセットを削除</string>
+</resources>

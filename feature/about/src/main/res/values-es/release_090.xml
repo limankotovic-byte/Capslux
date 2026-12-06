@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_release_090_date">3 de diciembre de 2026</string>
+    <string name="about_090_languages">15 idiomas de interfaz, con traducciones actualizadas en ajustes y tarjetas.</string>
+    <string name="about_090_themes">Todos los temas temáticos y animados, además de los artísticos Sumi Noir, Bauhaus 1923 y Paper Dimension. Animaciones optimizadas.</string>
+    <string name="about_090_controls">Gestos y Quick Dock renovados, calibración de la cámara y posición de la cápsula compacta mejoradas, con ajustes guardados.</string>
+    <string name="about_090_permissions">Selección del icono de la app, guía inicial mejorada y acceso directo a los ajustes de permisos de Android.</string>
+</resources>

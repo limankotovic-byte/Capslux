@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="halo_scene_when">Kiedy Halo jest widoczne</string>
+    <string name="halo_scene_idle">Delikatne światło w spoczynku</string>
+    <string name="halo_scene_idle_hint">Statyczny pierścień, gdy nie ma odpowiedniego aktywnego zdarzenia. Bez fikcyjnego postępu ani ciągłej animacji.</string>
+    <string name="halo_scene_priority">Które zdarzenie zajmuje Halo?</string>
+    <string name="halo_scene_transfer">Najpierw transfery</string>
+    <string name="halo_scene_music">Najpierw muzyka</string>
+    <string name="halo_scene_reminder">Najpierw impulsy przypomnień</string>
+    <string name="halo_scene_transfer_hint">Pobieranie i przesyłanie zachowują pierścień. W pozostałych przypadkach muzyka, ładowanie i przypomnienia działają według zwykłych reguł.</string>
+    <string name="halo_scene_music_hint">Odtwarzana muzyka może przejąć pierścień po początkowym przekazaniu kapsuły. Po wstrzymaniu oddaje go ponownie.</string>
+    <string name="halo_scene_reminder_hint">Nieprzeczytane przypomnienie może przejąć pierścień podczas krótkiego impulsu, a potem wraca bieżący transfer.</string>
+    <string name="halo_scene_event_advanced">Zaawansowane efekty zdarzeń</string>
+    <string name="halo_scene_orbit_preview">Podgląd przejścia Orbit</string>
+    <string name="halo_scene_advanced_colors">Zaawansowane palety i gradienty</string>
+    <string name="halo_scene_transition">Przejście przy aparacie</string>
+    <string name="halo_scene_orbit">Orbit</string>
+    <string name="halo_scene_liquid">Liquid Morph</string>
+    <string name="halo_scene_legacy">Classic Fusion</string>
+    <string name="halo_scene_liquid_hint">Istniejący pierścień rośnie do krawędzi kapsuły i wraca do aparatu podczas zamykania.</string>
+    <string name="halo_scene_legacy_hint">Użyj wcześniejszych ustawień łączenia i zanikania.</string>
+    <string name="halo_scene_transition_preview">Podgląd przejścia na żywo</string>
+    <string name="halo_scene_gallery_hint">Dotknij pierścienia, aby odtworzyć próbkę.</string>
+    <string name="halo_scene_fit_camera">Dopasuj do skalibrowanego konturu aparatu</string>
+    <string name="halo_scene_fit_camera_hint">Używa konturu aparatu kapsuły bez odstępu. Wyłącz, aby ręcznie ustawić promień i odstęp. Poświata i grubość nadal są regulowane.</string>
+    <string name="halo_scene_ripple">Ripple</string>
+    <string name="halo_scene_particles">Particles</string>
+    <string name="halo_scene_ripple_hint">Delikatne fale towarzyszą przejściu kapsuły, a następnie wracają do obiektywu.</string>
+    <string name="halo_scene_particles_hint">Fragmenty światła poruszają się w stronę kapsuły i z powrotem wraz z nią.</string>
+</resources>

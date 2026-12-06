@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="island_position_waterdrop">水滴型ノッチ（中央）</string>
+    <string name="island_position_waterdrop_hint">画面の上端中央に固定します。アイランドは左右対称に開き、Halo は V 字型になります。</string>
+    <string name="halo_waterdrop_auto">水滴型ノッチでは V 字型が自動選択されます。円形のトランジション設定はパンチホール用に保持されます。</string>
+</resources>

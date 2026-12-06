@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="island_position_waterdrop">Tropfen-Notch (Mitte)</string>
+    <string name="island_position_waterdrop_hint">Feste Mitte, bündig mit dem Displayrand. Die Insel öffnet symmetrisch, Halo nutzt eine V-Kontur.</string>
+    <string name="halo_waterdrop_auto">Bei der Tropfen-Notch wird die V-Kontur automatisch gewählt. Kreisförmige Übergänge bleiben für die Lochkamera gespeichert.</string>
+</resources>

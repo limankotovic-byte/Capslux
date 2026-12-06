@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="behavior_flow_subtitle">Prostszy sposób sterowania kapsułą</string>
+    <string name="behavior_flow_tap">Stuknij</string>
+    <string name="behavior_flow_left">Przesuń w lewo</string>
+    <string name="behavior_flow_right">Przesuń w prawo</string>
+    <string name="behavior_flow_tutorial">Kapsuła, Halo i aparat współdzielą przypisania gestów. Wybierz stan do podglądu. Przytrzymanie zawsze otwiera historię powiadomień.</string>
+    <string name="behavior_flow_custom">Własne gesty</string>
+    <string name="behavior_flow_music">Gesty muzyczne</string>
+    <string name="behavior_flow_music_hint">Gdy Halo jest wyłączone, a kapsuła odtwarza muzykę, przesunięcia zmieniają utwory. W innych przypadkach działają wybrane akcje.</string>
+    <string name="behavior_flow_fallback">Poza odtwarzaniem muzyki (lub przy wyłączonych gestach muzycznych)</string>
+    <string name="behavior_flow_dock_hint">Wybierz skróty do Quick Dock. Przypisz Quick Dock do dowolnego konfigurowalnego gestu.</string>
+    <string name="behavior_flow_selected">Wybrano</string>
+    <string name="behavior_gesture_triple_tap">Potrójne stuknięcie</string>
+    <string name="behavior_camera_touch">Dotyk aparatu</string>
+    <string name="behavior_camera_touch_hint">Używaj gestów w pobliżu aparatu nawet przy ukrytej kapsule.</string>
+    <string name="behavior_history_fixed">Historia powiadomień</string>
+    <string name="behavior_halo_swipes">Halo jest włączone. Przesunięcia wykonują wybrane akcje; stuknij pierścień, aby sterować multimediami.</string>
+    <string name="behavior_scene_capsule">Kapsuła</string>
+    <string name="behavior_scene_camera">Aparat</string>
+    <string name="behavior_guide_state">1 · Wybierz stan aparatu</string>
+    <string name="behavior_guide_gesture">2 · Wybierz gest</string>
+    <string name="behavior_dock_capacity">%1$d z %2$d skrótów</string>
+    <string name="behavior_dock_add">Dodaj skrót</string>
+    <string name="behavior_short_tap">Stuknij</string>
+    <string name="behavior_short_double">2 stuknięcia</string>
+    <string name="behavior_short_triple">3 stuknięcia</string>
+    <string name="behavior_short_hold">Przytrzymaj</string>
+    <string name="behavior_short_left">Lewo</string>
+    <string name="behavior_short_right">Prawo</string>
+    <string name="behavior_app_search">Znajdź aplikację</string>
+    <string name="behavior_apps_loading">Wczytywanie aplikacji…</string>
+    <string name="behavior_apps_empty">Brak pasujących aplikacji</string>
+    <string name="behavior_app_window_title">Wybierz aplikację</string>
+</resources>

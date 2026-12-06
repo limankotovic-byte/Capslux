@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rules_screen_title">Règles</string>
+    <string name="rules_screen_subtitle">L’ACTION DÉPEND DE LA SITUATION</string>
+    <string name="rules_screen_hint">Lorsqu’un geste est associé à Règles, la première règle correspondante, de haut en bas, est exécutée. Les exécutions figurent dans le journal.</string>
+    <string name="rules_empty">Aucune règle pour le moment. Ajoutez la première, par exemple « si en charge → Lampe torche ».</string>
+    <string name="rules_add">Ajouter une règle</string>
+    <string name="rules_editor_new_title">Nouvelle règle</string>
+    <string name="rules_editor_title">Règle</string>
+    <string name="rules_editor_subtitle">LA RÈGLE S’ADAPTE À LA SITUATION</string>
+    <string name="rules_editor_name_label">Nom (facultatif)</string>
+    <string name="rules_editor_conditions_hint">Les conditions sont liées par « et ». Une règle sans condition s’exécute toujours ; placez-la en dernier.</string>
+    <string name="rules_editor_action_choose">Choisir une action</string>
+    <string name="rules_editor_action">Action : %1$s</string>
+    <string name="rules_editor_save">Enregistrer</string>
+    <string name="rules_editor_delete">Supprimer la règle</string>
+    <string name="rules_editor_remove_condition">Supprimer la condition</string>
+    <string name="rules_editor_add_app">Application</string>
+    <string name="rules_editor_add_time">Heure</string>
+    <string name="rules_editor_add_state">État</string>
+    <string name="rules_editor_time_hint">Heure au format 09:00-18:00. Si la fin précède le début, la règle couvre la nuit (22:00-06:00).</string>
+    <string name="rules_editor_time_start">Début</string>
+    <string name="rules_editor_time_end">Fin</string>
+    <string name="rules_editor_done">Terminé</string>
+    <string name="rules_error_no_action">Choisissez une action pour la règle.</string>
+    <string name="rules_error_no_app">Choisissez une application pour la condition.</string>
+    <string name="rules_error_bad_time">La condition horaire doit respecter le format 09:00-18:00.</string>
+    <string name="rules_error_no_state">Choisissez un état pour la condition.</string>
+    <string name="rules_otherwise">Sinon</string>
+    <string name="rules_otherwise_hint">Lorsqu’aucune règle du geste ne correspond</string>
+    <string name="rules_use_shared">Utiliser les règles communes</string>
+    <string name="rules_error_need_condition">Ajoutez une condition ou configurez l’action de remplacement.</string>
+</resources>

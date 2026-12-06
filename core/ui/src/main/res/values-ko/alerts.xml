@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alerts_group_enabled_count">켜짐: %1$d / %2$d</string>
+    <string name="alerts_duration_seconds">%1$d초</string>
+    <string name="alerts_disabled">꺼짐</string>
+    <string name="alerts_permission_needed">권한 필요</string>
+    <string name="alerts_open_settings">알림 설정 열기</string>
+    <string name="alerts_expand_group">그룹 펼치기</string>
+    <string name="alerts_collapse_group">그룹 접기</string>
+</resources>

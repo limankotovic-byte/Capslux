@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="behavior_flow_subtitle">Die Kapsel einfacher steuern</string>
+    <string name="behavior_flow_tap">Tippen</string>
+    <string name="behavior_flow_left">Nach links wischen</string>
+    <string name="behavior_flow_right">Nach rechts wischen</string>
+    <string name="behavior_flow_tutorial">Kapsel, Halo und Kamera teilen sich die Gestenzuweisungen. Wähle einen Zustand für die Vorschau. Gedrückthalten öffnet immer den Benachrichtigungsverlauf.</string>
+    <string name="behavior_flow_custom">Eigene Gesten</string>
+    <string name="behavior_flow_music">Musikgesten</string>
+    <string name="behavior_flow_music_hint">Wenn Halo deaktiviert ist und Musik in der Kapsel läuft, wechseln Wischgesten den Titel. Sonst gelten deine gewählten Aktionen.</string>
+    <string name="behavior_flow_fallback">Außerhalb der Musikwiedergabe (oder bei deaktivierten Musikgesten)</string>
+    <string name="behavior_flow_dock_hint">Wähle Verknüpfungen für Quick Dock. Weise Quick Dock einer beliebigen anpassbaren Geste zu.</string>
+    <string name="behavior_flow_selected">Ausgewählt</string>
+    <string name="behavior_gesture_triple_tap">Dreimal tippen</string>
+    <string name="behavior_camera_touch">Kameraberührung</string>
+    <string name="behavior_camera_touch_hint">Nutze Gesten nahe der Kamera auch bei ausgeblendeter Kapsel.</string>
+    <string name="behavior_history_fixed">Benachrichtigungsverlauf</string>
+    <string name="behavior_halo_swipes">Halo ist aktiviert. Wischgesten führen deine gewählten Aktionen aus; tippe auf den Ring für die Mediensteuerung.</string>
+    <string name="behavior_scene_capsule">Kapsel</string>
+    <string name="behavior_scene_camera">Kamera</string>
+    <string name="behavior_guide_state">1 · Kamerazustand wählen</string>
+    <string name="behavior_guide_gesture">2 · Geste wählen</string>
+    <string name="behavior_dock_capacity">%1$d von %2$d Verknüpfungen</string>
+    <string name="behavior_dock_add">Verknüpfung hinzufügen</string>
+    <string name="behavior_short_tap">Tippen</string>
+    <string name="behavior_short_double">2-mal tippen</string>
+    <string name="behavior_short_triple">3-mal tippen</string>
+    <string name="behavior_short_hold">Halten</string>
+    <string name="behavior_short_left">Links</string>
+    <string name="behavior_short_right">Rechts</string>
+    <string name="behavior_app_search">App suchen</string>
+    <string name="behavior_apps_loading">Apps werden geladen…</string>
+    <string name="behavior_apps_empty">Keine passenden Apps</string>
+    <string name="behavior_app_window_title">App auswählen</string>
+</resources>

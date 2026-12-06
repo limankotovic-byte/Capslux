@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rules_screen_title">Правила</string>
+    <string name="rules_screen_subtitle">ДІЯ ЗАЛЕЖИТЬ ВІД СИТУАЦІЇ</string>
+    <string name="rules_screen_hint">Коли жесту призначено дію «Правила», виконується перше відповідне правило згори. Спрацювання записуються в журнал.</string>
+    <string name="rules_empty">Поки немає правил. Додайте перше, наприклад «якщо заряджається → Ліхтарик».</string>
+    <string name="rules_add">Додати правило</string>
+    <string name="rules_editor_new_title">Нове правило</string>
+    <string name="rules_editor_title">Правило</string>
+    <string name="rules_editor_subtitle">ПРАВИЛО ДІЄ ЗАЛЕЖНО ВІД СИТУАЦІЇ</string>
+    <string name="rules_editor_name_label">Назва (необов’язково)</string>
+    <string name="rules_editor_conditions_hint">Умови поєднуються сполучником «і». Правило без умов спрацьовує завжди, тому розмістіть його останнім.</string>
+    <string name="rules_editor_action_choose">Вибрати дію</string>
+    <string name="rules_editor_action">Дія: %1$s</string>
+    <string name="rules_editor_save">Зберегти</string>
+    <string name="rules_editor_delete">Видалити правило</string>
+    <string name="rules_editor_remove_condition">Видалити умову</string>
+    <string name="rules_editor_add_app">Застосунок</string>
+    <string name="rules_editor_add_time">Час</string>
+    <string name="rules_editor_add_state">Стан</string>
+    <string name="rules_editor_time_hint">Час у форматі 09:00-18:00. Якщо кінець раніше за початок, правило діє вночі (22:00-06:00).</string>
+    <string name="rules_editor_time_start">Початок</string>
+    <string name="rules_editor_time_end">Кінець</string>
+    <string name="rules_editor_done">Готово</string>
+    <string name="rules_error_no_action">Виберіть дію для правила.</string>
+    <string name="rules_error_no_app">Виберіть застосунок для умови.</string>
+    <string name="rules_error_bad_time">Час умови має бути у форматі 09:00-18:00.</string>
+    <string name="rules_error_no_state">Виберіть стан для умови.</string>
+    <string name="rules_otherwise">Інакше</string>
+    <string name="rules_otherwise_hint">Коли жодне правило жесту не відповідає умовам</string>
+    <string name="rules_use_shared">Використовувати спільні правила</string>
+    <string name="rules_error_need_condition">Додайте умову або налаштуйте дію «Інакше».</string>
+</resources>

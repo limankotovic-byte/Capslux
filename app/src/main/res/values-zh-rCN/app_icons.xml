@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_icon_title">应用图标</string>
+    <string name="app_icon_subtitle">选择主屏幕上显示的图标</string>
+    <string name="app_icon_current">当前图标</string>
+    <string name="app_icon_default">默认</string>
+    <string name="app_icon_gallery">可用图标</string>
+    <string name="app_icon_selected">✓ 已选择</string>
+    <string name="app_icon_choose">选择</string>
+    <string name="app_icon_error">无法更改图标，请重试。</string>
+    <string name="app_icon_launcher_hint">启动器可能稍后更新图标。如有需要，请重新添加到主屏幕。主题和胶囊设置不会改变。</string>
+</resources>

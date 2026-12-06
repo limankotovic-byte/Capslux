@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="studio_bordeaux_porcelain_hint">Porcelana cereza y cobre</string>
+    <string name="studio_polar_reef_hint">Arrecife azul hielo y corrientes menta</string>
+    <string name="studio_prism_overdrive_hint">Cristal espectral de cuatro colores</string>
+    <string name="studio_matcha_atelier_hint">Arcilla mate orgánica y verdes de té</string>
+    <string name="studio_scarlet_alloy_hint">Aleación cepillada y controles escarlata</string>
+    <string name="studio_opal_aura_hint">Luz nacarada sobre cristal tintado</string>
+    <string name="studio_amber_terminal_hint">Instrumentación ámbar y retícula técnica</string>
+    <string name="studio_paper_circuit_hint">Papel editorial y tinta negra</string>
+    <string name="studio_kintsugi_hint">Laca cerámica con juntas doradas</string>
+    <string name="studio_mochi_clay_hint">Arcilla esculpida de tonos pastel</string>
+    <string name="studio_pop_fiction_hint">Viñetas de cómic y puntos de semitono</string>
+    <string name="studio_thermal_flux_hint">Mapas térmicos y contornos fluidos</string>
+    <string name="studio_copper_relic_hint">Cobre patinado y bordes mecánicos</string>
+    <string name="studio_holographic_chrome_hint">Cromo reflectante y facetas espectrales</string>
+    <string name="studio_cathedral_glass_hint">Vidrios de colores separados por juntas metálicas</string>
+    <string name="studio_bioluminescence_hint">Luz viva y filamentos orgánicos</string>
+    <string name="studio_lava_lounge_hint">Formas fluidas cálidas y bloques de color retro</string>
+    <string name="studio_midnight_bloom_hint">Pétalos nocturnos de terciopelo y finas nervaduras</string>
+    <string name="studio_collections_title">Colecciones</string>
+    <string name="studio_collection_standard">Estándar</string>
+    <string name="studio_collection_premium">Premium</string>
+    <string name="studio_collection_art_house">Arte</string>
+    <string name="studio_collection_unusual">Inusuales</string>
+    <string name="studio_collection_standard_subtitle">Esenciales para el día a día</string>
+    <string name="studio_collection_premium_subtitle">Materiales y luz</string>
+    <string name="studio_collection_art_house_subtitle">Ediciones artísticas</string>
+    <string name="studio_collection_unusual_subtitle">Colores inesperados</string>
+    <string name="studio_collection_count">Temas: %1$d</string>
+    <string name="studio_sakura_reverie_hint">Sakura en flor, luz estelar y cristal perlado esculpido</string>
+    <string name="studio_collection_thematic">Temáticos</string>
+    <string name="studio_collection_thematic_subtitle">Mundos originales</string>
+    <string name="studio_scene_motion">Arte vivo</string>
+    <string name="studio_scene_static">Estático</string>
+    <string name="studio_scene_eco">Ahorro</string>
+    <string name="studio_scene_full">Completo</string>
+    <string name="studio_midnight_snowfall_hint">Luna dorada, luces festivas y nieve acumulada que responde al tacto</string>
+    <string name="studio_rain_veil_hint">Ciudad lluviosa, cristal mojado, gotas deslizantes y controles de burbuja líquida</string>
+</resources>

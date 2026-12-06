@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_access_title">Izinkan akses aksesibilitas?</string>
+    <string name="setup_access_body">Capslux menggunakan aksesibilitas untuk menggambar island di atas aplikasi lain dan mengenali aplikasi aktif serta peristiwa jendela atau sentuhan agar island dapat disembunyikan atau diciutkan. Android memberi layanan ini kemampuan mengakses isi jendela. Anda dapat menolak atau mencabut akses di Setelan Android. Pratinjau notifikasi memerlukan akses notifikasi terpisah.</string>
+    <string name="setup_access_accept">Setuju, buka setelan</string>
+    <string name="setup_access_decline">Nanti saja</string>
+    <string name="setup_restricted_title">Android menolak mengaktifkan akses?</string>
+    <string name="setup_restricted_body">Jika Android menampilkan peringatan setelan terbatas, ikuti langkah ini hanya jika Anda memercayai aplikasi dan sumber pemasangannya. Jika tidak, biarkan akses nonaktif.</string>
+    <string name="setup_background_title">Keandalan di latar belakang (opsional)</string>
+    <string name="setup_app_info">Buka info aplikasi</string>
+    <string name="setup_open_manually">Buka Setelan Android dan cari Capslux secara manual.</string>
+    <string name="setup_oem_xiaomi">MIUI / HyperOS: cari mulai otomatis di latar belakang pada Aplikasi atau Keamanan. Jika island berhenti tiba-tiba, pertimbangkan opsi Tanpa batasan di setelan baterai aplikasi. Nama menu berbeda menurut versi.</string>
+    <string name="setup_oem_coloros">ColorOS / realme UI / OxygenOS: jika island berhenti, cari Mulai otomatis dan Izinkan aktivitas latar belakang pada Aplikasi atau Penggunaan baterai. Nama menu berbeda menurut versi.</string>
+    <string name="setup_oem_vivo">Funtouch OS / OriginOS: jika island berhenti, cari Mulai otomatis di iManager atau Aplikasi serta konsumsi daya latar belakang di setelan Baterai.</string>
+    <string name="setup_oem_samsung">One UI: jika island berhenti, buka Info aplikasi → Baterai dan pilih Tidak dibatasi jika tersedia. Di Setelan → Baterai (atau Perawatan perangkat dan baterai) → Batas penggunaan latar belakang, keluarkan Capslux dari aplikasi tidur dan tidur lelap. Bila perlu, tambahkan ke aplikasi yang tidak pernah ditidurkan otomatis. Konsumsi baterai dapat meningkat; nama menu berbeda menurut versi One UI.</string>
+    <string name="setup_oem_huawei">EMUI / MagicOS: jika island berhenti, cari Peluncuran aplikasi di Baterai atau Aplikasi, lalu izinkan aktivitas latar belakang dan mulai otomatis untuk Capslux jika tersedia.</string>
+    <string name="setup_oem_transsion">HiOS / XOS / itel: jika island berhenti, periksa Info aplikasi → Baterai dan cari Mulai otomatis atau pengelolaan latar belakang.</string>
+    <string name="setup_oem_generic">Android: jika island berhenti, periksa Info aplikasi → Baterai dan penggunaan latar belakang. Beberapa perangkat memiliki setelan tambahan dari produsen. Ubah hanya setelan yang diperlukan.</string>
+    <string name="setup_restricted_samsung_title">Samsung · Setelan terbatas</string>
+    <string name="setup_restricted_step_open">1. Buka halaman info aplikasi Capslux.</string>
+    <string name="setup_restricted_step_samsung">2. Ketuk menu tiga titik (Opsi lainnya) di sudut kanan atas, pilih Izinkan setelan terbatas dan konfirmasi dengan kunci layar jika diminta.</string>
+    <string name="setup_restricted_step_generic">2. Buka menu Lainnya (tiga titik), pilih Izinkan setelan terbatas dan konfirmasi jika diminta. Menu dapat berbeda menurut perangkat.</string>
+    <string name="setup_restricted_step_return">3. Kembali ke Capslux dan buka izin yang belum diberikan di bawah. Aktifkan Capslux di Setelan Android, lalu kembali ke sini untuk memeriksa statusnya.</string>
+    <string name="setup_retry_accessibility">Buka setelan aksesibilitas</string>
+    <string name="setup_retry_listener">Buka akses notifikasi</string>
+    <string name="setup_restricted_missing">Menu tidak ada? Coba buka izin seperti biasa terlebih dahulu. Jika Android menampilkan peringatan tetapi opsi tetap tidak ada, gunakan sumber pemasangan tepercaya atau hubungi dukungan. Biarkan Play Protect aktif.</string>
+</resources>

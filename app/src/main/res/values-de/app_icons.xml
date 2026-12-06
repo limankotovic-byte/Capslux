@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_icon_title">App-Symbol</string>
+    <string name="app_icon_subtitle">Wähle das Symbol auf deinem Startbildschirm</string>
+    <string name="app_icon_current">Aktuelles Symbol</string>
+    <string name="app_icon_default">Standard</string>
+    <string name="app_icon_gallery">Verfügbare Symbole</string>
+    <string name="app_icon_selected">✓ Ausgewählt</string>
+    <string name="app_icon_choose">Auswählen</string>
+    <string name="app_icon_error">Symbol konnte nicht geändert werden. Versuche es erneut.</string>
+    <string name="app_icon_launcher_hint">Dein Launcher aktualisiert das Symbol möglicherweise später. Füge es bei Bedarf erneut zum Startbildschirm hinzu. Design und Kapseleinstellungen bleiben unverändert.</string>
+</resources>

@@ -1,0 +1,24 @@
+Capslux
+Copyright 2026 the Capslux contributors
+
+Capslux is licensed under Apache License 2.0. See LICENSE.
+
+Third-party software is provided under its own licenses. See
+THIRD_PARTY_LICENSES.md for project sources and license identifiers, and
+licenses/Apache-2.0.txt for the Apache license text. The APK contains the
+resolved runtime dependency inventory and the original bundled font notices.
+
+AndroidX / Jetpack, Kotlin and KotlinX, Material Icons Extended,
+Guava ListenableFuture, Okio, JetBrains annotations, JSpecify and KotlinX AtomicFU:
+Apache License 2.0, except the repackaged DataStore Protobuf runtime:
+BSD-3-Clause, Copyright 2008 Google Inc. See
+licenses/Protobuf-BSD-3-Clause.txt. Preserve upstream copyright and NOTICE files.
+
+Bundled fonts: Comfortaa, Exo 2, JetBrains Mono and Unbounded:
+SIL Open Font License 1.1. Original notices and license texts are preserved
+in core/render/src/main/assets/kapslux-fonts/licenses/.
+
+Development-only tools are listed separately in THIRD_PARTY_LICENSES.md.
+They are not application runtime dependencies.
+
+Nothing here changes the licensing of third-party components.

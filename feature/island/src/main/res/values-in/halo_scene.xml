@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="halo_scene_when">Kapan Halo terlihat</string>
+    <string name="halo_scene_idle">Cahaya tenang saat tidak aktif</string>
+    <string name="halo_scene_idle_hint">Cincin statis saat tidak ada peristiwa yang memenuhi syarat. Tanpa progres palsu atau animasi terus-menerus.</string>
+    <string name="halo_scene_priority">Peristiwa mana yang menguasai Halo?</string>
+    <string name="halo_scene_transfer">Transfer dahulu</string>
+    <string name="halo_scene_music">Musik dahulu</string>
+    <string name="halo_scene_reminder">Pulsa pengingat dahulu</string>
+    <string name="halo_scene_transfer_hint">Unduhan dan transfer mempertahankan cincin. Selain itu, musik, pengisian daya, dan pengingat mengikuti aturan biasa.</string>
+    <string name="halo_scene_music_hint">Musik yang diputar dapat mengambil alih dari transfer setelah peralihan kapsul awal. Pemutar yang dijeda kembali melepas cincin.</string>
+    <string name="halo_scene_reminder_hint">Pengingat belum dibaca dapat mengambil cincin selama pulsa singkatnya, lalu transfer saat ini dilanjutkan.</string>
+    <string name="halo_scene_event_advanced">Efek lanjutan per peristiwa</string>
+    <string name="halo_scene_orbit_preview">Pratinjau transisi Orbit</string>
+    <string name="halo_scene_advanced_colors">Palet dan gradien lanjutan</string>
+    <string name="halo_scene_transition">Transisi kamera</string>
+    <string name="halo_scene_orbit">Orbit</string>
+    <string name="halo_scene_liquid">Liquid Morph</string>
+    <string name="halo_scene_legacy">Classic Fusion</string>
+    <string name="halo_scene_liquid_hint">Cincin yang ada mengembang menjadi tepi kapsul dan kembali ke kamera saat menutup.</string>
+    <string name="halo_scene_legacy_hint">Gunakan setelan fusi dan pemudaran sebelumnya.</string>
+    <string name="halo_scene_transition_preview">Pratinjau transisi langsung</string>
+    <string name="halo_scene_gallery_hint">Ketuk cincin untuk menganimasikan sampelnya.</string>
+    <string name="halo_scene_fit_camera">Ikuti kontur kamera terkalibrasi</string>
+    <string name="halo_scene_fit_camera_hint">Gunakan kontur kamera kapsul tanpa celah. Nonaktifkan untuk mengatur radius dan jarak secara manual. Cahaya dan ketebalan tetap dapat diatur.</string>
+    <string name="halo_scene_ripple">Ripple</string>
+    <string name="halo_scene_particles">Particles</string>
+    <string name="halo_scene_ripple_hint">Gelombang lembut mengikuti peralihan kapsul, lalu kembali ke lensa.</string>
+    <string name="halo_scene_particles_hint">Pecahan cahaya bergerak ke arah kapsul dan kembali mengikuti gerakannya.</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="halo_scene_when">Halo 显示条件</string>
+    <string name="halo_scene_idle">空闲微光</string>
+    <string name="halo_scene_idle_hint">没有符合条件的活动事件时显示静态圆环。不显示虚假进度，也不持续播放动画。</string>
+    <string name="halo_scene_priority">哪个事件占用 Halo？</string>
+    <string name="halo_scene_transfer">传输优先</string>
+    <string name="halo_scene_music">音乐优先</string>
+    <string name="halo_scene_reminder">提醒脉冲优先</string>
+    <string name="halo_scene_transfer_hint">下载和传输占用圆环。其他情况下，音乐、充电和提醒遵循各自规则。</string>
+    <string name="halo_scene_music_hint">音乐播放时可在胶囊交接后接管传输圆环。暂停后让出圆环。</string>
+    <string name="halo_scene_reminder_hint">未读提醒在短暂脉冲期间可占用圆环，随后恢复当前传输。</string>
+    <string name="halo_scene_event_advanced">高级事件效果</string>
+    <string name="halo_scene_orbit_preview">Orbit 过渡预览</string>
+    <string name="halo_scene_advanced_colors">高级配色与渐变</string>
+    <string name="halo_scene_transition">摄像头过渡</string>
+    <string name="halo_scene_orbit">Orbit</string>
+    <string name="halo_scene_liquid">Liquid Morph</string>
+    <string name="halo_scene_legacy">Classic Fusion</string>
+    <string name="halo_scene_liquid_hint">现有圆环扩展成胶囊边缘，关闭时返回摄像头。</string>
+    <string name="halo_scene_legacy_hint">使用原有融合与淡入淡出设置。</string>
+    <string name="halo_scene_transition_preview">实时过渡预览</string>
+    <string name="halo_scene_gallery_hint">点击圆环播放示例动画。</string>
+    <string name="halo_scene_fit_camera">贴合已校准的摄像头轮廓</string>
+    <string name="halo_scene_fit_camera_hint">使用胶囊的摄像头轮廓，不留间隙。关闭后可手动调整半径和间距。辉光与厚度仍可调节。</string>
+    <string name="halo_scene_ripple">Ripple</string>
+    <string name="halo_scene_particles">Particles</string>
+    <string name="halo_scene_ripple_hint">柔和波纹跟随胶囊交接，再返回镜头。</string>
+    <string name="halo_scene_particles_hint">光点随胶囊运动向其聚拢，再返回。</string>
+</resources>

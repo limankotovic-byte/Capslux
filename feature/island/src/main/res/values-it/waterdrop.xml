@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="island_position_waterdrop">Notch a goccia (centro)</string>
+    <string name="island_position_waterdrop_hint">Centro fisso, a filo con il bordo dello schermo. L’isola si apre simmetricamente e Halo usa un contorno a V.</string>
+    <string name="halo_waterdrop_auto">Il contorno a V viene selezionato automaticamente per il notch a goccia. Le transizioni circolari restano salvate per la modalità con foro.</string>
+</resources>

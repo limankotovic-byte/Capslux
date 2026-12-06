@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_welcome_title">आपकी स्क्रीन पर Capslux</string>
+    <string name="onboarding_welcome_description">Capslux कैमरे के पास कैप्सूल में चार्जिंग, नेटवर्क, वॉल्यूम और मीडिया की जानकारी दिखाता है। आप किसी भी अनुमति को छोड़ सकते हैं।</string>
+    <string name="onboarding_accessibility_title">सुलभता सेवा</string>
+    <string name="onboarding_accessibility_description">दूसरे ऐप्स के ऊपर कैप्सूल दिखाने के लिए सुलभता सेवा चालू करें।</string>
+    <string name="onboarding_listener_title">सूचनाओं का ऐक्सेस</string>
+    <string name="onboarding_listener_description">संगीत, इवेंट और सूचनाओं की झलक दिखाने के लिए ज़रूरी है। सूचनाओं की सामग्री आपके डिवाइस पर ही रहती है।</string>
+    <string name="onboarding_notifications_title">Android की सूचनाएँ</string>
+    <string name="onboarding_notifications_description">इस अनुमति के बिना भी सेवा चलती रहती है, लेकिन सूचना पैनल में सेवा की सूचना नहीं दिखती।</string>
+    <string name="onboarding_battery_title">बैटरी ऑप्टिमाइज़ेशन</string>
+    <string name="onboarding_battery_description">बैटरी बचाने के लिए फ़ोन बैकग्राउंड सेवाएँ बंद कर सकता है। Capslux को ऑप्टिमाइज़ेशन से बाहर रखने से कैप्सूल चालू रखने में मदद मिलती है।</string>
+    <string name="onboarding_done_title">सब तैयार है</string>
+    <string name="onboarding_done_description">Capslux बाकी अनुमतियाँ तब माँगेगा, जब आप ऐसे अलर्ट चालू करेंगे जिन्हें उनकी ज़रूरत है।</string>
+    <string name="onboarding_progress">चरण %1$d / %2$d</string>
+    <string name="onboarding_permissions_optional">अनुमतियाँ एक-एक करके माँगी जाती हैं। किसी भी अनुमति को छोड़कर बाद में सेट कर सकते हैं।</string>
+    <string name="onboarding_permissions_location">आप सेटिंग्स → अनुमतियाँ में जाकर कभी भी ऐक्सेस की जाँच कर सकते हैं और उसे बदल सकते हैं।</string>
+    <string name="onboarding_start">शुरू करें</string>
+    <string name="onboarding_granted">अनुमति मिली</string>
+    <string name="onboarding_required">अनुमति ज़रूरी है</string>
+    <string name="onboarding_refresh">स्थिति रीफ़्रेश करें</string>
+    <string name="onboarding_skip">छोड़ें</string>
+    <string name="onboarding_next">आगे</string>
+    <string name="onboarding_finish">पूरा करें</string>
+    <string name="onboarding_open_accessibility">सुलभता सेटिंग्स खोलें</string>
+    <string name="onboarding_accessibility_hint">सेवा चालू करने के बाद यहाँ लौटें और स्थिति रीफ़्रेश करें।</string>
+    <string name="onboarding_open_listener">सूचना ऐक्सेस की सेटिंग्स खोलें</string>
+    <string name="onboarding_allow_notifications">सूचनाओं की अनुमति दें</string>
+    <string name="onboarding_open_battery">ऐप्स की सूची खोलें</string>
+</resources>

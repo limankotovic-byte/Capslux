@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_running_notification_title">Powiadomienie o działaniu</string>
+    <string name="settings_running_notification_hint">Wyłącz tę kategorię powiadomień w ustawieniach Androida, aby ukryć stały status. Kapsuła i alerty odzyskiwania pozostaną aktywne.</string>
+</resources>

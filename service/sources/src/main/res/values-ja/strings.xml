@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sources_state_on">オン</string>
+    <string name="sources_state_off">オフ</string>
+    <string name="sources_state_disconnected">切断済み</string>
+    <string name="sources_ringer_silent">サイレント</string>
+    <string name="sources_ringer_vibrate">バイブレーション</string>
+    <string name="sources_ringer_normal">通常</string>
+    <string name="sources_dnd_off">オフ</string>
+    <string name="sources_dnd_total_silence">完全な消音</string>
+    <string name="sources_dnd_alarms_only">アラームのみ</string>
+    <string name="sources_dnd_priority_only">優先通知のみ</string>
+    <string name="sources_sensor_camera">カメラ</string>
+    <string name="sources_sensor_microphone">マイク</string>
+    <string name="sources_usb_mode_file_transfer">ファイル転送</string>
+    <string name="sources_usb_mode_photo_transfer">写真転送</string>
+    <string name="sources_usb_mode_tethering">USB テザリング</string>
+    <string name="sources_usb_mode_midi">MIDI</string>
+    <string name="sources_usb_mode_accessory">アクセサリ</string>
+    <string name="sources_usb_mode_audio_source">音声ソース</string>
+    <string name="sources_usb_mode_network">ネットワーク</string>
+</resources>

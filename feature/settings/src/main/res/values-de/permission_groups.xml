@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_permission_group_core">Unverzichtbar</string>
+    <string name="settings_permission_group_core_hint">Nur erforderlich, um die Insel über anderen Apps anzuzeigen.</string>
+    <string name="settings_permission_group_recommended">Empfohlen</string>
+    <string name="settings_permission_group_recommended_hint">Für Musik, Live-Benachrichtigungen und zuverlässigen Hintergrundbetrieb. Du kannst diese überspringen.</string>
+    <string name="settings_permission_group_optional">Optionale Funktionen</string>
+    <string name="settings_permission_group_optional_hint">Aktiviere nur die gewünschten Funktionen. Die Insel funktioniert auch ohne diese Berechtigungen.</string>
+    <string name="settings_permission_recommended_status">Empfohlen · nicht erteilt</string>
+    <string name="settings_permission_optional_status">Optional · nicht erteilt</string>
+</resources>

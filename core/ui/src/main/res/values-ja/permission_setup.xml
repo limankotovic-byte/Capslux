@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_access_title">ユーザー補助へのアクセスを許可しますか？</string>
+    <string name="setup_access_body">Capslux はユーザー補助機能を使って他のアプリの上にアイランドを描画し、使用中のアプリやウィンドウ、タッチイベントを識別してアイランドを非表示にしたり折りたたんだりします。Android はこのサービスにウィンドウ内容へのアクセス能力を付与します。Android の設定でアクセスを拒否・取り消しできます。通知のプレビューには別途通知へのアクセスが必要です。</string>
+    <string name="setup_access_accept">同意して設定を開く</string>
+    <string name="setup_access_decline">今はしない</string>
+    <string name="setup_restricted_title">Android でアクセスを有効にできない場合</string>
+    <string name="setup_restricted_body">Android に制限付き設定の警告が表示された場合、このアプリとインストール元を信頼できるときだけ以下の手順に従ってください。それ以外の場合はアクセスを無効のままにしてください。</string>
+    <string name="setup_background_title">バックグラウンドでの安定動作（任意）</string>
+    <string name="setup_app_info">アプリ情報を開く</string>
+    <string name="setup_open_manually">Android の設定を開き、Capslux を手動で検索してください。</string>
+    <string name="setup_oem_xiaomi">MIUI / HyperOS：アプリまたはセキュリティからバックグラウンド自動起動を探してください。アイランドが突然停止する場合は、アプリのバッテリー設定で「制限なし」を検討してください。メニュー名はバージョンによって異なります。</string>
+    <string name="setup_oem_coloros">ColorOS / realme UI / OxygenOS：アイランドが停止する場合は、アプリまたはバッテリー使用量から自動起動とバックグラウンド動作の許可を探してください。メニュー名はバージョンによって異なります。</string>
+    <string name="setup_oem_vivo">Funtouch OS / OriginOS：アイランドが停止する場合は、iManager またはアプリから自動起動を、バッテリー設定からバックグラウンドの消費電力管理を探してください。</string>
+    <string name="setup_oem_samsung">One UI：アイランドが停止する場合は、アプリ情報 → バッテリーを開き、可能なら「制限なし」を選択してください。設定 → バッテリー（またはバッテリーとデバイスケア）→ バックグラウンドでの使用制限から、スリープ中・ディープスリープ中のアプリ一覧にある Capslux を削除してください。必要に応じて自動スリープ対象外に追加します。バッテリー消費が増える場合があります。名称はバージョンによって異なります。</string>
+    <string name="setup_oem_huawei">EMUI / MagicOS：アイランドが停止する場合は、バッテリーまたはアプリからアプリ起動を探し、可能なら Capslux のバックグラウンド動作と自動起動を許可してください。</string>
+    <string name="setup_oem_transsion">HiOS / XOS / itel：アイランドが停止する場合は、アプリ情報 → バッテリーを確認し、自動起動またはバックグラウンド管理を探してください。</string>
+    <string name="setup_oem_generic">Android：アイランドが停止する場合は、アプリ情報 → バッテリーとバックグラウンド使用量を確認してください。端末によってはメーカー独自の設定があります。必要な項目だけ変更してください。</string>
+    <string name="setup_restricted_samsung_title">Samsung · 制限付き設定</string>
+    <string name="setup_restricted_step_open">1. Capslux のアプリ情報ページを開きます。</string>
+    <string name="setup_restricted_step_samsung">2. 右上の三点メニュー（その他のオプション）をタップし、「制限付き設定を許可」を選びます。求められた場合は画面ロックで認証します。</string>
+    <string name="setup_restricted_step_generic">2. その他のメニュー（三点）を開き、「制限付き設定を許可」を選び、求められた場合は確認します。メニューは端末によって異なります。</string>
+    <string name="setup_restricted_step_return">3. Capslux に戻り、下にある未許可の項目を開きます。Android の設定で Capslux を有効にし、ここに戻って状態を確認します。</string>
+    <string name="setup_retry_accessibility">ユーザー補助設定を開く</string>
+    <string name="setup_retry_listener">通知へのアクセスを開く</string>
+    <string name="setup_restricted_missing">メニュー項目がない場合は、まず通常の方法で権限を開いてみてください。警告が表示されても項目がない場合は、信頼できるインストール元を利用するかサポートにお問い合わせください。Play Protect は有効にしておいてください。</string>
+</resources>

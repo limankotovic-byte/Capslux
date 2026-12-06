@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="overlay_charge_fast">Pengisian cepat (perkiraan)</string>
+    <string name="overlay_charge_slow">Pengisian lambat (perkiraan)</string>
+    <string name="overlay_charge_normal">Mengisi daya</string>
+    <string name="overlay_charge_full">Terisi penuh</string>
+    <string name="overlay_charge_paused">Pengisian dijeda</string>
+</resources>

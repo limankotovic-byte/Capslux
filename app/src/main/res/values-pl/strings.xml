@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">Start</string>
+    <string name="nav_island">Kapsuła</string>
+    <string name="nav_behavior">Zachowanie</string>
+    <string name="nav_settings">Ustawienia</string>
+    <string name="nav_support">Wesprzyj projekt</string>
+    <string name="nav_support_short">Wsparcie</string>
+    <string name="nav_back">Wstecz</string>
+    <string name="unknown_screen">Nie znaleziono ekranu: %1$s</string>
+</resources>

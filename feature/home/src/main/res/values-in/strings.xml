@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_status_disabled">Nonaktif</string>
+    <string name="home_status_permission_needed">Izin diperlukan</string>
+    <string name="home_status_active">Aktif</string>
+    <string name="home_preview_expanded">Kartu diperluas</string>
+    <string name="home_preview_collapsed_hint">Ketuk pratinjau untuk memperluas</string>
+    <string name="home_alerts_section">Notifikasi</string>
+    <string name="home_alerts_hint">Pilih peristiwa untuk menyesuaikan tampilan dan durasinya.</string>
+    <string name="home_alerts_enabled_count">Notifikasi aktif: %1$d dari %2$d</string>
+    <string name="home_alerts_no_limit">Semua jenis notifikasi tersedia secara gratis.</string>
+    <string name="home_service_warning">Aktifkan layanan aksesibilitas untuk menampilkan kapsul.</string>
+    <string name="home_accessibility_banner">Aktifkan layanan aksesibilitas untuk menggunakan kapsul.</string>
+    <string name="home_enable_service">Aktifkan</string>
+    <string name="home_media_subtitle">Sampul, judul, progres, dan kontrol pemutaran</string>
+    <string name="home_group_battery">Baterai dan daya</string>
+    <string name="home_group_network">Jaringan dan sinyal</string>
+    <string name="home_group_bluetooth_usb">Bluetooth dan USB</string>
+    <string name="home_group_sound_screen">Suara dan layar</string>
+    <string name="home_group_privacy">Privasi</string>
+    <string name="home_group_apps">Aplikasi</string>
+    <string name="home_group_media">Media dan musik</string>
+    <string name="home_back">Kembali</string>
+    <string name="home_ongoing_title">Aktivitas langsung</string>
+    <string name="home_ongoing_description">Navigasi, panggilan, dan timer tetap tampil di kapsul selama notifikasinya aktif.</string>
+    <string name="home_ongoing_enabled">Tampilkan aktivitas langsung</string>
+    <string name="home_ongoing_sample_title">Rute sedang berlangsung</string>
+    <string name="home_ongoing_sample_detail">Belokan berikutnya dalam 400 m</string>
+    <string name="home_ongoing_customize">Sesuaikan peristiwa langsung</string>
+    <string name="home_ongoing_close">Sembunyikan kategori</string>
+    <string name="home_ongoing_navigation">Navigasi</string>
+    <string name="home_ongoing_calls">Panggilan berlangsung</string>
+    <string name="home_ongoing_timers">Timer dan stopwatch</string>
+    <string name="home_ongoing_other">Notifikasi persisten lainnya</string>
+    <string name="home_ongoing_other_hint">Opsional. Tugas sistem dan latar belakang juga dapat muncul.</string>
+    <string name="home_ongoing_transfer_hint">Transfer file dan musik tetap menggunakan integrasi Halo dan media khusus.</string>
+    <string name="home_ongoing_running">Saat ini: %1$s</string>
+    <string name="home_ongoing_idle">Tidak ada peristiwa langsung aktif. Pratinjau di bawah adalah demo.</string>
+    <string name="home_ongoing_collapsed">Diciutkan</string>
+    <string name="home_ongoing_expanded">Diperluas</string>
+    <string name="home_ongoing_accent">Aksen kartu langsung</string>
+    <string name="home_ongoing_accent_theme">Tema</string>
+    <string name="home_ongoing_accent_blue">Biru</string>
+    <string name="home_ongoing_accent_violet">Ungu</string>
+    <string name="home_ongoing_accent_mint">Mint</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="halo_orbit_handoff">Orbit · koordinierter Übergang</string>
+    <string name="halo_orbit_handoff_hint">Der Ring zieht sich beim Öffnen der Kapsel um die Kamera zusammen und wird beim Schließen neu gezeichnet. Deaktiviere dies für die früheren Fusionsübergänge.</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_title">Sauvegarde</string>
+    <string name="backup_subtitle">JSON VIA SAF</string>
+    <string name="backup_file_section">Fichier de paramètres</string>
+    <string name="backup_file_hint">L’exportation enregistre tous les paramètres dans kapsula-settings.json. Une sauvegarde complète remplace tous les paramètres ; une sauvegarde partielle ne remplace que les sections indiquées dans le fichier.</string>
+    <string name="backup_export">Exporter vers un fichier</string>
+    <string name="backup_import">Importer depuis un fichier</string>
+    <string name="backup_privacy_hint">Vous transférez le fichier vous-même : les paramètres ne sont jamais envoyés dans le cloud ni vers un serveur.</string>
+    <string name="backup_current_section">Paramètres actuels</string>
+    <string name="backup_alerts_row">Alertes activées</string>
+    <string name="backup_theme_row">Thème</string>
+    <string name="backup_hidden_apps_row">Applications exclues</string>
+    <string name="backup_gestures_row">Gestes attribués</string>
+    <string name="backup_alerts_count">%1$d sur %2$d</string>
+    <string name="backup_theme_value">%1$s · %2$s</string>
+    <string name="backup_mode_light">clair</string>
+    <string name="backup_mode_dark">sombre</string>
+    <string name="backup_mode_system">système</string>
+    <string name="backup_exported">Paramètres enregistrés</string>
+    <string name="backup_imported">Paramètres restaurés</string>
+    <string name="backup_failed_message">Échec : %1$s</string>
+    <string name="backup_missing_file">accès au fichier sélectionné impossible</string>
+    <string name="backup_unreadable_file">lecture du fichier sélectionné impossible</string>
+</resources>

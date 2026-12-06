@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Значения медиа-оповещения (06 §3.4): состояние воспроизведения в капсуле. -->
+<resources>
+    <string name="media_state_playing">Играет</string>
+    <string name="media_state_paused">Пауза</string>
+</resources>

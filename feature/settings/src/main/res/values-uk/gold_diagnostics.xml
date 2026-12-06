@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gold_diagnostics">Автоматична діагностика</string>
+    <string name="gold_notification_access">Доступ до сповіщень: музика й сповіщення</string>
+    <string name="gold_notifications">Сповіщення застосунку</string>
+    <string name="gold_battery">Виняток з оптимізації батареї</string>
+    <string name="gold_screenshots">Доступ до зображень: знімки екрана</string>
+    <string name="gold_wifi">Місцезнаходження: дані Wi-Fi</string>
+    <string name="gold_power">Заощадження заряду</string>
+    <string name="gold_animations">Системні анімації</string>
+    <string name="gold_glass">Підтримка системного розмиття</string>
+    <string name="gold_ram">Пристрій з малим обсягом пам’яті</string>
+    <string name="gold_ok">Гаразд</string>
+    <string name="gold_action">Перевірити доступ</string>
+    <string name="gold_limited">Обмежено</string>
+    <string name="gold_unknown">Невідомо</string>
+    <string name="gold_open_settings">Відкрити налаштування</string>
+    <string name="gold_glass_fallback">Оптичне скло використовується, якщо системне розмиття недоступне або відхилене.</string>
+    <string name="gold_power_fallback">Безперервні декоративні ефекти й системне розмиття зменшуються в режимі заощадження заряду.</string>
+    <string name="gold_report_title">Переглянути приватний діагностичний звіт</string>
+    <string name="gold_share">Поділитися звітом</string>
+    <string name="gold_report_privacy">Лише технічні стани, коди подій і кількість записів журналу. Без повідомлень, ідентифікаторів чи необроблених журналів. Нічого не надсилається автоматично.</string>
+    <string name="gold_share_failed">Не вдалося відкрити меню поширення.</string>
+</resources>

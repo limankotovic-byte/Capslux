@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rules_screen_title">Aturan</string>
+    <string name="rules_screen_subtitle">TINDAKAN BERGANTUNG PADA SITUASI</string>
+    <string name="rules_screen_hint">Saat Aturan ditetapkan ke gestur, aturan pertama yang cocok dari atas akan dijalankan. Eksekusi dicatat dalam log.</string>
+    <string name="rules_empty">Belum ada aturan. Tambahkan yang pertama, misalnya «jika sedang mengisi daya → Senter».</string>
+    <string name="rules_add">Tambah aturan</string>
+    <string name="rules_editor_new_title">Aturan baru</string>
+    <string name="rules_editor_title">Aturan</string>
+    <string name="rules_editor_subtitle">ATURAN MENGIKUTI SITUASI</string>
+    <string name="rules_editor_name_label">Nama (opsional)</string>
+    <string name="rules_editor_conditions_hint">Kondisi digabung dengan «dan». Aturan tanpa kondisi selalu dijalankan; letakkan di urutan terakhir.</string>
+    <string name="rules_editor_action_choose">Pilih tindakan</string>
+    <string name="rules_editor_action">Tindakan: %1$s</string>
+    <string name="rules_editor_save">Simpan</string>
+    <string name="rules_editor_delete">Hapus aturan</string>
+    <string name="rules_editor_remove_condition">Hapus kondisi</string>
+    <string name="rules_editor_add_app">Aplikasi</string>
+    <string name="rules_editor_add_time">Waktu</string>
+    <string name="rules_editor_add_state">Status</string>
+    <string name="rules_editor_time_hint">Gunakan format waktu 09:00-18:00. Jika waktu akhir lebih awal dari waktu mulai, aturan berlaku hingga keesokan harinya (22:00-06:00).</string>
+    <string name="rules_editor_time_start">Mulai</string>
+    <string name="rules_editor_time_end">Akhir</string>
+    <string name="rules_editor_done">Selesai</string>
+    <string name="rules_error_no_action">Pilih tindakan untuk aturan.</string>
+    <string name="rules_error_no_app">Pilih aplikasi untuk kondisi.</string>
+    <string name="rules_error_bad_time">Waktu kondisi harus berformat 09:00-18:00.</string>
+    <string name="rules_error_no_state">Pilih status untuk kondisi.</string>
+    <string name="rules_otherwise">Jika tidak</string>
+    <string name="rules_otherwise_hint">Saat tidak ada aturan gestur yang cocok</string>
+    <string name="rules_use_shared">Gunakan aturan bersama</string>
+    <string name="rules_error_need_condition">Tambahkan kondisi atau atur tindakan alternatif.</string>
+</resources>

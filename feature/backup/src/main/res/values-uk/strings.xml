@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_title">Резервна копія</string>
+    <string name="backup_subtitle">JSON ЧЕРЕЗ SAF</string>
+    <string name="backup_file_section">Файл налаштувань</string>
+    <string name="backup_file_hint">Експорт зберігає всі налаштування у файлі kapsula-settings.json. Повна резервна копія замінює всі налаштування, часткова — лише розділи, зазначені у файлі.</string>
+    <string name="backup_export">Експортувати у файл</string>
+    <string name="backup_import">Імпортувати з файлу</string>
+    <string name="backup_privacy_hint">Ви переносите файл самостійно: налаштування ніколи не надсилаються у хмару чи на сервер.</string>
+    <string name="backup_current_section">Поточні налаштування</string>
+    <string name="backup_alerts_row">Увімкнені сповіщення</string>
+    <string name="backup_theme_row">Тема</string>
+    <string name="backup_hidden_apps_row">Виключені застосунки</string>
+    <string name="backup_gestures_row">Призначені жести</string>
+    <string name="backup_alerts_count">%1$d з %2$d</string>
+    <string name="backup_theme_value">%1$s · %2$s</string>
+    <string name="backup_mode_light">світла</string>
+    <string name="backup_mode_dark">темна</string>
+    <string name="backup_mode_system">системна</string>
+    <string name="backup_exported">Налаштування збережено</string>
+    <string name="backup_imported">Налаштування відновлено</string>
+    <string name="backup_failed_message">Помилка: %1$s</string>
+    <string name="backup_missing_file">немає доступу до вибраного файлу</string>
+    <string name="backup_unreadable_file">не вдалося прочитати вибраний файл</string>
+</resources>

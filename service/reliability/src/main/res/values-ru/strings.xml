@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reliability_channel_name">Работа капсулы</string>
+    <string name="reliability_channel_description">Уведомления о работе капсулы и восстановлении службы</string>
+    <string name="reliability_service_title">Капсула работает</string>
+    <string name="reliability_service_connected">Служба доступности подключена</string>
+    <string name="reliability_service_disconnected">Служба доступности выключена — откройте kapslux</string>
+    <string name="reliability_alert_title">Работа капсулы остановлена</string>
+    <string name="reliability_alert_text">Откройте kapslux, чтобы вернуть капсулу на экран</string>
+    <string name="reliability_fix_enable_island">Включите капсулу на главном экране</string>
+    <string name="reliability_fix_enable_accessibility">Включите службу доступности в настройках Android</string>
+    <string name="reliability_fix_queued">Проверка поставлена в очередь</string>
+    <string name="reliability_fix_not_scheduled">Не удалось запланировать проверку</string>
+
+    <!-- Причины смерти процесса в журнале «Центра надёжности» (06 §3.5). -->
+    <string name="reliability_exit_unknown">Неизвестная причина</string>
+    <string name="reliability_exit_exit_self">Приложение завершилось само</string>
+    <string name="reliability_exit_signaled">Остановлено сигналом системы</string>
+    <string name="reliability_exit_low_memory">Не хватило памяти</string>
+    <string name="reliability_exit_crash">Падение приложения</string>
+    <string name="reliability_exit_crash_native">Падение нативного кода</string>
+    <string name="reliability_exit_anr">Приложение не отвечало</string>
+    <string name="reliability_exit_initialization_failure">Ошибка запуска</string>
+    <string name="reliability_exit_permission_change">Изменены разрешения</string>
+    <string name="reliability_exit_excessive_resource_usage">Слишком много ресурсов</string>
+    <string name="reliability_exit_user_requested">Закрыто пользователем</string>
+    <string name="reliability_exit_user_stopped">Остановлено пользователем</string>
+    <string name="reliability_exit_dependency_died">Остановлена зависимость</string>
+    <string name="reliability_exit_other">Другая причина</string>
+    <string name="reliability_exit_freezer">Заморожено системой</string>
+    <string name="reliability_exit_package_state_change">Изменено состояние пакета</string>
+    <string name="reliability_exit_package_updated">Приложение обновлено</string>
+    <string name="reliability_exit_unknown_code">Код причины %1$d</string>
+</resources>

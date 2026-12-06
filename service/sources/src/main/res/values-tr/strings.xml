@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sources_state_on">Açık</string>
+    <string name="sources_state_off">Kapalı</string>
+    <string name="sources_state_disconnected">Bağlantı kesildi</string>
+    <string name="sources_ringer_silent">Sessiz</string>
+    <string name="sources_ringer_vibrate">Titreşim</string>
+    <string name="sources_ringer_normal">Normal</string>
+    <string name="sources_dnd_off">Kapalı</string>
+    <string name="sources_dnd_total_silence">Tam sessizlik</string>
+    <string name="sources_dnd_alarms_only">Yalnızca alarmlar</string>
+    <string name="sources_dnd_priority_only">Yalnızca öncelikliler</string>
+    <string name="sources_sensor_camera">Kamera</string>
+    <string name="sources_sensor_microphone">Mikrofon</string>
+    <string name="sources_usb_mode_file_transfer">Dosya aktarımı</string>
+    <string name="sources_usb_mode_photo_transfer">Fotoğraf aktarımı</string>
+    <string name="sources_usb_mode_tethering">USB internet paylaşımı</string>
+    <string name="sources_usb_mode_midi">MIDI</string>
+    <string name="sources_usb_mode_accessory">Aksesuar</string>
+    <string name="sources_usb_mode_audio_source">Ses kaynağı</string>
+    <string name="sources_usb_mode_network">Ağ</string>
+</resources>

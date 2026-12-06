@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="behavior_screen_title">交互</string>
+    <string name="behavior_screen_subtitle">点击与手势</string>
+    <string name="behavior_reset_gestures">重置手势</string>
+    <string name="behavior_taps_section">点击与手势</string>
+    <string name="behavior_taps_hint">选择点击收起状态的胶囊时执行的操作。</string>
+    <string name="behavior_gesture_tap">单击</string>
+    <string name="behavior_gesture_double_tap">双击</string>
+    <string name="behavior_gesture_long_press">长按</string>
+    <string name="behavior_gesture_swipe_left">向左滑动</string>
+    <string name="behavior_gesture_swipe_right">向右滑动</string>
+    <string name="behavior_gesture_swipe_down">向下滑动</string>
+    <string name="behavior_action_picker_title">选择手势操作</string>
+    <string name="behavior_gesture_missing">未找到手势</string>
+    <string name="behavior_back">返回</string>
+    <string name="behavior_rules_section">规则</string>
+    <string name="behavior_rules_row_title">规则</string>
+    <string name="behavior_rules_hint">为手势指定「规则」操作，即可根据条件自动选择操作。</string>
+    <string name="behavior_rules_empty">暂无规则</string>
+    <string name="behavior_rules_subtitle">%1$d 条规则 · 已启用 %2$d 条</string>
+    <string name="behavior_widget_section">小组件</string>
+    <string name="behavior_widget_section_hint">为展开的卡片选择小组件。</string>
+    <string name="behavior_widget_title">胶囊中的小组件</string>
+    <string name="behavior_widget_selected">已选择小组件</string>
+    <string name="behavior_widget_not_selected">未选择小组件</string>
+    <string name="behavior_widget_screen_subtitle">在卡片上显示小组件</string>
+    <string name="behavior_widget_screen_hint">为手势指定「小组件」操作。确认系统权限后，所选小组件会显示在卡片中。</string>
+    <string name="behavior_widget_current">当前小组件</string>
+    <string name="behavior_widget_remove">移除</string>
+    <string name="behavior_widget_providers_empty">系统未提供小组件</string>
+    <string name="behavior_widget_providers_hint">已安装的小组件：点击一项打开系统绑定对话框。</string>
+    <string name="behavior_widget_none">未选择</string>
+    <string name="behavior_widget_unavailable">小组件不可用</string>
+    <string name="behavior_assign_selected">为所选手势指定操作</string>
+    <string name="behavior_feedback_section">反馈</string>
+    <string name="behavior_haptic">触觉反馈</string>
+    <string name="behavior_haptic_hint">执行操作时短暂振动</string>
+    <string name="behavior_require_unlock">要求解锁</string>
+    <string name="behavior_require_unlock_hint">屏幕锁定时不执行手势操作</string>
+</resources>

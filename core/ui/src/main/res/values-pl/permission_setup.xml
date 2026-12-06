@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_access_title">Zezwolić na dostęp do ułatwień dostępu?</string>
+    <string name="setup_access_body">Capslux korzysta z ułatwień dostępu, aby rysować wyspę nad innymi aplikacjami oraz rozpoznawać aktywną aplikację i zdarzenia okien lub dotyku, dzięki czemu może ukrywać lub zwijać wyspę. Android przyznaje usłudze możliwość dostępu do zawartości okien. Możesz odmówić dostępu lub go cofnąć w ustawieniach Androida. Podglądy powiadomień wymagają osobnego dostępu do powiadomień.</string>
+    <string name="setup_access_accept">Zgadzam się, otwórz ustawienia</string>
+    <string name="setup_access_decline">Nie teraz</string>
+    <string name="setup_restricted_title">Android nie pozwala włączyć dostępu?</string>
+    <string name="setup_restricted_body">Jeśli Android wyświetla ostrzeżenie o ograniczonych ustawieniach, wykonaj te kroki tylko wtedy, gdy ufasz aplikacji i źródłu jej instalacji. W przeciwnym razie pozostaw dostęp wyłączony.</string>
+    <string name="setup_background_title">Niezawodność w tle (opcjonalnie)</string>
+    <string name="setup_app_info">Otwórz informacje o aplikacji</string>
+    <string name="setup_open_manually">Otwórz ustawienia Androida i ręcznie wyszukaj Capslux.</string>
+    <string name="setup_oem_xiaomi">MIUI / HyperOS: poszukaj automatycznego uruchamiania w tle w sekcji Aplikacje lub Bezpieczeństwo. Jeśli wyspa niespodziewanie się zatrzymuje, rozważ opcję Bez ograniczeń w ustawieniach baterii aplikacji. Nazwy menu zależą od wersji.</string>
+    <string name="setup_oem_coloros">ColorOS / realme UI / OxygenOS: jeśli wyspa się zatrzymuje, poszukaj opcji Automatyczne uruchamianie i Zezwalaj na aktywność w tle w sekcji Aplikacje lub Zużycie baterii. Nazwy zależą od wersji.</string>
+    <string name="setup_oem_vivo">Funtouch OS / OriginOS: jeśli wyspa się zatrzymuje, poszukaj automatycznego uruchamiania w iManager lub Aplikacjach oraz zużycia energii w tle w ustawieniach baterii.</string>
+    <string name="setup_oem_samsung">One UI: jeśli wyspa się zatrzymuje, otwórz Informacje o aplikacji → Bateria i wybierz Bez ograniczeń, jeśli dostępne. W Ustawienia → Bateria (lub Bateria i konserwacja urządzenia) → Limity użycia w tle usuń Capslux z aplikacji uśpionych i głęboko uśpionych. W razie potrzeby dodaj do aplikacji nigdy nieusypianych automatycznie. Może to zwiększyć zużycie baterii; nazwy zależą od wersji One UI.</string>
+    <string name="setup_oem_huawei">EMUI / MagicOS: jeśli wyspa się zatrzymuje, poszukaj opcji Uruchamianie aplikacji w sekcji Bateria lub Aplikacje i zezwól Capslux na działanie w tle i automatyczne uruchamianie, jeśli dostępne.</string>
+    <string name="setup_oem_transsion">HiOS / XOS / itel: jeśli wyspa się zatrzymuje, sprawdź Informacje o aplikacji → Bateria i poszukaj automatycznego uruchamiania lub zarządzania działaniem w tle.</string>
+    <string name="setup_oem_generic">Android: jeśli wyspa się zatrzymuje, sprawdź Informacje o aplikacji → Bateria i użycie w tle. Niektóre urządzenia mają dodatkowe ustawienia producenta. Zmieniaj tylko potrzebne ustawienia.</string>
+    <string name="setup_restricted_samsung_title">Samsung · Ograniczone ustawienia</string>
+    <string name="setup_restricted_step_open">1. Otwórz stronę informacji o aplikacji Capslux.</string>
+    <string name="setup_restricted_step_samsung">2. Dotknij menu z trzema kropkami (Więcej opcji) w prawym górnym rogu, wybierz Zezwól na ograniczone ustawienia i potwierdź blokadą ekranu, jeśli pojawi się taka prośba.</string>
+    <string name="setup_restricted_step_generic">2. Otwórz menu Więcej (trzy kropki), wybierz Zezwól na ograniczone ustawienia i potwierdź, jeśli pojawi się prośba. Menu może zależeć od urządzenia.</string>
+    <string name="setup_restricted_step_return">3. Wróć do Capslux i otwórz brakujące uprawnienie poniżej. Włącz Capslux w ustawieniach Androida i wróć, by sprawdzić stan.</string>
+    <string name="setup_retry_accessibility">Otwórz ustawienia ułatwień dostępu</string>
+    <string name="setup_retry_listener">Otwórz dostęp do powiadomień</string>
+    <string name="setup_restricted_missing">Brak pozycji menu? Najpierw spróbuj otworzyć uprawnienie zwykłym sposobem. Jeśli Android wyświetla ostrzeżenie, ale opcji nadal brakuje, skorzystaj z zaufanego źródła instalacji lub skontaktuj się z pomocą. Pozostaw Play Protect włączony.</string>
+</resources>

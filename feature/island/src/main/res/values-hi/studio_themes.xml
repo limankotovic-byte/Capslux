@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="studio_bordeaux_porcelain_hint">चेरी रंग का पोर्सिलेन और ताँबा</string>
+    <string name="studio_polar_reef_hint">बर्फ़ीली नीली रीफ़ और मिंट धाराएँ</string>
+    <string name="studio_prism_overdrive_hint">चार रंगों वाला स्पेक्ट्रल ग्लास</string>
+    <string name="studio_matcha_atelier_hint">प्राकृतिक मैट मिट्टी और चाय जैसे हरे रंग</string>
+    <string name="studio_scarlet_alloy_hint">ब्रश किया हुआ अलॉय और गहरे लाल कंट्रोल</string>
+    <string name="studio_opal_aura_hint">रंगीन ग्लास पर मोती जैसी रोशनी</string>
+    <string name="studio_amber_terminal_hint">ऐंबर उपकरण और तकनीकी ग्रिड</string>
+    <string name="studio_paper_circuit_hint">एडिटोरियल कागज़ और काली स्याही</string>
+    <string name="studio_kintsugi_hint">सुनहरी जोड़ वाली सिरेमिक लाह</string>
+    <string name="studio_mochi_clay_hint">मुलायम पेस्टल आकार वाली मिट्टी</string>
+    <string name="studio_pop_fiction_hint">कॉमिक पैनल और हाफ़टोन बिंदु</string>
+    <string name="studio_thermal_flux_hint">हीटमैप और बहते किनारे</string>
+    <string name="studio_copper_relic_hint">पैटिना वाला ताँबा और मैकेनिकल किनारे</string>
+    <string name="studio_holographic_chrome_hint">चमकदार क्रोम और स्पेक्ट्रल फ़ैसेट</string>
+    <string name="studio_cathedral_glass_hint">धातु के जोड़ से बँटा रंगीन ग्लास</string>
+    <string name="studio_bioluminescence_hint">जीवंत रोशनी और जैविक रेशे</string>
+    <string name="studio_lava_lounge_hint">गर्म बहते आकार और रेट्रो रंगों के ब्लॉक</string>
+    <string name="studio_midnight_bloom_hint">मखमली रात की पंखुड़ियाँ और पत्तों की महीन नसें</string>
+    <string name="studio_collections_title">कलेक्शन</string>
+    <string name="studio_collection_standard">स्टैंडर्ड</string>
+    <string name="studio_collection_premium">प्रीमियम</string>
+    <string name="studio_collection_art_house">आर्ट हाउस</string>
+    <string name="studio_collection_unusual">अनोखे</string>
+    <string name="studio_collection_standard_subtitle">रोज़मर्रा की पसंद</string>
+    <string name="studio_collection_premium_subtitle">मटीरियल और रोशनी</string>
+    <string name="studio_collection_art_house_subtitle">कलात्मक एडिशन</string>
+    <string name="studio_collection_unusual_subtitle">अनपेक्षित रंग</string>
+    <string name="studio_collection_count">थीम: %1$d</string>
+    <string name="studio_sakura_reverie_hint">खिलती सकुरा, तारों की रोशनी और मोती जैसा ग्लास</string>
+    <string name="studio_collection_thematic">थीम आधारित</string>
+    <string name="studio_collection_thematic_subtitle">मौलिक दुनिया</string>
+    <string name="studio_scene_motion">जीवंत कला</string>
+    <string name="studio_scene_static">स्थिर</string>
+    <string name="studio_scene_eco">इको</string>
+    <string name="studio_scene_full">पूरा</string>
+    <string name="studio_midnight_snowfall_hint">सुनहरा चाँद, त्योहार की रोशनी और छूने पर प्रतिक्रिया देने वाली जमा बर्फ़</string>
+    <string name="studio_rain_veil_hint">बारिश का शहर, गीला ग्लास, फिसलती बूँदें और तरल बबल कंट्रोल</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_running_notification_title">動作中の通知</string>
+    <string name="settings_running_notification_hint">Android の設定でこの通知カテゴリをオフにすると、常時表示のステータスを非表示にできます。カプセルと復旧通知は引き続き有効です。</string>
+</resources>

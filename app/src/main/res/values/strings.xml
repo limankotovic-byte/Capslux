@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Capslux</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_island">Capsule</string>
+    <string name="nav_behavior">Behavior</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_support">Support the project</string>
+    <!-- Короткая подпись для боковой панели: полная не помещается в рейл. -->
+    <string name="nav_support_short">Support</string>
+    <string name="nav_back">Back</string>
+    <string name="unknown_screen">Could not find screen: %1$s</string>
+</resources>

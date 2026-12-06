@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Monitoring, permissions and help</string>
+    <string name="settings_reliability_title">Capslux monitoring</string>
+    <string name="settings_reliability_subtitle">SERVICE STATUS AND HISTORY</string>
+    <string name="settings_service_running">Running smoothly</string>
+    <string name="settings_service_disabled_hint">Enable the accessibility service</string>
+    <string name="settings_service_enabled">Service is on</string>
+    <string name="settings_service_disabled">Service is off</string>
+    <string name="settings_reliability_status_subtitle">The capsule requires an active accessibility service</string>
+    <string name="settings_refresh">Refresh</string>
+    <string name="settings_journal_empty">The journal is empty</string>
+    <string name="settings_reliability_loading">Checking service status…</string>
+    <string name="settings_island_disabled">Capsule is off</string>
+    <string name="settings_service_connecting">Connecting to the service…</string>
+    <string name="settings_island_responding">Capsule is running</string>
+    <string name="settings_service_not_responding">Capsule is not responding</string>
+    <string name="settings_keep_alive_on">running</string>
+    <string name="settings_keep_alive_off">not running</string>
+    <string name="settings_reliability_summary">Foreground service: %1$s · Starts in 24 h: %2$d</string>
+    <string name="settings_process_history">Process exit history</string>
+    <string name="settings_process_history_empty">No process exits reported by Android in the last 24 hours.</string>
+    <string name="settings_process_exit_entry">%1$s · %2$s</string>
+    <string name="settings_process_journal">Event journal</string>
+
+
+    <string name="settings_backup_title">Backup</string>
+    <string name="settings_backup_subtitle">Save and restore settings</string>
+    <string name="settings_whats_new_title">What\'s new</string>
+    <string name="settings_whats_new_subtitle">Latest release notes</string>
+    <string name="settings_about_title">About</string>
+    <string name="settings_about_subtitle">Developer and privacy</string>
+    <string name="settings_permissions_title">Permissions</string>
+    <string name="settings_permissions_subtitle">What is granted and what is needed</string>
+    <string name="settings_licenses_title">Open-source licenses</string>
+    <string name="settings_licenses_subtitle">Open source and third-party libraries</string>
+    <string name="settings_support_title">Support the project</string>
+    <string name="settings_support_subtitle">Stars, ideas and a cup of coffee</string>
+
+    <string name="settings_free_note">capslux is an open version of the island. Every feature is free, with no purchases and no license checks.</string>
+
+    <string name="settings_permissions_screen_subtitle">ONE AT A TIME, WITH AN EXPLANATION</string>
+    <string name="settings_permissions_reject_hint">You choose which features to enable. Only accessibility is required to draw the island.</string>
+    <string name="settings_permission_accessibility_title">Accessibility service</string>
+    <string name="settings_permission_accessibility_subtitle">Required to display the capsule over apps</string>
+    <string name="settings_permission_listener_title">Notification access</string>
+    <string name="settings_permission_listener_subtitle">Media and live events: title, artist, artwork</string>
+    <string name="settings_permission_notifications_title">Notifications</string>
+    <string name="settings_permission_notifications_subtitle">Android 13+: without it the service notification stays hidden</string>
+    <string name="settings_permission_battery_title">Battery optimization</string>
+    <string name="settings_permission_battery_subtitle">Otherwise the system may stop the service in the background</string>
+    <string name="settings_permission_dnd_title">Do not disturb</string>
+    <string name="settings_permission_dnd_subtitle">Do not disturb and call modes</string>
+    <string name="settings_permission_location_title">Location</string>
+    <string name="settings_permission_location_subtitle">Wi-Fi network name and the “location in use” event. Wi-Fi connection alerts work without this access.</string>
+    <string name="settings_permission_images_title">Images (screenshots)</string>
+    <string name="settings_permission_images_subtitle">Reading the Screenshots folder to notify about screenshots</string>
+    <string name="settings_permission_action_open">Open</string>
+    <string name="settings_permission_action_allow">Allow</string>
+    <string name="settings_permission_granted">Granted</string>
+    <string name="settings_permission_required">Permission needed</string>
+    <string name="settings_permissions_refresh">Refresh status</string>
+    <string name="settings_vpn_diagnostics_title">VPN diagnostics</string>
+    <string name="settings_vpn_diagnostics_hint">Android cannot reveal a different VPN app\'s remote server. Enter a trusted host and port to test TCP connection time by tapping the VPN card. This is not ICMP ping.</string>
+    <string name="settings_vpn_probe_host">Host or IP address (optional)</string>
+    <string name="settings_vpn_probe_port">TCP port</string>
+    <string name="settings_neon_dark_skin_hint">Quantum Night is a dark app theme with quiet surfaces and blue-violet capsule accents. Choose another palette for light mode.</string>
+    <string name="settings_language_title">Language</string>
+    <string name="settings_language_system">System default</string>
+    <string name="settings_language_close">Close</string>
+    <string name="settings_permission_group_core">Essential</string>
+    <string name="settings_permission_group_core_hint">Required only to display the island over other apps.</string>
+    <string name="settings_permission_group_recommended">Recommended</string>
+    <string name="settings_permission_group_recommended_hint">For music, live notifications and reliable background operation. You can skip these.</string>
+    <string name="settings_permission_group_optional">Optional features</string>
+    <string name="settings_permission_group_optional_hint">Enable only the features you want. The island still works without these permissions.</string>
+    <string name="settings_permission_recommended_status">Recommended · not granted</string>
+    <string name="settings_permission_optional_status">Optional · not granted</string>
+    <string name="settings_updates_title">Updates</string>
+    <string name="settings_updates_subtitle">Check for new versions and automatic updates</string>
+</resources>

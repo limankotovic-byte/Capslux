@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">Ana sayfa</string>
+    <string name="nav_island">Kapsül</string>
+    <string name="nav_behavior">Davranış</string>
+    <string name="nav_settings">Ayarlar</string>
+    <string name="nav_support">Projeyi destekle</string>
+    <string name="nav_support_short">Destek</string>
+    <string name="nav_back">Geri</string>
+    <string name="unknown_screen">Ekran bulunamadı: %1$s</string>
+</resources>

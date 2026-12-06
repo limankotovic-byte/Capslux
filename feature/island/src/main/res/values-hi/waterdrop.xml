@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="island_position_waterdrop">वॉटरड्रॉप नॉच (बीच)</string>
+    <string name="island_position_waterdrop_hint">स्क्रीन के किनारे से सटा हुआ, बीच में स्थिर। आइलैंड दोनों ओर बराबर खुलता है और Halo V आकार इस्तेमाल करता है।</string>
+    <string name="halo_waterdrop_auto">वॉटरड्रॉप नॉच के लिए V आकार अपने-आप चुना जाता है। गोल ट्रांज़िशन पंच-होल मोड के लिए सेव रहते हैं।</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_access_title">Erişilebilirlik erişimine izin verilsin mi?</string>
+    <string name="setup_access_body">Capslux, adayı diğer uygulamaların üzerinde çizmek ve adayı gizleyebilmek veya daraltabilmek için etkin uygulamayı, pencere ya da dokunma olaylarını tanımlamak üzere erişilebilirliği kullanır. Android bu hizmete pencere içeriklerine erişme yeteneği verir. Erişimi Android ayarlarında reddedebilir veya geri alabilirsiniz. Bildirim önizlemeleri ayrı bildirim erişimi gerektirir.</string>
+    <string name="setup_access_accept">Kabul ediyorum, ayarları aç</string>
+    <string name="setup_access_decline">Şimdi değil</string>
+    <string name="setup_restricted_title">Android erişimin etkinleştirilmesine izin vermiyor mu?</string>
+    <string name="setup_restricted_body">Android kısıtlanmış ayarlar uyarısı gösteriyorsa bu adımları yalnızca uygulamaya ve yükleme kaynağına güveniyorsanız izleyin. Aksi hâlde erişimi kapalı bırakın.</string>
+    <string name="setup_background_title">Arka planda güvenilir çalışma (isteğe bağlı)</string>
+    <string name="setup_app_info">Uygulama bilgilerini aç</string>
+    <string name="setup_open_manually">Android ayarlarını açın ve Capslux uygulamasını elle arayın.</string>
+    <string name="setup_oem_xiaomi">MIUI / HyperOS: Uygulamalar veya Güvenlik bölümünde arka planda otomatik başlatmayı arayın. Ada beklenmedik şekilde durursa uygulamanın pil ayarlarında Kısıtlama yok seçeneğini değerlendirin. Menü adları sürüme göre değişir.</string>
+    <string name="setup_oem_coloros">ColorOS / realme UI / OxygenOS: Ada durursa Uygulamalar veya Pil kullanımı bölümünde Otomatik başlatma ve Arka plan etkinliğine izin ver seçeneklerini arayın. Menü adları sürüme göre değişir.</string>
+    <string name="setup_oem_vivo">Funtouch OS / OriginOS: Ada durursa iManager veya Uygulamalar bölümünde otomatik başlatmayı, Pil ayarlarında arka plan güç tüketimini arayın.</string>
+    <string name="setup_oem_samsung">One UI: Ada durursa Uygulama bilgileri → Pil bölümünü açın ve varsa Kısıtlanmamış seçeneğini seçin. Ayarlar → Pil (veya Pil ve cihaz bakımı) → Arka plan kullanım sınırları altında Capslux uygulamasını uyku ve derin uyku listelerinden çıkarın. Gerekirse otomatik olarak uykuya alınmayan uygulamalara ekleyin. Pil tüketimi artabilir; adlar One UI sürümüne göre değişir.</string>
+    <string name="setup_oem_huawei">EMUI / MagicOS: Ada durursa Pil veya Uygulamalar bölümünde Uygulama başlatma ayarını arayın ve varsa Capslux için arka plan etkinliğine ve otomatik başlatmaya izin verin.</string>
+    <string name="setup_oem_transsion">HiOS / XOS / itel: Ada durursa Uygulama bilgileri → Pil bölümünü kontrol edin ve otomatik başlatmayı veya arka plan yönetimini arayın.</string>
+    <string name="setup_oem_generic">Android: Ada durursa Uygulama bilgileri → Pil ve arka plan kullanımını kontrol edin. Bazı cihazlarda üreticiye özgü ek ayarlar bulunur. Yalnızca gereken ayarları değiştirin.</string>
+    <string name="setup_restricted_samsung_title">Samsung · Kısıtlanmış ayarlar</string>
+    <string name="setup_restricted_step_open">1. Capslux uygulama bilgileri sayfasını açın.</string>
+    <string name="setup_restricted_step_samsung">2. Sağ üstteki üç nokta menüsüne (Diğer seçenekler) dokunun, Kısıtlanmış ayarlara izin ver seçeneğini seçin ve istenirse ekran kilidinizle onaylayın.</string>
+    <string name="setup_restricted_step_generic">2. Diğer menüsünü (üç nokta) açın, Kısıtlanmış ayarlara izin ver seçeneğini seçin ve istenirse onaylayın. Menü cihaza göre değişebilir.</string>
+    <string name="setup_restricted_step_return">3. Capslux uygulamasına dönün ve aşağıdaki eksik izni açın. Android ayarlarında Capslux uygulamasını etkinleştirin ve durumu kontrol etmek için buraya dönün.</string>
+    <string name="setup_retry_accessibility">Erişilebilirlik ayarlarını aç</string>
+    <string name="setup_retry_listener">Bildirim erişimini aç</string>
+    <string name="setup_restricted_missing">Menü öğesi yok mu? Önce izni normal şekilde açmayı deneyin. Android uyarı gösteriyor ama seçenek hâlâ yoksa güvenilir bir yükleme kaynağı kullanın veya destekle iletişime geçin. Play Protect açık kalsın.</string>
+</resources>

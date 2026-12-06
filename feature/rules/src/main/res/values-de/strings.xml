@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rules_screen_title">Regeln</string>
+    <string name="rules_screen_subtitle">DIE AKTION HÄNGT VON DER SITUATION AB</string>
+    <string name="rules_screen_hint">Ist einer Geste die Aktion Regeln zugewiesen, wird die erste passende Regel von oben ausgeführt. Ausführungen erscheinen im Protokoll.</string>
+    <string name="rules_empty">Noch keine Regeln. Füge die erste hinzu, etwa «beim Laden → Taschenlampe».</string>
+    <string name="rules_add">Regel hinzufügen</string>
+    <string name="rules_editor_new_title">Neue Regel</string>
+    <string name="rules_editor_title">Regel</string>
+    <string name="rules_editor_subtitle">DIE REGEL REAGIERT AUF DIE SITUATION</string>
+    <string name="rules_editor_name_label">Name (optional)</string>
+    <string name="rules_editor_conditions_hint">Bedingungen werden mit «und» verknüpft. Eine Regel ohne Bedingungen wird immer ausgeführt; platziere sie zuletzt.</string>
+    <string name="rules_editor_action_choose">Aktion wählen</string>
+    <string name="rules_editor_action">Aktion: %1$s</string>
+    <string name="rules_editor_save">Speichern</string>
+    <string name="rules_editor_delete">Regel löschen</string>
+    <string name="rules_editor_remove_condition">Bedingung löschen</string>
+    <string name="rules_editor_add_app">App</string>
+    <string name="rules_editor_add_time">Zeit</string>
+    <string name="rules_editor_add_state">Status</string>
+    <string name="rules_editor_time_hint">Uhrzeit im Format 09:00-18:00. Liegt das Ende vor dem Beginn, gilt die Regel über Nacht (22:00-06:00).</string>
+    <string name="rules_editor_time_start">Beginn</string>
+    <string name="rules_editor_time_end">Ende</string>
+    <string name="rules_editor_done">Fertig</string>
+    <string name="rules_error_no_action">Wähle eine Aktion für die Regel.</string>
+    <string name="rules_error_no_app">Wähle eine App für die Bedingung.</string>
+    <string name="rules_error_bad_time">Die Zeitbedingung muss das Format 09:00-18:00 haben.</string>
+    <string name="rules_error_no_state">Wähle einen Status für die Bedingung.</string>
+    <string name="rules_otherwise">Andernfalls</string>
+    <string name="rules_otherwise_hint">Wenn keine Gestenregel zutrifft</string>
+    <string name="rules_use_shared">Gemeinsame Regeln verwenden</string>
+    <string name="rules_error_need_condition">Füge eine Bedingung hinzu oder lege eine alternative Aktion fest.</string>
+</resources>

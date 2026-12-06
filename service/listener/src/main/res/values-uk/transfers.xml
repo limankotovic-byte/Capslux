@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transfer_sending">Надсилання файлів</string>
+    <string name="transfer_receiving">Завантаження</string>
+    <string name="transfer_bluetooth">Передавання через Bluetooth</string>
+    <string name="transfer_kde_to_pc">Надсилання до KDE Connect</string>
+    <string name="transfer_kde_from_pc">Отримання з KDE Connect</string>
+    <string name="transfer_percent">%1$d%%</string>
+    <string name="transfer_amount">%1$s із %2$s</string>
+    <string name="transfer_source_kde">KDE Connect</string>
+    <string name="transfer_source_app">Сповіщення застосунку</string>
+    <string name="transfer_size_kb">%1$s КБ</string>
+    <string name="transfer_size_mb">%1$s МБ</string>
+    <string name="transfer_size_gb">%1$s ГБ</string>
+    <string name="transfer_speed_kb">%1$s КБ/с</string>
+    <string name="transfer_speed_mb">%1$s МБ/с</string>
+    <string name="transfer_speed_gb">%1$s ГБ/с</string>
+    <string name="store_downloading">Завантаження застосунку</string>
+    <string name="store_installed">Встановлено</string>
+    <string name="store_updated">Оновлено</string>
+    <string name="transfer_download_completed">Завантаження завершено</string>
+</resources>

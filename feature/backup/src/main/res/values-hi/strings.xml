@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_title">बैकअप</string>
+    <string name="backup_subtitle">SAF के ज़रिए JSON</string>
+    <string name="backup_file_section">सेटिंग्स फ़ाइल</string>
+    <string name="backup_file_hint">एक्सपोर्ट करने पर सभी सेटिंग्स kapsula-settings.json में सेव होती हैं। पूरा बैकअप सभी सेटिंग्स बदल देता है, जबकि आंशिक बैकअप केवल फ़ाइल में दिए गए हिस्सों को बदलता है।</string>
+    <string name="backup_export">फ़ाइल में एक्सपोर्ट करें</string>
+    <string name="backup_import">फ़ाइल से इंपोर्ट करें</string>
+    <string name="backup_privacy_hint">फ़ाइल आप खुद ट्रांसफ़र करते हैं। सेटिंग्स कभी क्लाउड या किसी सर्वर पर नहीं भेजी जातीं।</string>
+    <string name="backup_current_section">मौजूदा सेटिंग्स</string>
+    <string name="backup_alerts_row">चालू अलर्ट</string>
+    <string name="backup_theme_row">थीम</string>
+    <string name="backup_hidden_apps_row">अलग रखे गए ऐप्स</string>
+    <string name="backup_gestures_row">तय किए गए जेस्चर</string>
+    <string name="backup_alerts_count">%2$d में से %1$d</string>
+    <string name="backup_theme_value">%1$s · %2$s</string>
+    <string name="backup_mode_light">लाइट</string>
+    <string name="backup_mode_dark">डार्क</string>
+    <string name="backup_mode_system">सिस्टम</string>
+    <string name="backup_exported">सेटिंग्स सेव हो गईं</string>
+    <string name="backup_imported">सेटिंग्स बहाल हो गईं</string>
+    <string name="backup_failed_message">विफल: %1$s</string>
+    <string name="backup_missing_file">चुनी गई फ़ाइल तक पहुँच नहीं है</string>
+    <string name="backup_unreadable_file">चुनी गई फ़ाइल पढ़ी नहीं जा सकी</string>
+</resources>
