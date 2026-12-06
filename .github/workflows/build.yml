@@ -9,23 +9,41 @@ on:
   pull_request:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      publish:
+        description: Sign and publish the current main version automatically
+        type: boolean
+        default: true
 
 permissions:
   contents: read
 
 concurrency:
   group: public-verification-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   verify:
     if: github.event_name != 'push' || github.ref == 'refs/heads/main' || contains(github.event.head_commit.message, '[verify public]')
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    timeout-minutes: 35
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+      version_code: ${{ steps.version.outputs.version_code }}
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
         with:
           persist-credentials: false
+      - name: Read release version
+        id: version
+        shell: bash
+        run: |
+          set -euo pipefail
+          config=build-logic/src/main/kotlin/kapsula.android.application.gradle.kts
+          version="$(sed -nE 's/^[[:space:]]*versionName = "([^"]+)"[[:space:]]*$/\1/p' "$config")"
+          code="$(sed -nE 's/^[[:space:]]*versionCode = ([0-9]+)[[:space:]]*$/\1/p' "$config")"
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ && "$code" =~ ^[1-9][0-9]*$ ]]
+          printf 'version=%s\nversion_code=%s\n' "$version" "$code" >> "$GITHUB_OUTPUT"
       - name: Check public source snapshot
         run: python3 tools/audit-public-source.py
       - name: Check release build helper syntax
@@ -94,7 +112,7 @@ jobs:
           test -n "$apk"
           badging="$("$ANDROID_HOME/build-tools/36.0.0/aapt" dump badging "$apk")"
           printf '%s\n' "$badging" | sed -n '1p'
-          grep -F "package: name='dev.capslux.island' versionCode='15' versionName='0.9.1'" <<< "$badging"
+          grep -F "package: name='dev.capslux.island' versionCode='${{ steps.version.outputs.version_code }}' versionName='${{ steps.version.outputs.version }}'" <<< "$badging"
           manifest="$("$ANDROID_HOME/build-tools/36.0.0/aapt" dump xmltree "$apk" AndroidManifest.xml)"
           for component in dev.capslux.island.LauncherBio dev.capslux.island.LauncherMaterial dev.capslux.island.fileprovider dev.kapsula.island.MainActivity dev.kapsula.island.service.accessibility.KapsulaAccessibilityService dev.kapsula.island.service.listener.KapsulaNotificationListener; do
             grep -F "$component" <<< "$manifest" >/dev/null
@@ -121,6 +139,14 @@ jobs:
           print(summary)
           Path("build/public-verification/apk-summary.txt").write_text(summary)
           PY
+      - name: Upload verified unsigned release
+        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.publish
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: verified-unsigned-release
+          path: app/build/outputs/apk/release/app-release-unsigned.apk
+          if-no-files-found: error
+          retention-days: 2
       - name: Upload verification reports
         if: always()
         uses: actions/upload-artifact@v4
@@ -132,3 +158,119 @@ jobs:
             **/build/reports/tests/**
             **/build/reports/detekt/**
           if-no-files-found: ignore
+
+  sign:
+    needs: verify
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.publish && github.repository == 'limankotovic-byte/Capslux'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    environment: release-public-signing
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: verified-unsigned-release
+          path: inputs
+      - uses: android-actions/setup-android@9fc6c4e9069bf8d3d10b2204b1fb8f6ef7065407
+        with:
+          packages: build-tools;36.0.0
+      - name: Sign with existing public certificate and verify
+        shell: bash
+        env:
+          VERSION: ${{ needs.verify.outputs.version }}
+          VERSION_CODE: ${{ needs.verify.outputs.version_code }}
+          KEYSTORE_BASE64: ${{ secrets.CAPSLUX_PUBLIC_RELEASE_KEYSTORE_BASE64 }}
+          STORE_PASSWORD: ${{ secrets.CAPSLUX_PUBLIC_RELEASE_STORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.CAPSLUX_PUBLIC_RELEASE_KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.CAPSLUX_PUBLIC_RELEASE_KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          umask 077
+          expected=4be1b1e40d32dd96e0bd86361cca01df2301c3d603b90c0726e57e4d700ca8e4
+          [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ && "$VERSION_CODE" =~ ^[1-9][0-9]*$ ]]
+          for name in KEYSTORE_BASE64 STORE_PASSWORD KEY_ALIAS KEY_PASSWORD; do
+            [[ -n ${!name} ]] || { echo "::error::Missing signing environment secret: $name"; exit 1; }
+          done
+          sdk="$ANDROID_HOME/build-tools/36.0.0"
+          input=inputs/app-release-unsigned.apk
+          metadata="package: name='dev.capslux.island' versionCode='$VERSION_CODE' versionName='$VERSION'"
+          info="$("$sdk/aapt" dump badging "$input" | sed -n '/^package: /p')"
+          [[ "$info" == "$metadata"* ]]
+          if "$sdk/apksigner" verify "$input" >/dev/null 2>&1; then exit 1; fi
+          tmp="$(mktemp -d)"
+          trap 'rm -rf -- "$tmp"' EXIT
+          printf '%s' "$KEYSTORE_BASE64" | base64 --decode > "$tmp/release.jks"
+          unset KEYSTORE_BASE64
+          keytool -exportcert -storetype JKS -keystore "$tmp/release.jks" -storepass:env STORE_PASSWORD -alias "$KEY_ALIAS" -file "$tmp/cert.der" >/dev/null 2>&1
+          [[ "$(sha256sum "$tmp/cert.der" | cut -d' ' -f1)" == "$expected" ]]
+          "$sdk/zipalign" -P 16 -f 4 "$input" "$tmp/aligned.apk"
+          mkdir signed
+          apk="capslux-$VERSION.apk"
+          "$sdk/apksigner" sign --ks "$tmp/release.jks" --ks-type JKS --ks-key-alias "$KEY_ALIAS" --ks-pass env:STORE_PASSWORD --key-pass env:KEY_PASSWORD --v4-signing-enabled false --out "signed/$apk" "$tmp/aligned.apk" >/dev/null 2>&1
+          unset STORE_PASSWORD KEY_ALIAS KEY_PASSWORD
+          rm -f "$tmp/release.jks"
+          "$sdk/apksigner" verify --verbose --print-certs "signed/$apk" > signed/verification.txt
+          actual="$(sed -n 's/^Signer #[0-9]* certificate SHA-256 digest: //p' signed/verification.txt)"
+          [[ "${actual,,}" == "$expected" ]]
+          "$sdk/zipalign" -c -P 16 4 "signed/$apk"
+          info="$("$sdk/aapt" dump badging "signed/$apk" | sed -n '/^package: /p')"
+          [[ "$info" == "$metadata"* ]]
+          (cd signed && sha256sum "$apk" > "$apk.sha256" && sha256sum -c "$apk.sha256")
+          printf 'Source commit: %s\nVersion: %s (%s)\n' "$GITHUB_SHA" "$VERSION" "$VERSION_CODE" >> signed/verification.txt
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: signed-public-release
+          path: signed/
+          if-no-files-found: error
+          retention-days: 14
+
+  publish:
+    needs: [verify, sign]
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.publish && github.repository == 'limankotovic-byte/Capslux'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: signed-public-release
+          path: signed
+      - name: Publish verified stable release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ needs.verify.outputs.version }}
+          VERSION_CODE: ${{ needs.verify.outputs.version_code }}
+        run: |
+          set -euo pipefail
+          [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ && "$VERSION_CODE" =~ ^[1-9][0-9]*$ ]]
+          tag="v$VERSION"
+          apk="capslux-$VERSION.apk"
+          (cd signed && sha256sum -c "$apk.sha256")
+          grep -Fx "Source commit: $GITHUB_SHA" signed/verification.txt
+          grep -Fx "Version: $VERSION ($VERSION_CODE)" signed/verification.txt
+          [[ "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)" == "$GITHUB_SHA" ]]
+          # Refuse to overwrite an existing tag or release.
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || git ls-remote --exit-code --tags origin "refs/tags/$tag" >/dev/null 2>&1; then
+            echo "::error::Release or tag already exists"; exit 1
+          fi
+          python3 - <<'PY'
+          import os, re
+          from pathlib import Path
+          version = os.environ["VERSION"]
+          text = Path("CHANGELOG.md").read_text()
+          m = re.search(r"^## \[" + re.escape(version) + r"\][^\n]*\n(.*?)(?=^## |\Z)", text, re.M | re.S)
+          if not m:
+              raise SystemExit("Missing changelog section for " + version)
+          notes = m.group(1).strip().replace("Release checks and device validation are required before publication.", "").strip()
+          if not notes:
+              raise SystemExit("Empty release notes")
+          Path("release-notes.md").write_text(notes + "\n")
+          PY
+          gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Capslux $VERSION" --notes-file release-notes.md --draft "signed/$apk" "signed/$apk.sha256" signed/verification.txt LICENSE NOTICE
+          gh release edit "$tag" --repo "$GITHUB_REPOSITORY" --draft=false --latest

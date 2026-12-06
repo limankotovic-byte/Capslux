@@ -43,3 +43,11 @@ F-Droid and other distribution channels may sign their own builds with
 different certificates. Android does not permit an ordinary in-place update
 between differently signed APKs with the same application ID. Back up settings
 before changing signing channels.
+
+## Automated GitHub releases
+
+Use Actions → Public edition verification → Run workflow on main with publish enabled. The workflow verifies and builds the unsigned APK, signs it in an isolated job, then publishes the stable release automatically. Ordinary pushes and pull requests never sign or publish.
+
+Before the first run, configure the `release-public-signing` environment with access restricted to main. Add the existing dedicated public key as environment secrets `CAPSLUX_PUBLIC_RELEASE_KEYSTORE_BASE64`, `CAPSLUX_PUBLIC_RELEASE_STORE_PASSWORD`, `CAPSLUX_PUBLIC_RELEASE_KEY_ALIAS`, and `CAPSLUX_PUBLIC_RELEASE_KEY_PASSWORD`. The signer enforces the established public certificate SHA-256 fingerprint. Do not generate a new key for an existing installation.
+
+Set the new versionName and increasing versionCode in the application build convention and add a matching CHANGELOG.md section before each release. Existing tags/releases are not overwritten. Review changes to the release workflow before merging; never grant signing secrets to untrusted pull requests.
