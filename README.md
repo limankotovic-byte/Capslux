@@ -13,14 +13,6 @@ A camera-centered overlay for system events, media and notifications, with expre
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 ![Languages](https://img.shields.io/badge/languages-15-64748B)
 
-<p align="center">
-  <a href="https://github.com/limankotovic-byte/Capslux#top"><img src="docs/star-capslux.svg" width="320" alt="Star Capslux on GitHub"></a>
-</p>
-
-<sub>Love Capslux? Give it a star using the GitHub Star button at the top of this page.</sub>
-
-[![GitHub stars](https://img.shields.io/github/stars/limankotovic-byte/Capslux?style=flat&color=39b980&label=Stars)](https://github.com/limankotovic-byte/Capslux/stargazers)
-
 [Installation](#installation) · [Screenshots](#screenshots) · [Features](#features) · [Privacy](PRIVACY.md) · [Build](#build-from-source)
 
 </div>
