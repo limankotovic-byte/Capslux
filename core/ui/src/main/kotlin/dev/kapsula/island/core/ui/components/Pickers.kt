@@ -73,6 +73,7 @@ import dev.kapsula.island.core.model.KapsulaPalette
 import dev.kapsula.island.core.model.KapsulaPalettes
 import dev.kapsula.island.core.ui.R
 import dev.kapsula.island.core.ui.theme.LocalKapsulaDimens
+import dev.kapsula.island.core.ui.theme.LocalTabActive
 import dev.kapsula.island.core.ui.theme.LocalKapsulaNeon
 import dev.kapsula.island.core.ui.theme.LocalKapsulaCoral
 import dev.kapsula.island.core.ui.theme.LocalKapsulaGlass
@@ -407,7 +408,9 @@ fun GestureStagePreview(
         )
     }
     val clock = remember { Animatable(0f) }
-    LaunchedEffect(gesture, mode) {
+    val active = LocalTabActive.current
+    LaunchedEffect(gesture, mode, active) {
+        if (!active) return@LaunchedEffect
         while (true) {
             clock.snapTo(0f)
             clock.animateTo(1f, tween(1450))

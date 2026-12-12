@@ -2,14 +2,6 @@ package dev.kapsula.island.ui
 
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedContent
-import androidx.compose.animation.core.Spring
-import androidx.compose.animation.core.spring
-import androidx.compose.animation.core.tween
-import androidx.compose.animation.fadeIn
-import androidx.compose.animation.fadeOut
-import androidx.compose.animation.slideInHorizontally
-import androidx.compose.animation.slideOutHorizontally
-import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.ScrollState
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
@@ -36,7 +28,10 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clipToBounds
+import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.Dp
 import dev.kapsula.island.R
@@ -45,17 +40,12 @@ import dev.kapsula.island.core.model.KapsulaSettings
 import dev.kapsula.island.core.model.SettingsUpdater
 import dev.kapsula.island.core.ui.KapsulaTab
 import dev.kapsula.island.core.ui.Routes
-import dev.kapsula.island.core.ui.components.NeonBackdrop
-import dev.kapsula.island.core.ui.components.CoralBackdrop
-import dev.kapsula.island.core.ui.components.DualToneBackdrop
-import dev.kapsula.island.core.ui.components.OpticalGlassBackdrop
 import dev.kapsula.island.core.ui.components.LiquidNavigationScope
 import dev.kapsula.island.core.ui.components.liquidNavigationAvailable
 import dev.kapsula.island.core.ui.components.liquidNavigationSource
 import dev.kapsula.island.core.ui.theme.LocalKapsulaNeon
 import dev.kapsula.island.core.ui.theme.LocalDualToneTheme
 import dev.kapsula.island.core.ui.theme.LocalKapsulaCoral
-import dev.kapsula.island.core.ui.theme.LocalKapsulaGlass
 import dev.kapsula.island.feature.about.AboutScreen
 import dev.kapsula.island.feature.about.LicensesScreen
 import dev.kapsula.island.feature.about.WhatsNewScreen
@@ -197,13 +187,22 @@ private fun AnimatedAppPage(
     content: @Composable (AppPage) -> Unit,
 ) {
     val quantum = LocalKapsulaNeon.current || LocalKapsulaCoral.current || LocalDualToneTheme.current != null
+    val rtl = LocalLayoutDirection.current == LayoutDirection.Rtl
     AnimatedContent(
-        targetState = page,
-        modifier = modifier,
+        targetState = page.copy(tab = 0),
+        modifier = modifier.clipToBounds(),
         contentAlignment = Alignment.TopCenter,
-        transitionSpec = { pageTransition(quantum, pageDirection(initialState, targetState)) },
+        transitionSpec = {
+            pageTransition(quantum, pageDirection(initialState, targetState) * if (rtl) -1 else 1)
+        },
         label = "kapsulaPage",
-    ) { visiblePage -> content(visiblePage) }
+    ) { visible ->
+        if (visible.route == null) {
+            TabDeck(tab = page.tab, content = content)
+        } else {
+            content(visible.copy(tab = page.tab))
+        }
+    }
 }
 
 @Composable

@@ -1,11 +1,8 @@
 package dev.kapsula.island.core.ui.components
 
-import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.animateFloatAsState
-import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.snap
 import androidx.compose.foundation.gestures.detectHorizontalDragGestures
-import androidx.compose.animation.core.tween
 import androidx.compose.animation.core.spring
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -17,7 +14,6 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
-import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -30,7 +26,6 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -40,7 +35,6 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.graphicsLayer
-import androidx.compose.ui.graphics.TransformOrigin
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalLayoutDirection
@@ -50,17 +44,22 @@ import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.style.TextOverflow
-import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.LayoutDirection
+import kotlin.math.PI
 import kotlin.math.roundToInt
+import kotlin.math.sin
 import androidx.compose.ui.unit.dp
 import dev.kapsula.island.core.ui.R
 import dev.kapsula.island.core.ui.theme.LocalKapsulaDimens
 import dev.kapsula.island.core.ui.theme.LocalKapsulaNeon
 import dev.kapsula.island.core.ui.theme.LocalDualToneTheme
-import dev.kapsula.island.core.ui.theme.LocalKapsulaCoral
 import dev.kapsula.island.core.ui.theme.LocalKapsulaGlass
 import dev.kapsula.island.core.ui.theme.isQuantumTheme
+
+/** Continuous magnetic curve: gentle attraction near each tab, no jumps at midpoints. */
+@Suppress("MagicNumber")
+internal fun magneticTabPosition(position: Float): Float =
+    position - .11f * sin(position * (2f * PI.toFloat()))
 
 /** Стеклянная пилюля: одно пружинящее стекло переезжает между неподвижными вкладками. */
 @Composable
@@ -77,35 +76,19 @@ fun PillNavBar(
     var dragPosition by remember(items.size) { mutableStateOf<Float?>(null) }
     val currentSelection by rememberUpdatedState(selection)
     val select by rememberUpdatedState(onSelect)
-    val travel = animateFloatAsState(
-        targetValue = dragPosition ?: selection.toFloat(),
-        animationSpec =
-            when {
-                dragPosition != null -> snap()
-                isNeon || optical -> spring(dampingRatio = 0.82f, stiffness = 420f)
-                else -> spring(dampingRatio = 0.68f, stiffness = 360f)
-            },
-        label = "navigation-glass-drop",
-    )
-    // Keep deformation independent of travel: release can recoil even when the
-    // finger lands exactly on the destination and the position stops moving.
+    // One interruptible position animation. Drag targets track the finger directly;
+    // taps never restart a separate deformation timeline.
     val dragging = dragPosition != null
-    val squash = remember(items.size) { Animatable(0f) }
-    val lastSelection = remember(items.size) { intArrayOf(selection) }
-    LaunchedEffect(dragging, selection) {
-        val changed = lastSelection[0] != selection
-        lastSelection[0] = selection
-        if (dragging) {
-            squash.animateTo(1f, spring(dampingRatio = 0.76f, stiffness = 540f))
-        } else {
-            // A tap or a very short drag also produces a visible squash.
-            if (changed && squash.value < 0.45f) {
-                squash.animateTo(0.90f, tween(85))
-            }
-            // Signed overshoot produces a vertical rebound, then settles.
-            squash.animateTo(0f, spring(dampingRatio = 0.38f, stiffness = 380f))
-        }
-    }
+    val travel = animateFloatAsState(
+        targetValue = dragPosition?.let(::magneticTabPosition) ?: selection.toFloat(),
+        animationSpec = if (dragging) snap() else spring(dampingRatio = 1f, stiffness = 850f),
+        label = "navigation-travel",
+    )
+    val squash = animateFloatAsState(
+        targetValue = if (dragging) .045f else 0f,
+        animationSpec = spring(dampingRatio = 1f, stiffness = 600f),
+        label = "navigation-drag-compliance",
+    )
     val colors = MaterialTheme.colorScheme
     val live = liquidNavigationAvailable() && optical
     val paper = LocalDualToneTheme.current?.takeIf {
@@ -122,7 +105,7 @@ fun PillNavBar(
         val direction = if (LocalLayoutDirection.current == LayoutDirection.Rtl) -1f else 1f
         val dragModifier = Modifier.pointerInput(items.size, slotPx, direction) {
             detectHorizontalDragGestures(
-                onDragStart = { dragPosition = travel.value },
+                onDragStart = { dragPosition = travel.value.coerceIn(0f, items.lastIndex.toFloat()) },
                 onDragEnd = {
                     val target = (dragPosition ?: currentSelection.toFloat()).roundToInt().coerceIn(items.indices)
                     select(target)
@@ -137,24 +120,13 @@ fun PillNavBar(
         }
         Box(
             Modifier
-                .offset { IntOffset((slot * travel.value.coerceIn(0f, items.lastIndex.toFloat())).roundToPx(), 0) }
                 .width(slot)
                 .height(52.dp)
                 .padding(horizontal = 2.dp)
                 .graphicsLayer {
-                    val t = squash.value.coerceIn(-0.35f, 1.10f)
-                    scaleX = 1f + 0.36f * t
-                    scaleY = 1f - 0.42f * t
-                    // Stretch toward the inside at the outer tabs so the
-                    // parent capsule mask does not cut the glass highlight.
-                    val p = travel.value.coerceIn(0f, items.lastIndex.toFloat())
-                    val pivot = when {
-                        items.size == 1 -> 0.5f
-                        p < 0.5f -> p
-                        p > items.lastIndex - 0.5f -> 1f - (items.lastIndex - p)
-                        else -> 0.5f
-                    }
-                    transformOrigin = TransformOrigin(if (direction > 0f) pivot else 1f - pivot, 0.5f)
+                    translationX = slotPx * travel.value.coerceIn(0f, items.lastIndex.toFloat()) * direction
+                    scaleX = 1f - squash.value
+                    scaleY = 1f - squash.value * .55f
                 }
                 .then(if (paper != null) Modifier.artPrintSurface(paper, CircleShape, true)
                     else if (live) Modifier.clip(CircleShape)
@@ -193,24 +165,26 @@ private fun NavBarEntry(item: NavItem, selected: Boolean, onClick: () -> Unit, m
     } else if (LocalKapsulaGlass.current && colors.background.luminance() < 0.45f) {
         if (selected) Color.White else Color(0xFFDCE5EA)
     } else if (selected) colors.onPrimaryContainer else colors.onSurfaceVariant
-    val animated = isQuantumTheme() || LocalKapsulaGlass.current
-    val tint = if (animated) {
-        animateColorAsState(targetTint, tween(220), label = "quantum-nav-tint").value
-    } else {
-        targetTint
+    val focus = remember(colors.primary, colors.secondary) {
+        TactileIndication(colors.primary, colors.secondary, null, pressEnabled = false)
     }
     Column(
         modifier = modifier
             .clip(CircleShape)
-            .rainContact()
-            .selectable(selected, role = Role.Tab, onClick = onClick)
+            .selectable(
+                selected = selected,
+                interactionSource = null,
+                indication = focus,
+                role = Role.Tab,
+                onClick = onClick,
+            )
             .heightIn(min = 52.dp)
             .padding(horizontal = 2.dp, vertical = 5.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.spacedBy(2.dp, Alignment.CenterVertically),
     ) {
         Icon(
-            item.icon, contentDescription = null, tint = tint,
+            item.icon, contentDescription = null, tint = targetTint,
             modifier = Modifier.size(LocalKapsulaDimens.current.navIconSize),
         )
         Text(
@@ -218,7 +192,7 @@ private fun NavBarEntry(item: NavItem, selected: Boolean, onClick: () -> Unit, m
             style = MaterialTheme.typography.labelSmall,
             maxLines = 1,
             overflow = TextOverflow.Ellipsis,
-            color = tint,
+            color = targetTint,
         )
     }
 }

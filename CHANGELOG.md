@@ -6,6 +6,7 @@
 - Refresh event sources when permissions change. Report unavailable notification actions and show runtime counters in diagnostics.
 - Confirm backup imports after saving, check widget bindings and support both versioned and legacy backups.
 - Add three power profiles, reduce slider writes, cache Halo notification colors and load Midnight Purr artwork on demand.
+- Switch tabs with a linked slide instead of a fade, keep visited tabs ready and load installed apps only when opening the app picker. Share jellyfish animation frames across menu tiles.
 
 ## [0.9.1] - 2026-12-06
 

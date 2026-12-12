@@ -26,6 +26,7 @@ import androidx.compose.ui.draw.drawWithCache
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.graphics.drawscope.drawIntoCanvas
 import androidx.compose.ui.graphics.nativeCanvas
@@ -85,7 +86,9 @@ private fun Modifier.moltenLayers(kind: MoltenTexture, gallery: Boolean): Modifi
     val mode = if (gallery || kind == MoltenTexture.ICON) SceneMotion.STATIC else LocalSceneMotion.current
     val clock = if (gallery) null else LocalSakuraClock.current
     val still = drawWithCache {
-        val texture = staticThemeTexture(kind, size, this, layoutDirection, large = kind == MoltenTexture.BACKDROP) {
+        // Active cards differ only by their borders, drawn outside the texture.
+        val key = if (kind == MoltenTexture.ACTIVE) MoltenTexture.CARD else kind
+        val texture = staticThemeTexture(key, size, this, layoutDirection, large = kind == MoltenTexture.BACKDROP) {
             drawIntoCanvas {
                 painter.drawStill(
                     it.nativeCanvas,
@@ -107,7 +110,8 @@ private fun Modifier.moltenLayers(kind: MoltenTexture, gallery: Boolean): Modifi
         onDrawBehind { drawSakuraTexture(texture) }
     }
     if (mode == SceneMotion.STATIC || clock == null) return still
-    return still.drawWithCache {
+    // The moving heat can invalidate its own layer without recording the rock texture again.
+    return still.graphicsLayer().drawWithCache {
         val bounds = RectF(0f, 0f, size.width, size.height)
         onDrawBehind {
             drawIntoCanvas {
