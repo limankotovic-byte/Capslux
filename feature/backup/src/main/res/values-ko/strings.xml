@@ -22,4 +22,6 @@
     <string name="backup_failed_message">실패: %1$s</string>
     <string name="backup_missing_file">선택한 파일에 접근할 수 없음</string>
     <string name="backup_unreadable_file">선택한 파일을 읽을 수 없음</string>
+    <string name="backup_rebind">가져왔습니다. 위젯을 다시 선택하세요.</string>
+    <string name="backup_too_large">파일이 2 MiB를 초과합니다</string>
 </resources>

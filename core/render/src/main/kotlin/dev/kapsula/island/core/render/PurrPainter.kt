@@ -44,6 +44,19 @@ object PurrArtwork {
     @Volatile internal var seated: Bitmap? = null
         private set
 
+    @Synchronized
+    fun release() {
+        sleeping = null
+        peeking = null
+        calico = null
+        white = null
+        whiteSleeping = null
+        gingerSleeping = null
+        butterfly = null
+        stretching = null
+        seated = null
+    }
+
     fun install(context: Context) {
         val poses = sleeping != null && peeking != null && calico != null
         val sleepingPoses = white != null && whiteSleeping != null && gingerSleeping != null

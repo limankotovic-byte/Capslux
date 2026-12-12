@@ -1,6 +1,13 @@
 # Changelog
 
-## [0.9.1] - Unreleased
+## [0.9.2] - Unreleased
+
+- The media switch now controls both the player and music Halo. Improve artwork recovery, live event restoration and lock-screen privacy.
+- Refresh event sources when permissions change. Report unavailable notification actions and show runtime counters in diagnostics.
+- Confirm backup imports after saving, check widget bindings and support both versioned and legacy backups.
+- Add three power profiles, reduce slider writes, cache Halo notification colors and load Midnight Purr artwork on demand.
+
+## [0.9.1] - 2026-12-06
 
 First public edition of Capslux.
 

@@ -22,4 +22,6 @@
     <string name="backup_failed_message">Помилка: %1$s</string>
     <string name="backup_missing_file">немає доступу до вибраного файлу</string>
     <string name="backup_unreadable_file">не вдалося прочитати вибраний файл</string>
+    <string name="backup_rebind">Імпортовано. Виберіть віджет знову.</string>
+    <string name="backup_too_large">Файл більший за 2 МіБ</string>
 </resources>

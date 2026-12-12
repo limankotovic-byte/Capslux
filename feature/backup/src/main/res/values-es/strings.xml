@@ -22,4 +22,6 @@
     <string name="backup_failed_message">Error: %1$s</string>
     <string name="backup_missing_file">no se puede acceder al archivo seleccionado</string>
     <string name="backup_unreadable_file">no se pudo leer el archivo seleccionado</string>
+    <string name="backup_rebind">Importado. Selecciona el widget de nuevo.</string>
+    <string name="backup_too_large">Archivo superior a 2 MiB</string>
 </resources>

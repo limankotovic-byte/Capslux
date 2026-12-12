@@ -355,4 +355,26 @@ class HaloFlowTest {
             ),
         )
     }
+
+    @Test
+    fun noticeCacheExpiresWithoutAnotherNotification() {
+        val cache = HaloNoticeCache()
+        val snapshot = HaloFlowSnapshot(notice = HaloNotice("chat", 1_000L))
+        val settings = HaloConfig(flow = HaloFlowConfig(enabled = true, notificationAccent = true))
+        cache.update(snapshot, settings, 0, 1_000L)
+        assertEquals(1, cache.pending.size)
+        val dots = cache.dots
+        cache.update(snapshot.copy(music = music), settings, 0, 1_100L)
+        assertEquals(true, dots === cache.dots)
+        val expiry = cache.nextChange
+        cache.update(snapshot, settings, 0, expiry)
+        assertEquals(0, cache.dots.size)
+        assertEquals(
+            HaloFlowPolicy.select(snapshot, settings, expiry),
+            HaloFlowPolicy.select(snapshot, settings, expiry, cache),
+        )
+        val afterExit = expiry + HaloTimeline.EXIT_MS
+        cache.update(snapshot, settings, 0, afterExit)
+        assertEquals(null, HaloFlowPolicy.select(snapshot, settings, afterExit, cache))
+    }
 }

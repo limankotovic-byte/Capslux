@@ -405,4 +405,7 @@
     <string name="halo_guide_profile_music">Muzyka zachowuje pierścień podczas odtwarzania, chyba że przypięto transfer.</string>
     <string name="halo_guide_profile_minimal">Jedno główne zdarzenie; zwykłe powiadomienia w historii.</string>
     <string name="island_animation_phoenix_hint">Płynna fala żaru odsłania kartę od obiektywu i wypala ją podczas zamykania.</string>
+    <string name="power_smooth">Maksymalna płynność</string>
+    <string name="power_balanced">Zrównoważony</string>
+    <string name="power_saver">Oszczędzanie energii</string>
 </resources>

@@ -423,11 +423,7 @@ object HaloSecondaryNotices {
         return snapshot.notices
             .ifEmpty { listOfNotNull(snapshot.notice) }
             .filter { notice ->
-                val duration =
-                    (config.apps[notice.packageName]?.notificationMinutes ?: config.flow.notificationMinutes)
-                        .coerceIn(HaloFlowConfig.MIN_NOTICE_MINUTES, HaloFlowConfig.MAX_NOTICE_MINUTES) *
-                        HaloFlowConfig.MILLIS_PER_MINUTE
-                now >= notice.atMillis && now - notice.atMillis < duration &&
+                now >= notice.atMillis && now < notice.expiresAt(config) &&
                     config.allows(notice.packageName, HaloEventKind.MESSAGE)
             }.groupBy { it.packageName }
             .values
@@ -502,6 +498,7 @@ object HaloFlowPolicy {
         snapshot: HaloFlowSnapshot,
         config: HaloConfig,
         now: Long,
+        cache: HaloNoticeCache? = null,
     ): HaloFlowFocus? {
         if (!config.isFlowActive(snapshot)) return null
         val music =
@@ -511,7 +508,7 @@ object HaloFlowPolicy {
                     musicFocus(it, config.flow, now, config.apps[it.packageName]?.musicSpectrum)
                 }
         val energy = snapshot.energy?.let { energyFocus(it, config.flow.energy, now) }
-        val notice = noticeFocus(snapshot, config, now)
+        val notice = noticeFocus(snapshot, config, now, cache)
         val liveMusic = music?.takeUnless { it.task.status == HaloStatus.PAUSED }
         // New messages briefly interrupt a dancing music Halo; music resumes automatically.
         // Without live music the reminder yields to charging and to a paused player.
@@ -523,8 +520,9 @@ object HaloFlowPolicy {
         snapshot: HaloFlowSnapshot,
         config: HaloConfig,
         now: Long,
+        cache: HaloNoticeCache? = null,
     ): Long {
-        val notice = if (config.isFlowActive(snapshot)) noticeFocus(snapshot, config, now) else null
+        val notice = if (config.isFlowActive(snapshot)) noticeFocus(snapshot, config, now, cache) else null
         return notice?.wakeAt(now) ?: Long.MAX_VALUE
     }
 
@@ -596,21 +594,9 @@ object HaloFlowPolicy {
         snapshot: HaloFlowSnapshot,
         config: HaloConfig,
         now: Long,
+        cache: HaloNoticeCache?,
     ): HaloFlowFocus? {
-        // Reminders are opt-in: without the accent no chat ever takes the ring.
-        val notices =
-            (snapshot.notices.ifEmpty { listOfNotNull(snapshot.notice) })
-                .takeIf { config.flow.notificationAccent }
-                .orEmpty()
-        val available =
-            notices
-                .filter {
-                    now < it.atMillis + config.noticeDurationMs(it.packageName) + HaloTimeline.EXIT_MS
-                }.filter { config.allows(it.packageName, HaloEventKind.MESSAGE) }
-                .groupBy { it.packageName }
-                .values
-                .mapNotNull { entries -> entries.maxByOrNull { it.atMillis } }
-                .sortedByDescending { it.atMillis }
+        val available = cache?.primary ?: primaryNotices(snapshot, config, now)
         val latest = available.firstOrNull() ?: return null
         // Several chats share the single ring: they take turns at the reminder cadence.
         val turn =
@@ -637,6 +623,25 @@ object HaloFlowPolicy {
             noticeIntervalMs = config.noticeIntervalMs(current.packageName),
             noticeKind = current.kind,
         )
+    }
+
+    internal fun primaryNotices(
+        snapshot: HaloFlowSnapshot,
+        config: HaloConfig,
+        now: Long,
+    ): List<HaloNotice> {
+        // Reminders are opt-in: without the accent no chat ever takes the ring.
+        val notices =
+            (snapshot.notices.ifEmpty { listOfNotNull(snapshot.notice) })
+                .takeIf { config.flow.notificationAccent }
+                .orEmpty()
+        return notices
+            .filter { now < it.expiresAt(config) + HaloTimeline.EXIT_MS }
+            .filter { config.allows(it.packageName, HaloEventKind.MESSAGE) }
+            .groupBy { it.packageName }
+            .values
+            .mapNotNull { entries -> entries.maxByOrNull { it.atMillis } }
+            .sortedByDescending { it.atMillis }
     }
 
     /** Per-app reminder duration in millis, clamped to the configurable range. */
@@ -732,3 +737,58 @@ private fun showsIndeterminateRing(
     liveRing: Boolean,
     mode: HaloMusicMode,
 ): Boolean = liveRing || (mode != HaloMusicMode.MINIMAL && mode != HaloMusicMode.SPECTRUM)
+
+private fun HaloNotice.expiresAt(config: HaloConfig): Long =
+    atMillis + (config.apps[packageName]?.notificationMinutes ?: config.flow.notificationMinutes)
+        .coerceIn(HaloFlowConfig.MIN_NOTICE_MINUTES, HaloFlowConfig.MAX_NOTICE_MINUTES) *
+        HaloFlowConfig.MILLIS_PER_MINUTE
+
+/** A playback position tick does not change notice membership or colors. */
+class HaloNoticeCache {
+    private var notices: List<HaloNotice>? = null
+    private var single: HaloNotice? = null
+    private var config: HaloConfig? = null
+    private var accent = 0
+    private var active = false
+    var nextChange = Long.MAX_VALUE
+        private set
+    internal var primary = emptyList<HaloNotice>()
+        private set
+    var pending = emptyList<HaloNotice>()
+        private set
+    var dots = emptyList<Int>()
+        private set
+    private var palettes = emptyMap<HaloNotice, List<Long>?>()
+
+    fun colors(notice: HaloNotice): List<Long>? = palettes[notice]
+
+    fun update(
+        snapshot: HaloFlowSnapshot,
+        settings: HaloConfig,
+        theme: Int,
+        now: Long,
+    ) {
+        val visible = settings.isNoticeLayerActive(snapshot)
+        val sameInput = notices === snapshot.notices && single == snapshot.notice && active == visible
+        val sameStyle = settings === config && accent == theme
+        if (sameInput && sameStyle && now < nextChange) return
+        notices = snapshot.notices
+        single = snapshot.notice
+        config = settings
+        accent = theme
+        active = visible
+        primary = HaloFlowPolicy.primaryNotices(snapshot, settings, now)
+        pending = HaloSecondaryNotices.pending(snapshot, settings, now)
+        nextChange = pending.minOfOrNull { it.expiresAt(settings) } ?: Long.MAX_VALUE
+        primary.forEach { nextChange = minOf(nextChange, it.expiresAt(settings) + HaloTimeline.EXIT_MS) }
+        snapshot.notices.ifEmpty { listOfNotNull(single) }.forEach {
+            if (it.atMillis > now) nextChange = minOf(nextChange, it.atMillis)
+        }
+        palettes = pending.associateWith { HaloSecondaryNotices.colors(it, settings) }
+        dots = pending.take(MAX_DOTS).map { colors(it)?.firstOrNull()?.toInt() ?: theme }
+    }
+
+    private companion object {
+        const val MAX_DOTS = 4
+    }
+}

@@ -70,7 +70,7 @@ class ScreenshotSource(
                 contentObserver,
             )
             observer = contentObserver
-        }.onFailure { logSourceFailure(TAG, "наблюдение за скриншотами недоступно", it) }
+        }.getOrThrow()
     }
 
     override fun stop() {
@@ -89,7 +89,7 @@ class ScreenshotSource(
         if (latest.first == lastPublished) return
         val bitmap = loadPreview(latest.first)
         currentCoroutineContext().ensureActive()
-        publishIfFresh(latest, bitmap)
+        kotlinx.coroutines.withContext(Dispatchers.Main.immediate) { publishIfFresh(latest, bitmap) }
     }
 
     /** Повторная проверка после приостановки: снимок мог быть опубликован другим вызовом. */

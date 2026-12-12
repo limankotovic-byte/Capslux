@@ -73,7 +73,7 @@ class IslandSearchController(
             }
         engine.showSearchResults(hits)
         // Строка в журнале: по ней видно, что искали и сколько нашлось (диагностика P-6).
-        KapsulaLog.d(TAG, "поиск «${query.take(MAX_LOGGED_QUERY)}»: совпадений ${hits.size}")
+        KapsulaLog.d(TAG, "поиск: совпадений ${hits.size}")
     }
 
     /** «Поиск» на клавиатуре запускает ближайшее совпадение (первое в списке). */
@@ -97,7 +97,7 @@ class IslandSearchController(
         if (done) {
             engine.collapse()
         } else {
-            KapsulaLog.w(TAG, "не удалось запустить «$id»")
+            KapsulaLog.w(TAG, "не удалось запустить приложение")
         }
         return done
     }

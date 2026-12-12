@@ -58,7 +58,7 @@ class ScreenSource(
     private fun watchSettings(key: String, observer: ContentObserver) {
         runCatching {
             context.contentResolver.registerContentObserver(Settings.System.getUriFor(key), false, observer)
-        }.onFailure { Log.w(TAG, "наблюдение за $key недоступно: ${it.message}") }
+        }.onFailure { Log.w(TAG, "наблюдение недоступно: ${it.javaClass.simpleName}") }
     }
 
     private fun watchTorch() {
@@ -83,7 +83,7 @@ class ScreenSource(
             manager.registerTorchCallback(callback, Handler(Looper.getMainLooper()))
             cameraManager = manager
             torchCallback = callback
-        }.onFailure { Log.w(TAG, "состояние фонарика недоступно: ${it.message}") }
+        }.onFailure { Log.w(TAG, "состояние фонарика недоступно: ${it.javaClass.simpleName}") }
     }
 
     private fun readInt(key: String, fallback: Int): Int =

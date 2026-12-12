@@ -39,7 +39,9 @@ import dev.kapsula.island.core.ui.theme.LocalKapsulaDimens
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import kotlinx.serialization.json.Json
+import dev.kapsula.island.core.model.BackupSections
+import dev.kapsula.island.core.model.WidgetSettings
+import android.appwidget.AppWidgetManager
 
 /**
  * Подэкран «Резервное копирование» (02 §6.3): экспорт и импорт документа настроек
@@ -78,12 +80,12 @@ fun BackupScreen(
         rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
             if (uri == null) return@rememberLauncherForActivityResult
             scope.launch {
-                val result = runCatching { readImport(context, uri) }
+                status = null
+                val result = runCatching { importSettings(context, uri, updater) }
                 result.fold(
-                    onSuccess = { transform ->
-                        updater.update(transform)
+                    onSuccess = { rebind ->
                         failed = false
-                        status = context.getString(R.string.backup_imported)
+                        status = context.getString(if (rebind) R.string.backup_rebind else R.string.backup_imported)
                     },
                     onFailure = { cause ->
                         failed = true
@@ -222,30 +224,38 @@ private suspend fun writeSettings(
     settings: KapsulaSettings,
 ) {
     withContext(Dispatchers.IO) {
-        val text = BackupJson.encodeToString(KapsulaSettings.serializer(), settings)
+        val version = context.packageManager.getPackageInfo(context.packageName, 0).versionName.orEmpty()
+        val text = ImportCodec.encode(settings, BackupSections.ALL, System.currentTimeMillis(), version)
+        val bytes = text.toByteArray()
+        require(bytes.size <= MAX_BACKUP_BYTES) { context.getString(R.string.backup_too_large) }
         val stream =
             context.contentResolver.openOutputStream(uri)
                 ?: error(context.getString(R.string.backup_missing_file))
-        stream.use { it.write(text.toByteArray()) }
+        stream.use { it.write(bytes) }
     }
 }
 
-/** Читает файл и готовит преобразование для текущих настроек в DataStore. */
-private suspend fun readImport(
-    context: Context,
-    uri: Uri,
-): (KapsulaSettings) -> KapsulaSettings =
+private suspend fun importSettings(context: Context, uri: Uri, updater: SettingsUpdater): Boolean =
     withContext(Dispatchers.IO) {
-        val stream =
-            context.contentResolver.openInputStream(uri)
-                ?: error(context.getString(R.string.backup_unreadable_file))
-        ImportCodec.prepareImport(stream.bufferedReader().use { it.readText() })
+        val stream = context.contentResolver.openInputStream(uri)
+            ?: error(context.getString(R.string.backup_unreadable_file))
+        val bytes = stream.use { it.readNBytes(MAX_BACKUP_BYTES + 1) }
+        require(bytes.size <= MAX_BACKUP_BYTES) { context.getString(R.string.backup_too_large) }
+        val transform = ImportCodec.prepareImport(bytes.decodeToString(throwOnInvalidSequence = true))
+        var rebind = false
+        updater.commit { current ->
+            val restored = transform(current)
+            val id = restored.widget.appWidgetId
+            // Widget IDs are local to the host; even a numeric match on another host is unsafe.
+            rebind = id != WidgetSettings.NO_WIDGET &&
+                (id != current.widget.appWidgetId || AppWidgetManager.getInstance(context).getAppWidgetInfo(id) == null)
+            if (rebind) restored.copy(widget = WidgetSettings()) else restored
+        }
+        rebind
     }
 
 private val ImportCodec = BackupCodec()
-
-/** Плоский JSON для экспорта всех настроек (06 §4). */
-private val BackupJson: Json = Json { ignoreUnknownKeys = true }
+private const val MAX_BACKUP_BYTES = 2 * 1024 * 1024
 
 /** Имя файла, которое подставляем в системный диалог сохранения (02 §6.3). */
 private const val EXPORT_FILE_NAME = "kapsula-settings.json"

@@ -22,8 +22,8 @@ extensions.configure<ApplicationExtension> {
         applicationId = "dev.capslux.island"
         minSdk = 33
         targetSdk = 36
-        versionCode = 15
-        versionName = "0.9.1"
+        versionCode = 16
+        versionName = "0.9.2"
     }
 
     buildTypes {

@@ -9,7 +9,6 @@ import dev.kapsula.island.core.model.FileTransfer
 import dev.kapsula.island.core.model.HaloConfig
 import dev.kapsula.island.core.model.HaloOwnerPriority
 import dev.kapsula.island.core.model.HaloTask
-import dev.kapsula.island.core.model.HaloUnknownProgress
 import dev.kapsula.island.core.model.IslandEvent
 import dev.kapsula.island.core.model.IslandKind
 import dev.kapsula.island.core.model.IslandState
@@ -37,8 +36,9 @@ class IslandEventController(
     private val scope: CoroutineScope,
     private val cardController: IslandCardController? = null,
     private val isEnabled: () -> Boolean,
+    private val mediaEnabled: () -> Boolean = { true },
     private val haloConfig: () -> HaloConfig = { HaloConfig() },
-    private val haloTransfer: (HaloTask) -> IslandEvent,
+    haloTransfer: (HaloTask) -> IslandEvent,
     private val noticeContent: (Boolean) -> IslandContent? = { null },
 ) {
     private var hideJob: Job? = null
@@ -48,7 +48,7 @@ class IslandEventController(
     private var companionKind: IslandKind? = null
     private var currentTransfer: IslandEvent? = null
     private var currentOngoing: IslandEvent? = null
-    private var openedHaloId: String? = null
+    private val transfers = ActiveTransfers(haloConfig, haloTransfer)
     private var displayedDownload: IslandEvent? = null
     private var lastRecordingAlertAt: Long? = null
 
@@ -80,7 +80,10 @@ class IslandEventController(
         scope.launch {
             IslandEventBus.clears.collect { kind ->
                 when (kind) {
-                    currentKind -> hideNow()
+                    currentKind -> if (kind == AlertCatalog.MEDIA.kind) {
+                        reset()
+                        restoreActive()
+                    } else hideNow()
                     companionKind -> {
                         engine.clearCompanion()
                         companionKind = null
@@ -91,7 +94,7 @@ class IslandEventController(
     }
 
     fun refreshTransfers() {
-        val event = resolveTransfer()
+        val event = transfers.resolve()
         if (currentTransfer == event) return
         currentTransfer = event
         if (event == null) {
@@ -99,7 +102,7 @@ class IslandEventController(
         } else if (isEnabled()) {
             val content = event.toContent()
             when {
-                engine.state == IslandState.HIDDEN -> restoreTransfer()
+                engine.state == IslandState.HIDDEN -> restoreActive()
                 currentKind == event.kind -> engine.refreshContent(decorate(content))
                 companionKind == event.kind -> engine.refreshCompanion(content)
                 engine.state == IslandState.EXPANDED || currentKind != null -> {
@@ -122,8 +125,23 @@ class IslandEventController(
         }
     }
 
-    /** Music stays compact without Halo, but yields to higher-priority live events. */
-    fun restoreMusic() {
+    /** Calls, navigation and timers take precedence over transfers and music. */
+    fun restoreActive() {
+        if (engine.state == IslandState.HIDDEN && currentKind == FileTransfer.KIND) currentKind = null
+        if (!mediaEnabled()) {
+            if (currentKind == AlertCatalog.MEDIA.kind) reset()
+            if (companionKind == AlertCatalog.MEDIA.kind) {
+                engine.clearCompanion()
+                companionKind = null
+            }
+        }
+        restoreOngoing()
+        restoreTransfer()
+        restoreMusic()
+    }
+
+    private fun restoreMusic() {
+        if (!mediaEnabled() || IslandEventBus.locked.value) return
         if (haloConfig().enabled) {
             val collapsedMedia = currentKind == AlertCatalog.MEDIA.kind && engine.state == IslandState.COLLAPSED
             if (collapsedMedia && hideJob?.isActive != true) scheduleHide(STICKY_DISPLAY_MS)
@@ -139,11 +157,10 @@ class IslandEventController(
         !haloConfig().enabled && currentKind == AlertCatalog.MEDIA.kind &&
             HaloEventStore.flow.value.music?.islandEvent?.playing == true
 
-    fun restoreTransfer() {
+    private fun restoreTransfer() {
         if (engine.state == IslandState.HIDDEN && isEnabled()) {
-            if (currentKind == FileTransfer.KIND) currentKind = null
             if (currentKind != null) return
-            val event = resolveTransfer() ?: return
+            val event = transfers.resolve() ?: return
             if (!engine.haloOwnsTransfer(event.transfer?.notificationKey)) showTransfer(event.toContent())
         }
     }
@@ -153,59 +170,19 @@ class IslandEventController(
      * когда остров уже свернулся и пилюлю заменило кольцо (ТЗ §2.1.4).
      */
     fun openHaloTransfer(task: HaloTask) {
-        if (!isEnabled()) return
+        if (!isEnabled() || IslandEventBus.locked.value) return
         val latest = HaloEventStore.snapshot.value.byId(task.id) ?: return
-        openedHaloId = latest.id
-        HaloEventStore.select(latest.id)
-        val event = eventFor(latest)
+        val event = transfers.open(latest)
         currentTransfer = event
         showTransfer(event.toContent())
         engine.expand()
     }
 
     fun openHaloEvent(event: IslandEvent) {
+        if (!allows(event)) return
         if (!isEnabled() || engine.state != IslandState.HIDDEN) return
         presentEvent(event, event.toContent())
         engine.expand()
-    }
-
-    private fun resolveTransfer(): IslandEvent? {
-        val config = haloConfig()
-        val legacy = IslandEventBus.transfer.value
-        return if (config.enabled) {
-            openedTransfer(config) ?: usualTransfer(config, legacy)
-        } else {
-            openedHaloId = null
-            legacy
-        }
-    }
-
-    private fun openedTransfer(config: HaloConfig): IslandEvent? {
-        val task = HaloEventStore.snapshot.value.byId(openedHaloId)?.takeIf(config::showsRingFor)
-        if (task == null) openedHaloId = null
-        return task?.let(::eventFor)
-    }
-
-    private fun usualTransfer(config: HaloConfig, legacy: IslandEvent?): IslandEvent? {
-        val legacyTask = HaloEventStore.snapshot.value.byId(legacy?.transfer?.notificationKey)
-        if (legacy != null && !(legacyTask != null && hidesUnknown(config, legacyTask))) {
-            return if (legacyTask == null) legacy else eventFor(legacyTask)
-        }
-        return HaloEventStore.focused(
-            policy = config.focusPolicy,
-            allows = { config.allows(it.sourcePackage, it.kind) && !hidesUnknown(config, it) },
-            priorityOf = { config.priorityOf(it.sourcePackage) },
-        )?.let(::eventFor)
-    }
-
-    private fun hidesUnknown(config: HaloConfig, task: HaloTask): Boolean =
-        config.unknownProgress == HaloUnknownProgress.HIDDEN && task.progress == null &&
-            config.allows(task.sourcePackage, task.kind)
-
-    private fun eventFor(task: HaloTask): IslandEvent {
-        val fallback = haloTransfer(task)
-        val legacy = IslandEventBus.transfer.value?.takeIf { it.transfer?.notificationKey == task.id }
-        return legacy?.copy(progress = task.progress, value = fallback.value) ?: fallback
     }
 
     private fun showTransfer(content: IslandContent) {
@@ -218,6 +195,7 @@ class IslandEventController(
 
     /** The listener owns a live event until its real notification disappears. */
     private fun onOngoing(event: IslandEvent?) {
+        if (IslandEventBus.locked.value && event?.notificationCard != null) return
         currentOngoing = event
         if (!isEnabled()) return
         if (event == null) {
@@ -245,7 +223,7 @@ class IslandEventController(
             } else {
                 engine.dismiss()
             }
-            restoreTransfer()
+            restoreActive()
         }
     }
 
@@ -283,15 +261,20 @@ class IslandEventController(
     }
 
     private fun restoreOngoing() {
-        val event = currentOngoing ?: return
+        val event = currentOngoing?.takeUnless {
+            IslandEventBus.locked.value && it.notificationCard != null
+        } ?: return
         if (!isEnabled() || currentKind != null || engine.state != IslandState.HIDDEN) return
         currentKind = event.kind
         hideJob?.cancel()
         engine.show(decorate(event.toContent(), fresh = true))
     }
 
+    private fun allows(event: IslandEvent): Boolean =
+        !IslandEventBus.locked.value && (event.kind != AlertCatalog.MEDIA.kind || mediaEnabled())
+
     private fun onEvent(event: IslandEvent) {
-        if (!isEnabled()) return
+        if (!isEnabled() || !allows(event)) return
         when (event.kind) {
             AlertCatalog.SCREEN_RECORDING.kind -> presentRecordingAlert(event)
             FileTransfer.STORE_INSTALLED_KIND, FileTransfer.DOWNLOADED_KIND ->
@@ -382,16 +365,16 @@ class IslandEventController(
 
     /** Remove any potentially private overlay immediately when the device locks. */
     fun hidePrivateNotices() {
-        groupJob?.cancel()
-        val privateKinds = setOf(SymphonyNoticeStore.GROUP_KIND, SymphonyNoticeStore.HISTORY_KIND,
-            IslandKind("message_telegram"), IslandKind("notification"),
-            FileTransfer.STORE_INSTALLED_KIND, FileTransfer.DOWNLOADED_KIND)
-        if (currentKind in privateKinds || companionKind in privateKinds) reset()
+        reset()
+        currentTransfer = null
+        transfers.clearSelection()
+        ScreenshotArtwork.clear()
+        NotificationArtwork.clear()
     }
 
     fun openNoticeHistory(history: Boolean = true) {
         val busy = !isEnabled() || criticalActive()
-        if (busy || engine.state == IslandState.EXPANDED) return
+        if (busy || IslandEventBus.locked.value || engine.state == IslandState.EXPANDED) return
         val content = noticeContent(history) ?: return
         hideJob?.cancel()
         engine.clearCompanion()
@@ -518,12 +501,6 @@ class IslandEventController(
         return true
     }
 
-    private fun isHaloMinimalBusy(halo: HaloConfig, primary: IslandKind?, kind: IslandKind): Boolean =
-        halo.enabled && halo.ownerPriority == HaloOwnerPriority.MINIMAL && primary != null && primary != kind
-
-    private fun isHaloPeek(halo: HaloConfig, kind: IslandKind): Boolean =
-        halo.enabled && (kind.id == "message_telegram" || kind.id == "notification")
-
     private fun showHaloPeek(event: IslandEvent, base: IslandContent, primary: IslandKind?) {
         firstPeekAt = SystemClock.uptimeMillis()
         currentKind = event.kind
@@ -574,9 +551,7 @@ class IslandEventController(
             // В раскрытой карточке таймер не тикает: остров ждёт действия пользователя.
             hideJob?.cancel()
             if (state == IslandState.HIDDEN) {
-                restoreTransfer()
-                restoreOngoing()
-                restoreMusic()
+                restoreActive()
             }
         } else {
             val pinnedTransfer = currentKind == FileTransfer.KIND && currentTransfer != null
@@ -597,9 +572,7 @@ class IslandEventController(
                 currentKind = null
                 companionKind = null
                 engine.dismiss()
-                restoreTransfer()
-                restoreOngoing()
-                restoreMusic()
+                restoreActive()
             }
         }
     }
@@ -608,12 +581,12 @@ class IslandEventController(
         hideJob?.cancel()
         currentKind = null
         companionKind = null
-        openedHaloId = null
+        transfers.clearSelection()
         engine.clearCompanion()
         // Раскрытую карточку не выдёргиваем: остров уйдёт после сворачивания (04 §4.4).
         if (engine.state == IslandState.EXPANDED) return
         engine.dismiss()
-        restoreTransfer()
+        restoreActive()
     }
 
     fun reset() {
@@ -727,3 +700,9 @@ internal fun displayDurationMs(
 
 internal const val STICKY_DISPLAY_MS = 4_000L
 internal const val DEFAULT_DISPLAY_MS = 3_000L
+
+private fun isHaloMinimalBusy(halo: HaloConfig, primary: IslandKind?, kind: IslandKind): Boolean =
+    halo.enabled && halo.ownerPriority == HaloOwnerPriority.MINIMAL && primary != null && primary != kind
+
+private fun isHaloPeek(halo: HaloConfig, kind: IslandKind): Boolean =
+    halo.enabled && (kind.id == "message_telegram" || kind.id == "notification")

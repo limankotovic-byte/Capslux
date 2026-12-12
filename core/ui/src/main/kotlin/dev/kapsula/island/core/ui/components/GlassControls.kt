@@ -1,5 +1,8 @@
 package dev.kapsula.island.core.ui.components
 
+import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.spring
 import androidx.compose.foundation.Canvas
@@ -238,9 +241,30 @@ fun GlassSlider(
     val colors = MaterialTheme.colorScheme
     val isNeon = LocalKapsulaNeon.current
     val localLens = rememberLiquidControlState()
+    val pending = remember { mutableStateOf<Float?>(null) }
+    val lastPreview = remember { mutableStateOf(0L) }
+    val commit by rememberUpdatedState(onValueChange)
+    val flush = remember {
+        {
+            pending.value?.let { final ->
+                pending.value = null
+                commit(final)
+            }
+            Unit
+        }
+    }
+    DisposableEffect(Unit) { onDispose(flush) }
     Slider(
-        value = value,
-        onValueChange = onValueChange,
+        value = pending.value ?: value,
+        onValueChange = { next ->
+            pending.value = next
+            val now = android.os.SystemClock.uptimeMillis()
+            if (now - lastPreview.value >= PREVIEW_INTERVAL_MS) {
+                lastPreview.value = now
+                commit(next)
+            }
+        },
+        onValueChangeFinished = flush,
         modifier = modifier.heightIn(min = 48.dp).then(rainDrag),
         interactionSource = interactions,
         valueRange = valueRange,
@@ -386,3 +410,5 @@ private fun GlassSliderTrack(fraction: Float, localLens: LegacyLens?) {
         }
     }
 }
+
+private const val PREVIEW_INTERVAL_MS = 100L

@@ -73,7 +73,7 @@ class ActionExecutor(
         )
 
     fun execute(action: ActionSpec): Boolean = runCatching { dispatch(action) }
-        .onFailure { Log.w(TAG, "действие ${action.id} не выполнено: ${it.message}") }
+        .onFailure { Log.w(TAG, "действие не выполнено: ${it.javaClass.simpleName}") }
         .getOrDefault(false)
 
     private fun dispatch(action: ActionSpec): Boolean =

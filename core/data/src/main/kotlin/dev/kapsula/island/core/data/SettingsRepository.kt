@@ -1,5 +1,6 @@
 package dev.kapsula.island.core.data
 
+import kotlinx.coroutines.flow.distinctUntilChanged
 import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.edit
@@ -37,13 +38,17 @@ class SettingsRepository(
     private val migrations: SettingsMigrations = SettingsMigrations(),
     private val targetSchemaVersion: Int = SettingsSchema.CURRENT_VERSION,
 ) {
-    val settings: Flow<KapsulaSettings> = dataStore.data.map { prefs -> decode(prefs) }
+    val settings: Flow<KapsulaSettings> = dataStore.data.map { prefs -> decode(prefs) }.distinctUntilChanged()
 
     /** Текущее значение (одиночное чтение с применением миграций). */
     suspend fun current(): KapsulaSettings = decode(dataStore.data.first())
 
     suspend fun update(transform: (KapsulaSettings) -> KapsulaSettings): KapsulaSettings {
-        val updated = dataStore.updateData { prefs -> encode(transform(decode(prefs))) }
+        val updated = dataStore.updateData { prefs ->
+            val current = decode(prefs)
+            val next = transform(current)
+            if (next == current && prefs[SCHEMA_VERSION_KEY] == targetSchemaVersion) prefs else encode(next)
+        }
         return decode(updated)
     }
 
@@ -52,7 +57,15 @@ class SettingsRepository(
         dataStore.edit { it.clear() }
     }
 
+    private var cached: Pair<Preferences, KapsulaSettings>? = null
+
+    @Synchronized
     private fun decode(prefs: Preferences): KapsulaSettings {
+        cached?.let { if (it.first == prefs) return it.second }
+        return decodeDocument(prefs).also { cached = prefs to it }
+    }
+
+    private fun decodeDocument(prefs: Preferences): KapsulaSettings {
         val raw = prefs[SETTINGS_JSON_KEY] ?: return SettingsSchema.DEFAULTS
         val storedVersion = prefs[SCHEMA_VERSION_KEY] ?: SettingsSchema.CURRENT_VERSION
         val element = json.parseToJsonElement(raw).jsonObject

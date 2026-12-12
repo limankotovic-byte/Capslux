@@ -403,4 +403,7 @@
     <string name="halo_guide_profile_music">Aktarım sabitlenmedikçe çalan müzik halkayı korur.</string>
     <string name="halo_guide_profile_minimal">Bir ana olay; sıradan bildirimler geçmişte.</string>
     <string name="island_animation_phoenix_hint">Akan kor dalgası kartı lensten ortaya çıkarır ve kapanırken ters yönde yakıp yok eder.</string>
+    <string name="power_smooth">Maksimum akıcılık</string>
+    <string name="power_balanced">Dengeli</string>
+    <string name="power_saver">Pil tasarrufu</string>
 </resources>

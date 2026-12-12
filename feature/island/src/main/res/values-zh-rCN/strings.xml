@@ -402,4 +402,7 @@
     <string name="halo_guide_profile_music">音乐播放时占用圆环，除非固定了传输。</string>
     <string name="halo_guide_profile_minimal">一个主事件，普通通知收录至历史。</string>
     <string name="island_animation_phoenix_hint">流动的余烬从镜头显现卡片，收起时反向将其燃尽。</string>
+    <string name="power_smooth">最流畅</string>
+    <string name="power_balanced">均衡</string>
+    <string name="power_saver">省电</string>
 </resources>

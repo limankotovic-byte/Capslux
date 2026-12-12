@@ -40,6 +40,7 @@ val releaseSigning =
     }
 
 extensions.configure<ApplicationExtension> {
+    defaultConfig.testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     val releaseConfig =
         releaseSigning?.let { values ->
             val missing = values.filterValues { it.isNullOrBlank() }.keys
@@ -62,6 +63,8 @@ extensions.configure<ApplicationExtension> {
 }
 
 dependencies {
+    androidTestImplementation("androidx.test:runner:1.6.2")
+    androidTestImplementation("androidx.test.ext:junit:1.2.1")
     implementation(project(":core:common"))
     implementation(project(":core:data"))
     implementation(project(":core:model"))

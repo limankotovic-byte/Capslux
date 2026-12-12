@@ -22,4 +22,6 @@
     <string name="backup_failed_message">Başarısız: %1$s</string>
     <string name="backup_missing_file">seçilen dosyaya erişilemiyor</string>
     <string name="backup_unreadable_file">seçilen dosya okunamadı</string>
+    <string name="backup_rebind">İçe aktarıldı. Widget’ı yeniden seçin.</string>
+    <string name="backup_too_large">Dosya 2 MiB sınırını aşıyor</string>
 </resources>

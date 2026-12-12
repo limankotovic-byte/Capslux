@@ -413,4 +413,7 @@
     <string name="island_position_preset_update">Оновити пресет</string>
     <string name="island_position_preset_restore">Застосувати збережений пресет</string>
     <string name="island_position_preset_delete">Видалити пресет</string>
+    <string name="power_smooth">Максимальна плавність</string>
+    <string name="power_balanced">Баланс</string>
+    <string name="power_saver">Енергозбереження</string>
 </resources>

@@ -402,4 +402,7 @@
     <string name="halo_guide_profile_music">転送が固定されていなければ、再生中の音楽がリングを使います。</string>
     <string name="halo_guide_profile_minimal">メインイベントは1つ、通常の通知は履歴に入ります。</string>
     <string name="island_animation_phoenix_hint">流れる火の粉の波がレンズからカードを現し、閉じると逆向きに焼き消します。</string>
+    <string name="power_smooth">滑らかさ優先</string>
+    <string name="power_balanced">バランス</string>
+    <string name="power_saver">省電力</string>
 </resources>

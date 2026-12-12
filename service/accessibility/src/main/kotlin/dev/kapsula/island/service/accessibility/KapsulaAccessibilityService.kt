@@ -1,5 +1,8 @@
 package dev.kapsula.island.service.accessibility
 
+import dev.kapsula.island.core.model.PowerProfile
+import dev.kapsula.island.core.common.event.IslandEventBus
+import dev.kapsula.island.core.model.AlertResolver
 import android.accessibilityservice.AccessibilityService
 import android.accessibilityservice.AccessibilityServiceInfo
 import android.app.KeyguardManager
@@ -22,8 +25,7 @@ import dev.kapsula.island.core.common.event.HaloEventStore
 import dev.kapsula.island.core.common.event.SymphonyNoticeStore
 import android.os.SystemClock
 import dev.kapsula.island.core.common.log.KapsulaLog
-import dev.kapsula.island.core.data.SettingsRepository
-import dev.kapsula.island.core.data.di.kapsulaDataStore
+import dev.kapsula.island.core.data.di.settingsRepository
 import dev.kapsula.island.core.render.resolveThemeColors
 import dev.kapsula.island.core.model.ActionSpec
 import dev.kapsula.island.core.model.AlertCatalog
@@ -82,7 +84,8 @@ class KapsulaAccessibilityService : AccessibilityService() {
     private var sourceRegistry: SourceRegistry? = null
     private var eventController: IslandEventController? = null
     private var launcherPackages: Set<String> = emptySet()
-    private var visibilityAllowed = true
+    private var loaded = false
+    private var visibilityAllowed = false
     private var debugControls: IslandDebugControls? = null
     private var searchController: IslandSearchController? = null
 
@@ -108,6 +111,7 @@ class KapsulaAccessibilityService : AccessibilityService() {
             notificationTimeout = NOTIFICATION_TIMEOUT_MS
         }
 
+        syncLock()
         val overlayHost = OverlayHost(this).also { host = it }
         overlayHost.attach()
         val overlayEngine = OverlayEngine(overlayHost).also { engine = it }
@@ -125,12 +129,12 @@ class KapsulaAccessibilityService : AccessibilityService() {
 
         bindEvents(overlayEngine, scope, cards)
         SourceRegistry(this) { appSettings }.also { registry ->
-            registry.start()
             sourceRegistry = registry
         }
 
         refreshGeometry()
         observeSettings(scope)
+        observePermissions(scope)
         observeHalo(scope, overlayEngine)
         observeHaloPower()
         collectLauncherPackages(scope)
@@ -154,6 +158,7 @@ class KapsulaAccessibilityService : AccessibilityService() {
             scope = scope,
             cardController = cards,
             isEnabled = { settings.enabled && visibilityAllowed },
+            mediaEnabled = { AlertResolver.resolve(AlertCatalog.MEDIA.kind, appSettings)?.enabled == true },
             haloConfig = { appSettings.halo },
             haloTransfer = ::haloTransferEvent,
             noticeContent = ::symphonyNoticeContent,
@@ -266,20 +271,35 @@ class KapsulaAccessibilityService : AccessibilityService() {
         return executor
     }
 
+    private fun observePermissions(scope: CoroutineScope) {
+        scope.launch {
+            IslandEventBus.permissionChanges.collect {
+                if (!loaded) return@collect
+                sourceRegistry?.sync(appSettings)
+                evaluateVisibility()
+            }
+        }
+    }
+
     private fun observeSettings(scope: CoroutineScope) {
-        val repository = SettingsRepository(applicationContext.kapsulaDataStore)
+        val repository = applicationContext.settingsRepository
         val reliability = ReliabilityCenter(applicationContext)
         scope.launch {
             var heartbeatJob: Job? = null
             repository.settings.collect { value ->
+                loaded = true
+                val previous = appSettings
                 appSettings = value
+                sourceRegistry?.sync(value)
                 settings = value.island
                 engine?.updateGestures(
                     value.gestures, value.island.requireUnlockForGestures, value.behavior.musicSwipes,
                 )
                 engine?.updateAnimation(value.animation)
                 engine?.updateCompanion(value.companion)
-                refreshGeometry()
+                val styleChanged = previous.style != value.style || previous.font != value.font
+                val sceneChanged = previous.theme != value.theme || previous.halo != value.halo
+                if (previous.island != value.island || styleChanged || sceneChanged) refreshGeometry()
                 evaluateVisibility()
                 eventController?.refreshTransfers()
                 if (!settings.enabled) {
@@ -383,23 +403,39 @@ class KapsulaAccessibilityService : AccessibilityService() {
         }
     }
 
-    private fun evaluateVisibility() {
-        val overlayEngine = engine ?: return
-        val foreground = tracker?.foregroundPackage()
-        if (getSystemService(KeyguardManager::class.java)?.isKeyguardLocked == true) {
-            eventController?.hidePrivateNotices()
-            if (overlayEngine.isShowingWidget) overlayEngine.collapse()
-            SymphonyNoticeStore.clearPreviews()
+    private fun visibilityReason(hide: Boolean, locked: Boolean): String = when {
+        !settings.enabled -> "disabled"
+        locked -> "locked"
+        hide -> "policy"
+        else -> "ready"
+    }
+
+    private fun syncLock(): Boolean {
+        val locked = getSystemService(KeyguardManager::class.java)?.isKeyguardLocked == true ||
+            getSystemService(PowerManager::class.java)?.isInteractive == false
+        if (IslandEventBus.locked.value != locked) {
+            IslandEventBus.locked.value = locked
+            if (locked) {
+                eventController?.hidePrivateNotices()
+                SymphonyNoticeStore.clearPreviews()
+            }
+            sourceRegistry?.sync(appSettings)
         }
+        return locked
+    }
+
+    private fun evaluateVisibility() {
+        val overlayEngine = engine?.takeIf { loaded } ?: return
+        val foreground = tracker?.foregroundPackage()
+        val locked = syncLock()
         // Поиск не скрываем при появлении клавиатуры, но общий переключатель важнее.
         val hide = if (!settings.enabled) {
             true
         } else if (!overlayEngine.isSearching) {
-            val keyguardManager = getSystemService(KeyguardManager::class.java)
             VisibilityPolicy.shouldHide(
                 settings = settings,
                 isLauncherForeground = foreground in launcherPackages,
-                isKeyguardLocked = keyguardManager?.isKeyguardLocked == true,
+                isKeyguardLocked = locked,
                 foregroundPackage = foreground,
             )
         } else {
@@ -408,11 +444,11 @@ class KapsulaAccessibilityService : AccessibilityService() {
         if (hide && visibilityAllowed) {
             eventController?.reset()
         }
+        IslandEventBus.visibility = visibilityReason(hide, locked)
         visibilityAllowed = !hide
         updateHaloVisibility()
         if (!hide) {
-            eventController?.restoreTransfer()
-            eventController?.restoreMusic()
+            eventController?.restoreActive()
         }
     }
 
@@ -425,8 +461,10 @@ class KapsulaAccessibilityService : AccessibilityService() {
         // Insets окна ACCESSIBILITY_OVERLAY на ColorOS показывают скрытый статусбар даже на рабочем столе.
         // Не объявляем полноэкранный режим по источнику, который никогда не видел сам статусбар.
         val fullscreen = statusBarReportedVisible && statusBarVisible == false
-        overlayEngine.setPowerSave(power?.isPowerSaveMode == true)
-        val allowed = settings.enabled && visibilityAllowed && power?.isInteractive != false
+        overlayEngine.setPowerSave(
+            power?.isPowerSaveMode == true || appSettings.halo.profile == PowerProfile.SAVER,
+        )
+        val allowed = settings.enabled && visibilityAllowed && !IslandEventBus.locked.value
         overlayEngine.setHaloVisibility(allowed = allowed, fullscreen = fullscreen)
         overlayEngine.setCameraTouchAllowed(
             allowed && !fullscreen && appSettings.behavior.cameraTouch &&
@@ -438,6 +476,8 @@ class KapsulaAccessibilityService : AccessibilityService() {
         val receiver = object : BroadcastReceiver() {
             override fun onReceive(context: Context?, intent: Intent?) {
                 if (intent?.action == Intent.ACTION_SCREEN_OFF) {
+                    IslandEventBus.locked.value = true
+                    sourceRegistry?.sync(appSettings)
                     eventController?.hidePrivateNotices()
                     SymphonyNoticeStore.clearPreviews()
                 }
@@ -447,6 +487,7 @@ class KapsulaAccessibilityService : AccessibilityService() {
         registerReceiver(
             receiver,
             IntentFilter().apply {
+                addAction(Intent.ACTION_USER_PRESENT)
                 addAction(Intent.ACTION_SCREEN_ON)
                 addAction(Intent.ACTION_SCREEN_OFF)
                 addAction(PowerManager.ACTION_POWER_SAVE_MODE_CHANGED)
@@ -530,7 +571,7 @@ class KapsulaAccessibilityService : AccessibilityService() {
         )
         overlayEngine.updateGeometry(geometry)
         updateHaloVisibility()
-        eventController?.restoreTransfer()
+        eventController?.restoreActive()
     }
 
     /**
@@ -676,8 +717,11 @@ class KapsulaAccessibilityService : AccessibilityService() {
         sessionScope?.cancel()
         sessionScope = null
         settings = IslandSettings(enabled = false)
-        visibilityAllowed = true
+        visibilityAllowed = false
+        loaded = false
         appSettings = KapsulaSettings()
+        IslandEventBus.locked.value = false
+        IslandEventBus.visibility = "offline"
         sourceRegistry?.stop()
         sourceRegistry = null
         eventController = null

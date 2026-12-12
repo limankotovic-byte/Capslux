@@ -452,7 +452,9 @@ class IslandCardController(
 
     private fun sendNotificationAction(command: NotificationCommand, notificationKey: String?) {
         val ref = notificationKey ?: return
-        IslandEventBus.requestNotificationAction(NotificationCommandRequest(ref, command))
+        if (!IslandEventBus.requestNotificationAction(NotificationCommandRequest(ref, command))) {
+            Toast.makeText(context, R.string.command_unavailable, Toast.LENGTH_SHORT).show()
+        }
     }
 
     /** Ongoing call/navigation/timer controls are drawn only when the provider offers them. */
@@ -604,7 +606,7 @@ class IslandCardController(
                 IslandSliderIds.MEDIA_PROGRESS -> Unit
             }
         }.onFailure {
-            KapsulaLog.w(TAG, "громкость не изменилась: ${it.message}")
+            KapsulaLog.w(TAG, "громкость не изменилась: ${it.javaClass.simpleName}")
         }
     }
 
@@ -630,7 +632,7 @@ class IslandCardController(
                 else -> notificationCommand(id)?.let { sendNotificationAction(it, notificationKey) }
             }
         }.onFailure {
-            KapsulaLog.w(TAG, "действие чипа $id не выполнено: ${it.message}")
+            KapsulaLog.w(TAG, "действие чипа не выполнено: ${it.javaClass.simpleName}")
         }
         refreshCard()
     }

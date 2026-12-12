@@ -1,5 +1,8 @@
 package dev.kapsula.island.service.overlay
 
+import dev.kapsula.island.core.common.event.IslandEventBus
+import dev.kapsula.island.core.model.HaloNoticeCache
+import dev.kapsula.island.core.model.PowerProfile
 import android.animation.ValueAnimator
 import dev.kapsula.island.core.common.log.DiagnosticEvent
 import dev.kapsula.island.core.common.log.CameraDiagnosticGeometry
@@ -181,6 +184,7 @@ class OverlayEngine(
     private val haloFusion = HaloFusionRuntime()
     private var activityColors = emptyList<Int>()
     private var secondaryReminder: HaloSecondaryReminder? = null
+    private val noticeCache = HaloNoticeCache()
     private var noticeDots = emptyList<Int>()
     private var activityRefreshAt = 0L
     private var flowFocus: HaloFlowFocus? = null
@@ -449,7 +453,8 @@ class OverlayEngine(
      * пока остров виден в любом состоянии. Кадры прекращаются вместе с событием.
      */
     private fun barsAnimating(): Boolean =
-        !haloPowerSave && ValueAnimator.areAnimatorsEnabled() &&
+        haloConfig.profile == PowerProfile.SMOOTH && !haloPowerSave &&
+            ValueAnimator.areAnimatorsEnabled() &&
             (compactContent.playing || barsAnimateTransfer()) &&
             state != IslandState.HIDDEN && pillReveal.fraction > BARS_REVEAL_MIN
 
@@ -666,6 +671,7 @@ class OverlayEngine(
         endWidget()
         animator.cancel()
         resetHalo()
+        content = DEFAULT_CONTENT
         state = IslandState.HIDDEN
         syncClockTicks()
         motion.resetToCollapsed()
@@ -1101,6 +1107,7 @@ class OverlayEngine(
     private fun clearCompanionExchange() = companionExchange.clear()
 
     private fun onFrame(nowMs: Long): Boolean {
+        IslandEventBus.frames.incrementAndGet()
         cardResize.retire(nowMs)
         val cardWasMoving = motion.isAnimating
         val cardMoving = motion.tick(nowMs)
@@ -1176,20 +1183,30 @@ class OverlayEngine(
             renderFrame(canvas)
         } finally {
             host.endSystemBlurFrame()
-            val sceneTick = dev.kapsula.island.core.model.SakuraPetals.interval(collapsedStyle.sceneMotion)
-            // Saver: keep actual playback progress current at 1 Hz, without
-            // a continuous frame loop. Other progress is pushed by its source.
-            val mediaTick = haloPowerSave && state != IslandState.HIDDEN &&
-                content.playing && content.mediaDurationMs != null && content.mediaPositionMs != null
-            val sceneReady = !haloPowerSave && sceneTick > 0L &&
-                collapsedStyle.dualTone?.studio?.livingScene == true
-            val sceneVisible = state != IslandState.HIDDEN || pillReveal.isAnimating
-            if (mediaTick) {
-                host.requestDecorativeRender(MEDIA_SAVER_TICK_MS)
-            } else if (sceneReady && sceneVisible) {
-                host.requestDecorativeRender(sceneTick)
-            } else host.cancelDecorativeRender()
+            scheduleDecorations()
         }
+    }
+
+    private fun hasTimedPlayback(): Boolean =
+        content.playing && content.mediaDurationMs != null && content.mediaPositionMs != null
+
+    private fun scheduleDecorations() {
+        val sceneTick = dev.kapsula.island.core.model.SakuraPetals.interval(collapsedStyle.sceneMotion)
+        // Saver: keep actual playback progress current at 1 Hz, without
+        // a continuous frame loop. Other progress is pushed by its source.
+        val limited = haloPowerSave || haloConfig.profile != PowerProfile.SMOOTH
+        val mediaTick = limited && state != IslandState.HIDDEN && hasTimedPlayback()
+        val sceneReady = !haloPowerSave && sceneTick > 0L &&
+            collapsedStyle.dualTone?.studio?.livingScene == true
+        val sceneVisible = state != IslandState.HIDDEN || pillReveal.isAnimating
+        if (mediaTick) {
+            host.requestDecorativeRender(if (haloPowerSave) MEDIA_SAVER_TICK_MS else HaloFusionMath.ECO_TICK_MS)
+        } else if (sceneReady && sceneVisible) {
+            host.requestDecorativeRender(
+                if (haloConfig.profile == PowerProfile.BALANCED) maxOf(sceneTick, HaloFusionMath.ECO_TICK_MS)
+                else sceneTick,
+            )
+        } else host.cancelDecorativeRender()
     }
 
     @Suppress("CyclomaticComplexMethod", "LongMethod") // Layer order and stable-shape gates.
@@ -1594,6 +1611,7 @@ class OverlayEngine(
         val wasTouchable = canTapHalo()
         val transfer = focusedHaloTask()
         updateTransferClock(transfer, now)
+        noticeCache.update(HaloEventStore.flow.value, haloConfig, haloThemeAccent, now)
         updateFlowFocus(transfer, now)
         val task = when (sceneOwner) {
             HaloSceneOwner.TRANSFER -> transfer
@@ -1605,16 +1623,15 @@ class OverlayEngine(
         val wasFinishing = haloCompletion != null
         val motionEnabled = !haloPowerSave && ValueAnimator.areAnimatorsEnabled()
         refreshActivityColors(now)
-        val pendingNotices = if (isCriticalPill()) emptyList() else
-            HaloSecondaryNotices.pending(HaloEventStore.flow.value, haloConfig, now)
+        ownerWakeAt = minOf(ownerWakeAt, noticeCache.nextChange)
+        val critical = isCriticalPill()
+        val pendingNotices = if (critical) emptyList() else noticeCache.pending
         val secondary = task?.kind != HaloEventKind.MESSAGE && task != null
         secondaryReminder = if (secondary && haloConfig.ownerPriority != HaloOwnerPriority.MINIMAL)
             HaloSecondaryNotices.reminder(pendingNotices, haloConfig, now, sceneOwner == HaloSceneOwner.TRANSFER)
             else null
-        noticeDots = if (haloConfig.ownerPriority == HaloOwnerPriority.MINIMAL) emptyList() else
-            pendingNotices.take(MAX_NOTICE_DOTS).map {
-                (HaloSecondaryNotices.colors(it, haloConfig)?.firstOrNull() ?: haloThemeAccent.toLong()).toInt()
-            }
+        noticeDots = if (critical || haloConfig.ownerPriority == HaloOwnerPriority.MINIMAL) emptyList()
+            else noticeCache.dots
         secondaryReminder?.let { ownerWakeAt = minOf(ownerWakeAt, it.nextWake) }
         val effect = updateHaloFrame(now, motionEnabled)
         syncHaloBlocker(wasTouchable, previousTask?.id)
@@ -1626,7 +1643,7 @@ class OverlayEngine(
         if (!moving && ownerWakeAt != Long.MAX_VALUE && task == null) {
             scheduleHaloWake(now, ownerWakeAt, Long.MAX_VALUE, Long.MAX_VALUE)
         }
-        if (moving && haloConfig.ecoMotion && !haloTransitional(wasFinishing)) {
+        if (moving && haloConfig.profile != PowerProfile.SMOOTH && !haloTransitional(wasFinishing)) {
             scheduleHaloWake(now, now + HaloFusionMath.ECO_TICK_MS, Long.MAX_VALUE, Long.MAX_VALUE)
             return false
         }
@@ -1682,7 +1699,7 @@ class OverlayEngine(
         val finishing = haloCompletion != null || (completion != null && isRecentHaloCompletion(completion))
         val snapshot = HaloEventStore.flow.value
         val critical = isCriticalPill()
-        val next = if (critical) null else HaloFlowPolicy.select(snapshot, haloConfig, now)
+        val next = if (critical) null else HaloFlowPolicy.select(snapshot, haloConfig, now, noticeCache)
         val pinned = isTransferPinned(transfer)
         sceneOwner = HaloScenePolicy.select(
             transfer, next, haloConfig.ownerPriority, now,
@@ -1710,7 +1727,7 @@ class OverlayEngine(
         if (critical) return Long.MAX_VALUE
         val snapshot = HaloEventStore.flow.value
         val reminder = if (haloConfig.ownerPriority != HaloOwnerPriority.TRANSFERS_FIRST || transfer == null) {
-            HaloFlowPolicy.nextReminderWake(snapshot, haloConfig, now)
+            HaloFlowPolicy.nextReminderWake(snapshot, haloConfig, now, noticeCache)
         } else {
             Long.MAX_VALUE
         }
@@ -1796,7 +1813,7 @@ class OverlayEngine(
         haloVisual = haloVisual?.let { visual ->
             val reminder = secondaryReminder
             if (reminder != null && reminder.strength > 0f && !isCriticalPill()) {
-                val colors = HaloSecondaryNotices.colors(reminder.notice, haloConfig)
+                val colors = noticeCache.colors(reminder.notice)
                     ?: haloThemeSpectrum.map { it.toLong() }.takeIf { it.size >= 2 }
                     ?: listOf(haloThemeAccent.toLong(), (haloThemeSecondary ?: haloThemeAccent).toLong())
                 // No change to owner, progress, or hit target. Only the palette flashes.
@@ -2055,7 +2072,6 @@ class OverlayEngine(
 
 
         /** Предел индикаторов уведомлений в ярлыке-точках. */
-        private const val MAX_NOTICE_DOTS = 4
 
         private val NOTIFICATION_BODY_KINDS = setOf("notification", "message_telegram", "symphony_notices")
 

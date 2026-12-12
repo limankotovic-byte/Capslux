@@ -402,4 +402,7 @@
     <string name="halo_guide_profile_music">Musik mempertahankan cincin saat diputar, kecuali transfer disematkan.</string>
     <string name="halo_guide_profile_minimal">Satu peristiwa utama; notifikasi biasa masuk riwayat.</string>
     <string name="island_animation_phoenix_hint">Gelombang bara menampilkan kartu dari lensa dan membakarnya saat menutup.</string>
+    <string name="power_smooth">Paling mulus</string>
+    <string name="power_balanced">Seimbang</string>
+    <string name="power_saver">Hemat baterai</string>
 </resources>

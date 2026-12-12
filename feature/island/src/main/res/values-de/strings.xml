@@ -403,4 +403,7 @@
     <string name="halo_guide_profile_music">Musik behält beim Abspielen den Ring, außer eine Übertragung ist angeheftet.</string>
     <string name="halo_guide_profile_minimal">Ein Hauptereignis; gewöhnliche Benachrichtigungen im Verlauf.</string>
     <string name="island_animation_phoenix_hint">Eine fließende Glutwelle enthüllt die Karte von der Linse aus und lässt sie beim Schließen verglühen.</string>
+    <string name="power_smooth">Maximale Flüssigkeit</string>
+    <string name="power_balanced">Ausgewogen</string>
+    <string name="power_saver">Energiesparen</string>
 </resources>

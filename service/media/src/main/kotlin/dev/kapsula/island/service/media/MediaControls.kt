@@ -42,7 +42,7 @@ class MediaControls(context: Context) {
                 Control.PREVIOUS -> transport.skipToPrevious()
             }
             true
-        }.onFailure { Log.w(TAG, "медиа-действие недоступно: ${it.message}") }.getOrDefault(false)
+        }.onFailure { Log.w(TAG, "медиа: ${it.javaClass.simpleName}") }.getOrDefault(false)
     }
 
     /** Перемотка на долю трека 0...1 (слайдер прогресса в карточке). */
@@ -86,7 +86,7 @@ class MediaControls(context: Context) {
         sessions.firstOrNull { it.playbackState?.state == PlaybackState.STATE_PLAYING }
             ?: sessions.firstOrNull { it.playbackState?.state != PlaybackState.STATE_STOPPED }
             ?: sessions.firstOrNull()
-    }.onFailure { Log.w(TAG, "медиа-сессии недоступны: ${it.message}") }.getOrNull()
+    }.onFailure { Log.w(TAG, "сессии: ${it.javaClass.simpleName}") }.getOrNull()
 
     private companion object {
         const val TAG = "KapsulaMediaControls"

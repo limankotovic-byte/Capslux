@@ -93,17 +93,18 @@ class NetworkSource(
 
     override fun start() {
         val connectivity = context.getSystemService(ConnectivityManager::class.java)
+        wifiInitialized = false
         airplaneReceiver.register()
         runCatching {
             connectivity?.registerNetworkCallback(wifiRequest(), wifiCallback)
             connectivity?.registerNetworkCallback(vpnRequest(), vpnCallback)
-        }.onFailure { Log.w(TAG, "сетевые колбэки недоступны: ${it.message}") }
+        }.onFailure { Log.w(TAG, "сетевые колбэки недоступны: ${it.javaClass.simpleName}") }
 
         runCatching {
             val manager = context.getSystemService(TetheringManager::class.java)
             manager?.registerTetheringEventCallback(mainExecutor(), tetheringCallback)
             tetheringManager = manager
-        }.onFailure { Log.w(TAG, "точка доступа недоступна: ${it.message}") }
+        }.onFailure { Log.w(TAG, "точка доступа недоступна: ${it.javaClass.simpleName}") }
 
         observeSignal()
     }
@@ -112,6 +113,8 @@ class NetworkSource(
         val connectivity = context.getSystemService(ConnectivityManager::class.java)
         runCatching {
             connectivity?.unregisterNetworkCallback(wifiCallback)
+        }
+        runCatching {
             connectivity?.unregisterNetworkCallback(vpnCallback)
         }
         airplaneReceiver.unregister()
@@ -142,7 +145,7 @@ class NetworkSource(
             manager.registerTelephonyCallback(mainExecutor(), callback)
             telephonyManager = manager
             telephonyCallback = callback
-        }.onFailure { Log.w(TAG, "состояние сигнала недоступно: ${it.message}") }
+        }.onFailure { Log.w(TAG, "состояние сигнала недоступно: ${it.javaClass.simpleName}") }
     }
 
     private fun wifiName(): String {

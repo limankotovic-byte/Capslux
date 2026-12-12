@@ -48,8 +48,8 @@ class SystemToggleSource(
         val nfcAdapter = runCatching { context.getSystemService(NfcManager::class.java)?.defaultAdapter }
         nfc.seed(nfcAdapter.getOrNull()?.isEnabled)
         location.seed(readLocation())
-        runCatching { nfcReceiver.register() }.onFailure { Log.w(TAG, "NFC observer unavailable", it) }
-        runCatching { locationReceiver.register() }.onFailure { Log.w(TAG, "Location observer unavailable", it) }
+        runCatching { nfcReceiver.register() }.onFailure { Log.w(TAG, it.javaClass.simpleName) }
+        runCatching { locationReceiver.register() }.onFailure { Log.w(TAG, it.javaClass.simpleName) }
         runCatching { subscriptionReceiver.register() }
         observeData()
     }
@@ -69,7 +69,7 @@ class SystemToggleSource(
             data.seed(runCatching { current.isDataEnabled }.getOrNull())
             current.registerTelephonyCallback(context.mainExecutor, dataCallback)
             manager = current
-        }.onFailure { Log.w(TAG, "Mobile data observer unavailable", it) }
+        }.onFailure { Log.w(TAG, it.javaClass.simpleName) }
     }
 
     override fun stop() {

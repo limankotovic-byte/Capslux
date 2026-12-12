@@ -6,7 +6,12 @@ import android.util.Log
 import java.io.InputStream
 import java.net.HttpURLConnection
 import java.net.URL
-import java.util.concurrent.Executors
+import android.os.Handler
+import android.os.Looper
+import java.util.concurrent.Future
+import java.util.concurrent.LinkedBlockingQueue
+import java.util.concurrent.ThreadPoolExecutor
+import java.util.concurrent.TimeUnit
 
 /**
  * Загрузка обложки (06 §3.4): один запрос в память, без дискового кэша и без облака;
@@ -15,44 +20,36 @@ import java.util.concurrent.Executors
 class ArtworkLoader(
     private val onLoaded: (String, Bitmap?) -> Unit,
 ) {
-    private val executor = Executors.newSingleThreadExecutor()
-
+    private val main = Handler(Looper.getMainLooper())
+    private val executor = ThreadPoolExecutor(1, 1, 0L, TimeUnit.MILLISECONDS, LinkedBlockingQueue())
+    private var request: Future<*>? = null
+    private var generation = 0L
     private var currentUri: String? = null
-    private var currentBitmap: Bitmap? = null
 
-    /** Уже загруженная обложка для URI (или null, если ещё грузится/недоступна). */
-    fun cached(uri: String?): Bitmap? =
-        if (uri != null && uri == currentUri) currentBitmap else null
-
+    // Only the worker does I/O. All selection and delivery belongs to the main thread.
     fun load(uri: String?) {
-        when {
-            uri.isNullOrBlank() -> clear()
-            uri == currentUri -> Unit
-            !isHttpUri(uri) -> clear()
-            else -> download(uri)
-        }
-    }
-
-    private fun isHttpUri(uri: String): Boolean =
-        uri.startsWith("https://") || uri.startsWith("http://")
-
-    private fun download(uri: String) {
+        if (executor.isShutdown || currentUri == uri) return
+        clear()
+        if (uri == null || !(uri.startsWith("https://") || uri.startsWith("http://"))) return
         currentUri = uri
-        currentBitmap = null
-        executor.execute {
+        val token = generation
+        request = executor.submit {
             val bitmap = runCatching { fetch(uri) }
-                .onFailure { Log.w(TAG, "обложка недоступна: ${it.message}") }
+                .onFailure { Log.w(TAG, it.javaClass.simpleName) }
                 .getOrNull()
-            if (uri == currentUri) {
-                currentBitmap = bitmap
-                onLoaded(uri, bitmap)
+            main.post {
+                if (generation != token) return@post
+                if (bitmap == null) currentUri = null else onLoaded(uri, bitmap)
             }
         }
     }
 
     fun clear() {
+        generation++
         currentUri = null
-        currentBitmap = null
+        request?.cancel(true)
+        executor.queue.clear()
+        request = null
     }
 
     fun shutdown() {
@@ -66,25 +63,50 @@ class ArtworkLoader(
             readTimeout = TIMEOUT_MS
             instanceFollowRedirects = true
         }
-        return connection.inputStream.use { stream -> decodeLimited(stream) }
+        return try {
+            if (connection.contentLengthLong > MAX_BYTES) null else connection.inputStream.use(::decodeLimited)
+        } finally {
+            connection.disconnect()
+        }
     }
 
-    /** Читает не больше [MAX_BYTES], затем декодирует — защита от огромных картинок. */
     private fun decodeLimited(stream: InputStream): Bitmap? {
-        val bytes = ByteArray(MAX_BYTES)
-        var total = 0
-        while (total < MAX_BYTES) {
-            val read = stream.read(bytes, total, CHUNK_BYTES)
-            if (read <= 0) break
-            total += read.coerceAtMost(MAX_BYTES - total)
-        }
-        return if (total <= 0) null else BitmapFactory.decodeByteArray(bytes, 0, total)
+        val bytes = readArtwork(stream, MAX_BYTES) ?: return null
+        val options = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+        BitmapFactory.decodeByteArray(bytes, 0, bytes.size, options)
+        val longest = maxOf(options.outWidth, options.outHeight)
+        require(longest > 0)
+        check(!Thread.currentThread().isInterrupted)
+        options.inJustDecodeBounds = false
+        options.inSampleSize = artworkSample(longest)
+        return BitmapFactory.decodeByteArray(bytes, 0, bytes.size, options)
     }
 
     private companion object {
         const val TAG = "KapsulaArtwork"
         const val TIMEOUT_MS = 5_000
         const val MAX_BYTES = 2 * 1024 * 1024
-        const val CHUNK_BYTES = 64 * 1024
     }
 }
+
+internal fun artworkSample(longest: Int): Int {
+    var sample = 1
+    while (longest > MAX_EDGE * sample.toLong()) sample *= 2
+    return sample
+}
+
+internal fun readArtwork(stream: InputStream, limit: Int): ByteArray? {
+    var bytes = ByteArray(minOf(DEFAULT_BUFFER_SIZE, limit))
+    var total = 0
+    while (total < limit) {
+        if (Thread.currentThread().isInterrupted) throw java.io.InterruptedIOException()
+        if (total == bytes.size) bytes = bytes.copyOf(minOf(limit, total * 2))
+        val read = stream.read(bytes, total, bytes.size - total)
+        if (read <= 0) break
+        total += read
+    }
+    if (total == 0 || (total == limit && stream.read() != -1)) return null
+    return if (total == bytes.size) bytes else bytes.copyOf(total)
+}
+
+private const val MAX_EDGE = 512

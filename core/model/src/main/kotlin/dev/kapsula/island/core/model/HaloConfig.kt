@@ -220,6 +220,7 @@ data class HaloConfig(
     val customFusionColors: List<Long> = emptyList(),
     val multiActivity: Boolean = false,
     val ecoMotion: Boolean = false,
+    val powerProfile: PowerProfile? = null,
     /** Orbit hands the camera contour to the pill before it occupies the anchor. */
     val orbitHandoff: Boolean = true,
     val ownerPriority: HaloOwnerPriority = HaloOwnerPriority.SMART,
@@ -238,6 +239,9 @@ data class HaloConfig(
     val coordinatedHandoff: Boolean get() = resolvedTransition != HaloCoordinatedTransition.LEGACY
 
     /** Эффект для конкретного вида события: своё правило важнее общего пресета (ТЗ §4). */
+    val profile: PowerProfile
+        get() = powerProfile ?: if (ecoMotion) PowerProfile.BALANCED else PowerProfile.SMOOTH
+
     fun effectFor(slot: HaloEventSlot): HaloEffect =
         (eventEffects[slot]?.takeIf { slot in customizableSlots } ?: effect).polished()
 
@@ -349,3 +353,6 @@ object HaloProgress {
         return (progress / maximum).coerceIn(0f, 1f)
     }
 }
+
+@Serializable
+enum class PowerProfile { SMOOTH, BALANCED, SAVER }

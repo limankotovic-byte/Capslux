@@ -402,4 +402,7 @@
     <string name="halo_guide_profile_music">전송이 고정되지 않으면 재생 중인 음악이 링을 유지합니다.</string>
     <string name="halo_guide_profile_minimal">기본 이벤트 하나, 일반 알림은 기록에 저장.</string>
     <string name="island_animation_phoenix_hint">흐르는 불씨의 물결이 렌즈에서 카드를 드러내고 닫을 때 반대로 태워 없앱니다.</string>
+    <string name="power_smooth">최대 부드러움</string>
+    <string name="power_balanced">균형</string>
+    <string name="power_saver">절전</string>
 </resources>

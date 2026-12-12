@@ -404,4 +404,7 @@
     <string name="halo_guide_profile_music">La musica mantiene l’anello durante la riproduzione, a meno che un trasferimento sia fissato.</string>
     <string name="halo_guide_profile_minimal">Un evento principale; le notifiche ordinarie nella cronologia.</string>
     <string name="island_animation_phoenix_hint">Un’onda di braci rivela la scheda dall’obiettivo e la consuma durante la chiusura.</string>
+    <string name="power_smooth">Massima fluidità</string>
+    <string name="power_balanced">Bilanciato</string>
+    <string name="power_saver">Risparmio energetico</string>
 </resources>
