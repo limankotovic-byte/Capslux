@@ -114,6 +114,10 @@
     <string name="about_interval_24">24 hours</string>
     <string name="about_interval_72">3 days</string>
     <string name="about_interval_168">1 week</string>
+    <string name="about_092_title">%1$s · Performance and animations</string>
+    <string name="about_092_motion">Faster tab switching, smoother lava and jellyfish animations, and a more natural reindeer gallop.</string>
+    <string name="about_092_power">Three Smart Halo power profiles and less background activity.</string>
+    <string name="about_092_fixes">Improved media controls, lock-screen privacy and settings imports.</string>
     <string name="about_public_release_title">%1$s · First public release</string>
     <string name="about_public_updates">Selectable automatic update check intervals.</string>
     <string name="about_public_diagnostics">Optional, previewable diagnostic reports.</string>

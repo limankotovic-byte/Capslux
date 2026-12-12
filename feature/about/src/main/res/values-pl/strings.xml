@@ -108,6 +108,10 @@
     <string name="about_interval_24">24 godziny</string>
     <string name="about_interval_72">3 dni</string>
     <string name="about_interval_168">1 tydzień</string>
+    <string name="about_092_title">%1$s · Wydajność i animacje</string>
+    <string name="about_092_motion">Szybsze przełączanie kart, płynniejsze animacje lawy i meduz oraz bardziej naturalny galop reniferów.</string>
+    <string name="about_092_power">Trzy profile zasilania Smart Halo i mniej pracy w tle.</string>
+    <string name="about_092_fixes">Ulepszone sterowanie multimediami, ochrona prywatności na ekranie blokady i import ustawień.</string>
     <string name="about_public_release_title">%1$s · Pierwsze publiczne wydanie</string>
     <string name="about_public_updates">Konfigurowalne odstępy automatycznego sprawdzania aktualizacji.</string>
     <string name="about_public_diagnostics">Opcjonalne raporty diagnostyczne z podglądem.</string>

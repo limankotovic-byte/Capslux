@@ -106,6 +106,10 @@
     <string name="about_interval_24">24 Stunden</string>
     <string name="about_interval_72">3 Tage</string>
     <string name="about_interval_168">1 Woche</string>
+    <string name="about_092_title">%1$s · Leistung und Animationen</string>
+    <string name="about_092_motion">Schnellere Tabwechsel, flüssigere Lava- und Quallenanimationen und ein natürlicherer Galopp der Rentiere.</string>
+    <string name="about_092_power">Drei Energieprofile für Smart Halo und weniger Hintergrundaktivität.</string>
+    <string name="about_092_fixes">Verbesserte Mediensteuerung, mehr Privatsphäre auf dem Sperrbildschirm und zuverlässigerer Import von Einstellungen.</string>
     <string name="about_public_release_title">%1$s · Erste öffentliche Version</string>
     <string name="about_public_updates">Wählbare Intervalle für automatische Updateprüfungen.</string>
     <string name="about_public_diagnostics">Optionale Diagnoseberichte mit Vorschau.</string>

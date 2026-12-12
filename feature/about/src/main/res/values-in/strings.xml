@@ -105,6 +105,10 @@
     <string name="about_interval_24">24 jam</string>
     <string name="about_interval_72">3 hari</string>
     <string name="about_interval_168">1 minggu</string>
+    <string name="about_092_title">%1$s · Performa dan animasi</string>
+    <string name="about_092_motion">Perpindahan tab lebih cepat, animasi lava dan ubur-ubur lebih mulus, serta gerakan lari rusa kutub lebih alami.</string>
+    <string name="about_092_power">Tiga profil daya Smart Halo dan lebih sedikit aktivitas latar belakang.</string>
+    <string name="about_092_fixes">Peningkatan kontrol media, privasi layar kunci, dan impor setelan.</string>
     <string name="about_public_release_title">%1$s · Rilis publik pertama</string>
     <string name="about_public_updates">Interval pemeriksaan pembaruan otomatis yang dapat dipilih.</string>
     <string name="about_public_diagnostics">Laporan diagnostik opsional dengan pratinjau.</string>

@@ -106,6 +106,10 @@
     <string name="about_interval_24">24 घंटे</string>
     <string name="about_interval_72">3 दिन</string>
     <string name="about_interval_168">1 सप्ताह</string>
+    <string name="about_092_title">%1$s · प्रदर्शन और ऐनिमेशन</string>
+    <string name="about_092_motion">अब टैब तेज़ी से बदलते हैं, लावा और जेलीफ़िश के ऐनिमेशन ज़्यादा सहज हैं और रेनडियर की चाल ज़्यादा स्वाभाविक है।</string>
+    <string name="about_092_power">Smart Halo के लिए तीन पावर प्रोफ़ाइल और बैकग्राउंड में कम गतिविधि।</string>
+    <string name="about_092_fixes">मीडिया कंट्रोल, लॉक स्क्रीन पर निजता और सेटिंग इंपोर्ट करने की सुविधा में सुधार।</string>
     <string name="about_public_release_title">%1$s · पहला सार्वजनिक संस्करण</string>
     <string name="about_public_updates">स्वचालित अपडेट जाँच का अंतराल चुनें।</string>
     <string name="about_public_diagnostics">पूर्वावलोकन के साथ वैकल्पिक निदान रिपोर्ट।</string>

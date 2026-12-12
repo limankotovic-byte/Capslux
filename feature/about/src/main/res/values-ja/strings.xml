@@ -105,6 +105,10 @@
     <string name="about_interval_24">24時間</string>
     <string name="about_interval_72">3日</string>
     <string name="about_interval_168">1週間</string>
+    <string name="about_092_title">%1$s · パフォーマンスとアニメーション</string>
+    <string name="about_092_motion">タブの切り替えを高速化し、溶岩とクラゲの動きを滑らかに、トナカイの走りをより自然にしました。</string>
+    <string name="about_092_power">Smart Halo に3種類の電力プロファイルを追加し、バックグラウンド処理を削減しました。</string>
+    <string name="about_092_fixes">メディア操作、ロック画面でのプライバシー保護、設定のインポートを改善しました。</string>
     <string name="about_public_release_title">%1$s · 初の一般公開版</string>
     <string name="about_public_updates">自動更新チェックの間隔を選択できます。</string>
     <string name="about_public_diagnostics">プレビュー可能な任意の診断レポート。</string>

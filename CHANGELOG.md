@@ -1,12 +1,11 @@
 # Changelog
 
-## [0.9.2] - Unreleased
+## [0.9.2] - 2026-12-12
 
-- The media switch now controls both the player and music Halo. Improve artwork recovery, live event restoration and lock-screen privacy.
-- Refresh event sources when permissions change. Report unavailable notification actions and show runtime counters in diagnostics.
-- Confirm backup imports after saving, check widget bindings and support both versioned and legacy backups.
-- Add three power profiles, reduce slider writes, cache Halo notification colors and load Midnight Purr artwork on demand.
-- Switch tabs with a linked slide instead of a fade, keep visited tabs ready and load installed apps only when opening the app picker. Share jellyfish animation frames across menu tiles.
+- Made tab switching faster and restored smooth transitions in both directions.
+- Optimized lava and jellyfish animations and gave the reindeer in Midnight Snowfall a more natural gallop.
+- Added three Smart Halo power profiles and reduced background work.
+- Improved media controls, lock-screen privacy and the reliability of settings imports.
 
 ## [0.9.1] - 2026-12-06
 

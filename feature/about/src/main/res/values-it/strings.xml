@@ -106,6 +106,10 @@
     <string name="about_interval_24">24 ore</string>
     <string name="about_interval_72">3 giorni</string>
     <string name="about_interval_168">1 settimana</string>
+    <string name="about_092_title">%1$s · Prestazioni e animazioni</string>
+    <string name="about_092_motion">Passaggio più rapido tra le schede, animazioni più fluide per lava e meduse e galoppo più naturale delle renne.</string>
+    <string name="about_092_power">Tre profili energetici per Smart Halo e meno attività in background.</string>
+    <string name="about_092_fixes">Miglioramenti ai controlli multimediali, alla privacy nella schermata di blocco e all’importazione delle impostazioni.</string>
     <string name="about_public_release_title">%1$s · Prima versione pubblica</string>
     <string name="about_public_updates">Intervalli configurabili per il controllo automatico degli aggiornamenti.</string>
     <string name="about_public_diagnostics">Report diagnostici facoltativi con anteprima.</string>

@@ -115,6 +115,10 @@
     <string name="about_interval_24">24 часа</string>
     <string name="about_interval_72">3 дня</string>
     <string name="about_interval_168">Раз в неделю</string>
+    <string name="about_092_title">%1$s · Производительность и анимации</string>
+    <string name="about_092_motion">Вкладки переключаются быстрее, лава и медузы движутся плавнее, а олени скачут естественнее.</string>
+    <string name="about_092_power">Три профиля энергопотребления Smart Halo и меньше фоновой работы.</string>
+    <string name="about_092_fixes">Улучшили управление музыкой, защиту личных данных на экране блокировки и импорт настроек.</string>
     <string name="about_public_release_title">%1$s · Первый публичный релиз</string>
     <string name="about_public_updates">Выбор интервала автоматической проверки обновлений.</string>
     <string name="about_public_diagnostics">Безопасные диагностические отчёты с предварительным просмотром.</string>
