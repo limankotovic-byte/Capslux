@@ -105,6 +105,10 @@
     <string name="about_interval_24">24 小时</string>
     <string name="about_interval_72">3 天</string>
     <string name="about_interval_168">1 周</string>
+    <string name="about_092_title">%1$s · 性能与优化</string>
+    <string name="about_092_motion">改进并优化了视觉主题及其动画，提升了界面性能并优化了各功能页面之间的导航。</string>
+    <string name="about_092_power">为 Smart Halo 新增三种功耗模式，并减少后台活动。</string>
+    <string name="about_092_fixes">改进了媒体控制和锁屏隐私保护，并提高了设置导入的可靠性。</string>
     <string name="about_public_release_title">%1$s · 首次公开发布</string>
     <string name="about_public_updates">可选择自动检查更新的时间间隔。</string>
     <string name="about_public_diagnostics">可预览的可选诊断报告。</string>

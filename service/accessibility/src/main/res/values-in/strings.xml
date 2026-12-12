@@ -96,4 +96,5 @@
     <string name="symphony_count">Notifikasi: %1$d</string>
     <string name="store_card_open_app">Buka aplikasi</string>
     <string name="store_card_app_info">Info aplikasi</string>
+    <string name="command_unavailable">Tindakan tidak tersedia</string>
 </resources>

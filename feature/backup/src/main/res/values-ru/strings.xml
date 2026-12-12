@@ -22,4 +22,6 @@
     <string name="backup_failed_message">Не получилось: %1$s</string>
     <string name="backup_missing_file">нет доступа к выбранному файлу</string>
     <string name="backup_unreadable_file">не удалось прочитать выбранный файл</string>
+    <string name="backup_rebind">Импорт завершён. Выберите виджет заново.</string>
+    <string name="backup_too_large">Файл больше 2 МиБ</string>
 </resources>

@@ -73,4 +73,14 @@ class RingBufferLoggerTest {
         assertEquals(4, entries.size) // буфер заполнен до ёмкости, без дубликатов-«дыр»
         assertTrue(entries.all { it.message.startsWith("x-") })
     }
+
+    @Test
+    fun releaseLoggerRedactsBeforeStoringAndForwarding() {
+        val forwarded = mutableListOf<LogEntry>()
+        val safe = RingBufferLogger(sink = { forwarded.add(it) }, redact = true)
+        safe.w("Events", "private", IllegalArgumentException("private"))
+        assertEquals("IllegalArgumentException", forwarded.single().message)
+        assertEquals(null, forwarded.single().error)
+        assertEquals(forwarded, safe.entries())
+    }
 }

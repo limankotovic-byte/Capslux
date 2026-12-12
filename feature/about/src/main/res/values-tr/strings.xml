@@ -106,6 +106,10 @@
     <string name="about_interval_24">24 saat</string>
     <string name="about_interval_72">3 gün</string>
     <string name="about_interval_168">1 hafta</string>
+    <string name="about_092_title">%1$s · Performans ve optimizasyon</string>
+    <string name="about_092_motion">Görsel temalar ve animasyonları yeniden düzenlendi ve optimize edildi. Arayüz performansı ve bölümler arası gezinme iyileştirildi.</string>
+    <string name="about_092_power">Smart Halo için üç güç profili eklendi ve arka plan etkinliği azaltıldı.</string>
+    <string name="about_092_fixes">Medya kontrolleri, kilit ekranı gizliliği ve ayarları içe aktarma işleminin güvenilirliği iyileştirildi.</string>
     <string name="about_public_release_title">%1$s · İlk genel sürüm</string>
     <string name="about_public_updates">Otomatik güncelleme kontrol aralığı seçilebilir.</string>
     <string name="about_public_diagnostics">Önizlenebilir isteğe bağlı tanılama raporları.</string>

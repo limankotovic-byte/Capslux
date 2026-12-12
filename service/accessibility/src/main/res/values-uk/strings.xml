@@ -96,4 +96,5 @@
     <string name="symphony_count">Сповіщення: %1$d</string>
     <string name="store_card_open_app">Відкрити застосунок</string>
     <string name="store_card_app_info">Відомості про застосунок</string>
+    <string name="command_unavailable">Дія недоступна</string>
 </resources>

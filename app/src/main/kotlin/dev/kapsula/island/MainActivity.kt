@@ -1,5 +1,6 @@
 package dev.kapsula.island
 
+import dev.kapsula.island.core.common.event.IslandEventBus
 import android.content.Intent
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -60,6 +61,7 @@ class MainActivity : ComponentActivity() {
      */
     override fun onResume() {
         super.onResume()
+        IslandEventBus.permissionChanges.value++
         container.applicationScope.launch {
             val settings = runCatching { container.settingsRepository.current() }.getOrNull() ?: return@launch
             container.reliability.sync(settings.island.enabled)

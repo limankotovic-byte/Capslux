@@ -22,4 +22,6 @@
     <string name="backup_failed_message">Gagal: %1$s</string>
     <string name="backup_missing_file">tidak dapat mengakses file yang dipilih</string>
     <string name="backup_unreadable_file">tidak dapat membaca file yang dipilih</string>
+    <string name="backup_rebind">Diimpor. Pilih kembali widget.</string>
+    <string name="backup_too_large">Berkas melebihi 2 MiB</string>
 </resources>

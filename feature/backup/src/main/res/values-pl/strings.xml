@@ -22,4 +22,6 @@
     <string name="backup_failed_message">Błąd: %1$s</string>
     <string name="backup_missing_file">brak dostępu do wybranego pliku</string>
     <string name="backup_unreadable_file">nie udało się odczytać wybranego pliku</string>
+    <string name="backup_rebind">Zaimportowano. Wybierz widżet ponownie.</string>
+    <string name="backup_too_large">Plik przekracza 2 MiB</string>
 </resources>

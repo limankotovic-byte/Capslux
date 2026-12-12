@@ -1,5 +1,7 @@
 package dev.kapsula.island.service.listener
 
+import dev.kapsula.island.core.model.AlertResolver
+import dev.kapsula.island.core.model.NotificationCommandRequest
 import android.app.KeyguardManager
 import android.app.Notification
 import android.content.ComponentName
@@ -13,8 +15,7 @@ import dev.kapsula.island.core.common.event.HaloEventStore
 import dev.kapsula.island.core.common.event.IslandEventBus
 import dev.kapsula.island.core.common.event.SymphonyNoticeStore
 import dev.kapsula.island.core.common.event.VpnCardStore
-import dev.kapsula.island.core.data.SettingsRepository
-import dev.kapsula.island.core.data.di.kapsulaDataStore
+import dev.kapsula.island.core.data.di.settingsRepository
 import dev.kapsula.island.core.model.AlertCatalog
 import dev.kapsula.island.core.model.IslandEvent
 import dev.kapsula.island.core.model.IslandKind
@@ -70,18 +71,22 @@ class KapsulaNotificationListener : NotificationListenerService() {
         storeInstalls.start()
         publisher = AlertPublisher({ settings }) { kind -> AlertTitles.title(this, kind) }
         scope?.cancel()
+        mediaSource?.stop()
+        val component = ComponentName(this, KapsulaNotificationListener::class.java)
+        mediaSource = MediaSource(this, component)
         val listenerScope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate).also { scope = it }
         listenerScope.launch {
-            SettingsRepository(applicationContext.kapsulaDataStore).settings.collect { value ->
+            applicationContext.settingsRepository.settings.collect { value ->
                 settings = value
+                mediaSource?.setEnabled(value.island.enabled &&
+                    AlertResolver.resolve(AlertCatalog.MEDIA.kind, value)?.enabled == true)
                 refreshOngoing()
             }
         }
+        IslandEventBus.commandHandler = ::executeCommand
         listenerScope.launch {
-            observeActionRequests(listenerScope)
+            IslandEventBus.locked.collect { refreshOngoing() }
         }
-        val component = ComponentName(this, KapsulaNotificationListener::class.java)
-        mediaSource = MediaSource(this, component).also { it.start() }
         runCatching {
             activeNotifications.orEmpty().filter { it.packageName != packageName }.forEach {
                 if (handleRecording(it, initial = true)) return@forEach
@@ -95,41 +100,26 @@ class KapsulaNotificationListener : NotificationListenerService() {
     }
 
     /** Execute a provider action request from the island UI and refresh its clock state. */
-    private suspend fun observeActionRequests(listenerScope: CoroutineScope) {
-        IslandEventBus.notificationCommands.collect { request ->
-            val snapshot = runCatching { activeNotifications.orEmpty() }.getOrNull() ?: return@collect
-            val active = snapshot.firstOrNull { it.key == request.key }
-            if (active != null) {
-                val mode = clockModeFor(active)
-                val available = NotificationActionExecutor.available(
-                    active.notification, mode, this@KapsulaNotificationListener,
-                )
-                if (request.command in available) {
-                    val sent = NotificationActionExecutor.execute(
-                        this@KapsulaNotificationListener, active, request.command, mode,
-                    )
-                    if (!sent) {
-                        Log.w(
-                            "KapsulaListener",
-                            "Provider action not sent: ${request.command} (${active.packageName})",
-                        )
-                    }
-                } else {
-                    Log.d("KapsulaListener", "Provider action changed: ${request.command} (${active.packageName})")
-                }
-                if (mode != null) {
-                    clockRefreshJobs.remove(active.key)?.cancel()
-                    clockRefreshJobs[active.key] = listenerScope.launch {
-                        refreshClockAfterAction(active.key)
-                        clockRefreshJobs.remove(active.key)
-                    }
-                }
-            } else if (ongoingNotifications.containsKey(request.key)) {
-                // Do not execute a stale key against a different timer.
-                if (lastClockByKey.containsKey(request.key)) deferClockRemoval(request.key)
-                else removeOngoingClock(request.key)
+    private fun executeCommand(request: NotificationCommandRequest): Boolean {
+        val listenerScope = checkNotNull(scope)
+        val active = activeNotifications.orEmpty().firstOrNull { it.key == request.key }
+        if (active == null) {
+            if (lastClockByKey.containsKey(request.key)) deferClockRemoval(request.key)
+            else if (ongoingNotifications.containsKey(request.key)) removeOngoingClock(request.key)
+            return false
+        }
+        val mode = clockModeFor(active)
+        val available = NotificationActionExecutor.available(active.notification, mode, this)
+        val sent = request.command in available &&
+            NotificationActionExecutor.execute(this, active, request.command, mode)
+        if (sent && mode != null) {
+            clockRefreshJobs.remove(active.key)?.cancel()
+            clockRefreshJobs[active.key] = listenerScope.launch {
+                refreshClockAfterAction(active.key)
+                clockRefreshJobs.remove(active.key)
             }
         }
+        return sent
     }
 
     /** Clock providers can publish the changed state after the action returns. */
@@ -188,6 +178,12 @@ class KapsulaNotificationListener : NotificationListenerService() {
     }
 
     override fun onListenerDisconnected() {
+        releaseListener()
+        super.onListenerDisconnected()
+    }
+
+    private fun releaseListener() {
+        if (IslandEventBus.commandHandler == this::executeCommand) IslandEventBus.commandHandler = null
         mediaSource?.stop()
         mediaSource = null
         storeInstalls.stop()
@@ -206,7 +202,6 @@ class KapsulaNotificationListener : NotificationListenerService() {
         VpnCardStore.clearNotifications()
         scope?.cancel()
         scope = null
-        super.onListenerDisconnected()
     }
 
     override fun onNotificationPosted(sbn: StatusBarNotification?) {
@@ -237,15 +232,16 @@ class KapsulaNotificationListener : NotificationListenerService() {
             }
             if (accepted) return
         }
-        // Обновления в плеерах приходят сотнями: медиа обновляем всегда, превью — с троттлингом.
-        mediaSource?.refresh()
+        if (posted.notification.category == Notification.CATEGORY_TRANSPORT ||
+            posted.notification.extras?.containsKey(Notification.EXTRA_MEDIA_SESSION) == true
+        ) mediaSource?.refresh()
         if (posted.packageName != packageName) {
             handleNotification(posted)
         }
     }
 
     override fun onDestroy() {
-        storeInstalls.stop()
+        if (scope != null) releaseListener()
         super.onDestroy()
     }
 
@@ -446,12 +442,15 @@ class KapsulaNotificationListener : NotificationListenerService() {
             )
 
     /** Priority: live call, navigation, timer, then opt-in miscellaneous tasks. */
+    private fun isPrivateScreen(): Boolean =
+        IslandEventBus.locked.value || getSystemService(KeyguardManager::class.java)?.isKeyguardLocked == true
+
     private fun refreshOngoing() {
         val config = settings.ongoing
         val active =
             ongoingNotifications.values.mapNotNull { sbn -> ongoingCandidate(sbn, config) }
         val selected = active.maxByOrNull { (kind, _) -> priorityOf(kind) }
-        val locked = getSystemService(KeyguardManager::class.java)?.isDeviceLocked == true
+        val locked = isPrivateScreen()
         IslandEventBus.setOngoing(selected?.let { (kind, sbn) -> ongoingEvent(kind, sbn, config, locked) })
     }
 
@@ -617,7 +616,7 @@ class KapsulaNotificationListener : NotificationListenerService() {
 
     private fun recordHaloNotice(sbn: StatusBarNotification, text: String): SymphonyNoticeStore.Recorded {
         val elapsed = SystemClock.elapsedRealtime()
-        val locked = getSystemService(KeyguardManager::class.java)?.isDeviceLocked == true
+        val locked = isPrivateScreen()
         val recorded = SymphonyNoticeStore.record(sbn.key, sbn.packageName, elapsed,
             fingerprint = text.hashCode(), preview = text.takeUnless { locked },
             canOpen = !locked && sbn.notification.contentIntent != null)
@@ -636,7 +635,7 @@ class KapsulaNotificationListener : NotificationListenerService() {
         }
 
     private fun publishStandardPeek(sbn: StatusBarNotification, text: String) {
-        val locked = getSystemService(KeyguardManager::class.java)?.isDeviceLocked == true
+        val locked = isPrivateScreen()
         IslandEventBus.publish(
             IslandEvent(
                 kind = PEEK_KIND,
@@ -654,7 +653,7 @@ class KapsulaNotificationListener : NotificationListenerService() {
     private fun publishTelegramPeek(sbn: StatusBarNotification, notification: Notification, text: String) {
         // Respect locked-device privacy regardless of the sender's notification
         // visibility setting. Message content is never persisted by this listener.
-        val locked = getSystemService(KeyguardManager::class.java)?.isDeviceLocked == true
+        val locked = isPrivateScreen()
         val extras = notification.extras
         val sender = extras?.getCharSequence(Notification.EXTRA_TITLE)?.toString()
             ?.trim()?.take(MAX_TITLE_LENGTH).orEmpty()

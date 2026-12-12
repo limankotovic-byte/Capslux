@@ -404,4 +404,7 @@
     <string name="halo_guide_profile_music">La musique garde l’anneau pendant la lecture, sauf si un transfert est épinglé.</string>
     <string name="halo_guide_profile_minimal">Un événement principal ; les notifications ordinaires vont dans l’historique.</string>
     <string name="island_animation_phoenix_hint">Une vague de braises révèle la carte depuis l’objectif et la consume à la fermeture.</string>
+    <string name="power_smooth">Fluidité maximale</string>
+    <string name="power_balanced">Équilibré</string>
+    <string name="power_saver">Économie d’énergie</string>
 </resources>

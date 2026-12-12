@@ -22,4 +22,6 @@
     <string name="backup_failed_message">失敗しました：%1$s</string>
     <string name="backup_missing_file">選択したファイルにアクセスできません</string>
     <string name="backup_unreadable_file">選択したファイルを読み込めませんでした</string>
+    <string name="backup_rebind">インポート完了。ウィジェットを再選択してください。</string>
+    <string name="backup_too_large">ファイルが 2 MiB を超えています</string>
 </resources>

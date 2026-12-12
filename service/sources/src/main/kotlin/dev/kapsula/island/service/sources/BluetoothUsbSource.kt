@@ -202,5 +202,5 @@ class BluetoothUsbSource(
 
 /** Логирование ошибок источника без падения службы. */
 internal fun logSourceFailure(tag: String, message: String, throwable: Throwable) {
-    Log.w(tag, "$message: ${throwable.message}")
+    Log.w(tag, "$message: ${throwable.javaClass.simpleName}")
 }

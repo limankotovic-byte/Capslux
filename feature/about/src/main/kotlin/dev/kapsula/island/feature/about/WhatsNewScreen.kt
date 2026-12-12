@@ -42,7 +42,7 @@ fun WhatsNewScreen(
 @Composable
 private fun ReleaseNoteCard(note: ReleaseNote) {
     val dimens = LocalKapsulaDimens.current
-    val title = stringResource(R.string.about_public_release_title, note.version)
+    val title = stringResource(note.title, note.version)
     KapsulaCard(modifier = Modifier.padding(horizontal = dimens.pageMargin, vertical = 6.dp)) {
         Column {
             Text(
@@ -66,13 +66,24 @@ private fun ReleaseNoteCard(note: ReleaseNote) {
 /** Один выпуск в списке изменений. */
 private data class ReleaseNote(
     val version: String,
+    val title: Int,
     val items: List<Int>,
 )
 
 private val ReleaseNotes: List<ReleaseNote> =
     listOf(
         ReleaseNote(
+            "v0.9.2",
+            R.string.about_092_title,
+            listOf(
+                R.string.about_092_motion,
+                R.string.about_092_power,
+                R.string.about_092_fixes,
+            ),
+        ),
+        ReleaseNote(
             "v0.9.1",
+            R.string.about_public_release_title,
             listOf(
                 R.string.about_090_languages,
                 R.string.about_090_themes,

@@ -1,5 +1,6 @@
 package dev.kapsula.island.feature.settings
 
+import dev.kapsula.island.core.common.event.IslandEventBus
 import android.Manifest
 import android.content.Context
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -54,11 +55,20 @@ fun PermissionsScreen(
     val context = LocalContext.current
     val dimens = LocalKapsulaDimens.current
     var refresh by remember { mutableStateOf(0) }
-    LifecycleEventEffect(Lifecycle.Event.ON_RESUME) { refresh++ }
+    LifecycleEventEffect(Lifecycle.Event.ON_RESUME) {
+            IslandEventBus.permissionChanges.value++
+            refresh++
+        }
     val permissionLauncher =
-        rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { refresh++ }
+        rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) {
+            IslandEventBus.permissionChanges.value++
+            refresh++
+        }
     val locationLauncher =
-        rememberLauncherForActivityResult(ActivityResultContracts.RequestMultiplePermissions()) { refresh++ }
+        rememberLauncherForActivityResult(ActivityResultContracts.RequestMultiplePermissions()) {
+            IslandEventBus.permissionChanges.value++
+            refresh++
+        }
     val snapshot = remember(refresh) { PermissionSnapshot.read(context) }
     val requestPermission: (String) -> Unit = { permission -> permissionLauncher.launch(permission) }
 

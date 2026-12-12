@@ -1,5 +1,6 @@
 package dev.kapsula.island.feature.island
 
+import dev.kapsula.island.core.model.PowerProfile
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -243,12 +244,18 @@ fun HaloScreen(
                     }
                     HaloBehavior(halo, update, onOpenApps, group = 4)
                     HaloPanel {
-                        SwitchRow(
-                            title = stringResource(R.string.halo_fusion_eco),
-                            subtitle = stringResource(R.string.halo_fusion_eco_hint,
-                        ),
-                            checked = halo.ecoMotion,
-                            onCheckedChange = { enabled -> update { it.copy(ecoMotion = enabled) } },
+                        HaloChoices(
+                            options = listOf(
+                                stringResource(R.string.power_smooth),
+                                stringResource(R.string.power_balanced),
+                                stringResource(R.string.power_saver),
+                            ),
+                            selectedIndex = halo.profile.ordinal,
+                            onSelect = { index ->
+                                val mode = PowerProfile.entries[index]
+                                update { it.copy(powerProfile = mode, ecoMotion = mode != PowerProfile.SMOOTH) }
+                            },
+                            columns = 1,
                         )
                     }
                 }

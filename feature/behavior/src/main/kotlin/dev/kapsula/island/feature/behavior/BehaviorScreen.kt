@@ -34,7 +34,6 @@ import dev.kapsula.island.core.model.SettingsUpdater
 import dev.kapsula.island.core.model.configuredGestureAction
 import dev.kapsula.island.core.platform.ActionTitles
 import dev.kapsula.island.core.platform.AppDirectory
-import dev.kapsula.island.core.platform.InstalledApp
 import dev.kapsula.island.core.ui.components.GesturePreviewMode
 import dev.kapsula.island.core.ui.components.KapsulaCard
 import dev.kapsula.island.core.ui.components.NavRow
@@ -58,7 +57,6 @@ fun BehaviorScreen(
         mutableStateOf(if (settings.halo.enabled) GesturePreviewMode.HALO else GesturePreviewMode.CAPSULE)
     }
     val cardModifier = Modifier.padding(horizontal = dimens.pageMargin)
-    val apps = rememberBehaviorApps()
     var expanded by remember { mutableStateOf<String?>(null) }
     fun toggle(key: String) { expanded = if (expanded == key) null else key }
     fun assign(gesture: GestureType, action: ActionSpec) {
@@ -101,7 +99,6 @@ fun BehaviorScreen(
                     icon = Icons.Filled.DoubleArrow,
                     purrIndex = 0,
                     expanded = expanded == GestureType.DOUBLE_TAP.name,
-                    apps = apps,
                     onToggle = { preview = GestureType.DOUBLE_TAP; toggle(GestureType.DOUBLE_TAP.name) },
                     onSelect = { assign(GestureType.DOUBLE_TAP, it) },
                 )
@@ -112,7 +109,6 @@ fun BehaviorScreen(
                     icon = Icons.Filled.Apps,
                     purrIndex = 1,
                     expanded = expanded == GestureType.TRIPLE_TAP.name,
-                    apps = apps,
                     onToggle = { preview = GestureType.TRIPLE_TAP; toggle(GestureType.TRIPLE_TAP.name) },
                     onSelect = { assign(GestureType.TRIPLE_TAP, it) },
                 )
@@ -144,7 +140,6 @@ fun BehaviorScreen(
                     icon = Icons.AutoMirrored.Filled.ArrowBack,
                     purrIndex = 2,
                     expanded = expanded == GestureType.SWIPE_LEFT.name,
-                    apps = apps,
                     onToggle = { preview = GestureType.SWIPE_LEFT; toggle(GestureType.SWIPE_LEFT.name) },
                     onSelect = { assign(GestureType.SWIPE_LEFT, it) },
                 )
@@ -155,7 +150,6 @@ fun BehaviorScreen(
                     icon = Icons.AutoMirrored.Filled.ArrowForward,
                     purrIndex = 3,
                     expanded = expanded == GestureType.SWIPE_RIGHT.name,
-                    apps = apps,
                     onToggle = { preview = GestureType.SWIPE_RIGHT; toggle(GestureType.SWIPE_RIGHT.name) },
                     onSelect = { assign(GestureType.SWIPE_RIGHT, it) },
                 )
@@ -170,7 +164,7 @@ fun BehaviorScreen(
                 val slot = expanded?.takeIf { it.startsWith("dock:") }?.substringAfter(':')?.toIntOrNull()
                 if (slot != null && slot in settings.behavior.slots().indices) {
                     androidx.compose.runtime.key(slot) {
-                        InlineActionPicker(settings.behavior.slots()[slot], true, apps) { action ->
+                        InlineActionPicker(settings.behavior.slots()[slot], true) { action ->
                             updater.update {
                                 val dockAction = action.takeUnless { value -> value.id == "none" }
                                 it.copy(behavior = it.behavior.withSlot(slot, dockAction))
@@ -215,7 +209,6 @@ private fun GestureActionRow(
     icon: ImageVector,
     purrIndex: Int,
     expanded: Boolean,
-    apps: List<InstalledApp>?,
     onToggle: () -> Unit,
     onSelect: (ActionSpec) -> Unit,
 ) {
@@ -229,7 +222,7 @@ private fun GestureActionRow(
             onClick = onToggle,
         )
         AnimatedVisibility(visible = expanded) {
-            InlineActionPicker(action, false, apps, onSelect)
+            InlineActionPicker(action, false, onSelect)
         }
     }
 }

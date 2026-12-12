@@ -1,5 +1,7 @@
 package dev.kapsula.island.feature.behavior
 
+import dev.kapsula.island.core.ui.theme.LocalTabActive
+
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Canvas
@@ -63,7 +65,9 @@ internal fun BehaviorGuide(
     val index = guideGestures.indexOf(gesture)
     val progress = remember { Animatable(1f) }
     val pulse = remember { Animatable(1f) }
-    LaunchedEffect(mode, gesture) {
+    val active = LocalTabActive.current
+    LaunchedEffect(mode, gesture, active) {
+        if (!active) return@LaunchedEffect
         progress.snapTo(0f)
         pulse.snapTo(0f)
         progress.animateTo(1f, tween(520))

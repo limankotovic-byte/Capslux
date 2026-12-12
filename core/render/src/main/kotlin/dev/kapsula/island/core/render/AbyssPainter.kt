@@ -2,6 +2,7 @@
 
 package dev.kapsula.island.core.render
 
+import android.graphics.Bitmap
 import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.LinearGradient
@@ -23,6 +24,18 @@ import kotlin.math.sin
  */
 @Suppress("TooManyFunctions", "LongParameterList")
 class AbyssPainter {
+    companion object {
+        const val MENU_FRAME_COUNT = 128
+        const val MENU_PERIOD_MS = 5340L
+        private const val SPRITE_WIDTH = 144
+        private const val SPRITE_HEIGHT = 176
+        private const val SPRITE_CENTER = 72f
+        private const val SPRITE_RADIUS = 40f
+    }
+
+    private val spritePaint = Paint(Paint.ANTI_ALIAS_FLAG or Paint.FILTER_BITMAP_FLAG)
+    private val spriteBounds = RectF()
+    private val planktonLayout by lazy(LazyThreadSafetyMode.NONE) { PlanktonLayout() }
     private val paint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
         strokeCap = Paint.Cap.ROUND
         strokeJoin = Paint.Join.ROUND
@@ -95,6 +108,8 @@ class AbyssPainter {
         timeMs: Long,
         mode: SceneMotion,
         alpha: Int,
+        runningSignal: Boolean = true,
+        menuSprite: Bitmap? = null,
     ) {
         val w = bounds.width()
         val h = bounds.height()
@@ -106,8 +121,29 @@ class AbyssPainter {
         val phase = AbyssMotion.phase(time, 2, 18000L)
         val y = h * (.33f + sin(phase * 2f * PI.toFloat()) * .08f)
         val radius = minOf(w * .17f, h * .23f, 34f * density)
-        drawJelly(canvas, w * .83f, y, radius, time, 2, alpha)
+        if (menuSprite != null && alpha == 100 && runningSignal) {
+            drawMenuSprite(canvas, menuSprite, w * .83f, y, radius)
+        } else {
+            drawJelly(canvas, w * .83f, y, radius, time, 2, alpha, runningSignal)
+        }
         canvas.restoreToCount(save)
+    }
+
+    /** Build a small transparent frame using the original geometry and neon. */
+    fun createMenuSpriteFrame(frame: Int): Bitmap {
+        require(frame in 0 until MENU_FRAME_COUNT)
+        val bitmap = Bitmap.createBitmap(SPRITE_WIDTH, SPRITE_HEIGHT, Bitmap.Config.ARGB_8888)
+        val time = frame.toLong() * MENU_PERIOD_MS / MENU_FRAME_COUNT
+        drawJelly(Canvas(bitmap), SPRITE_CENTER, SPRITE_CENTER, SPRITE_RADIUS, time, 2, 100)
+        return bitmap
+    }
+
+    private fun drawMenuSprite(canvas: Canvas, bitmap: Bitmap, x: Float, y: Float, radius: Float) {
+        val scale = radius / SPRITE_RADIUS
+        val left = x - SPRITE_CENTER * scale
+        val top = y - SPRITE_CENTER * scale
+        spriteBounds.set(left, top, left + bitmap.width * scale, top + bitmap.height * scale)
+        canvas.drawBitmap(bitmap, null, spriteBounds, spritePaint)
     }
 
     /** Sparkles only, independent of jellyfish, for buttons, cards and capsule. */
@@ -137,6 +173,7 @@ class AbyssPainter {
         time: Long,
         index: Int,
         alpha: Int,
+        runningSignal: Boolean = true,
     ) {
         if (radius < 1f || alpha <= 0) return
         val phase = AbyssMotion.phase(time, index, 4800L + index * 270L)
@@ -151,12 +188,12 @@ class AbyssPainter {
         canvas.drawCircle(0f, -.18f, 1.55f, paint)
         paint.shader = null
         val span = .94f - pulse * .13f
-        drawThreads(canvas, phase, span, alpha)
-        drawBell(canvas, pulse, phase, alpha)
+        drawThreads(canvas, phase, span, alpha, runningSignal)
+        drawBell(canvas, pulse, phase, alpha, runningSignal)
         canvas.restoreToCount(save)
     }
 
-    private fun drawBell(canvas: Canvas, pulse: Float, phase: Float, alpha: Int) {
+    private fun drawBell(canvas: Canvas, pulse: Float, phase: Float, alpha: Int, runningSignal: Boolean) {
         val span = .94f - pulse * .13f
         val crown = .63f + pulse * .16f
         bell.rewind()
@@ -182,11 +219,13 @@ class AbyssPainter {
         paint.shader = null
         val saved = canvas.save()
         canvas.clipPath(bell)
-        drawRibs(canvas, span, crown, phase, alpha)
+        drawRibs(canvas, span, crown, phase, alpha, runningSignal)
         canvas.restoreToCount(saved)
     }
 
-    private fun drawRibs(canvas: Canvas, span: Float, crown: Float, phase: Float, alpha: Int) {
+    private fun drawRibs(
+        canvas: Canvas, span: Float, crown: Float, phase: Float, alpha: Int, runningSignal: Boolean,
+    ) {
         paint.style = Paint.Style.STROKE
         for (i in 0..8) {
             val x = (i - 4f) * span * .21f
@@ -202,14 +241,14 @@ class AbyssPainter {
             paint.strokeWidth = .013f
             paint.alpha = (alpha * .78f).toInt()
             canvas.drawPath(thread, paint)
-            drawSignal(canvas, phase * 2.1f, .25f, alpha)
+            if (runningSignal) drawSignal(canvas, phase * 2.1f, .25f, alpha)
         }
     }
 
     /** Cubic Hermite spans share exactly the same tangent at each join.
      * Six monotone vertical spans, no doubled-back short tentacles or kinks.
      */
-    private fun drawThreads(canvas: Canvas, phase: Float, span: Float, alpha: Int) {
+    private fun drawThreads(canvas: Canvas, phase: Float, span: Float, alpha: Int, runningSignal: Boolean) {
         paint.style = Paint.Style.STROKE
         val delayed = AbyssMotion.pulse(phase - .12f)
         AbyssMotion.fillTentacleOffsets(phase, points.size, offsets)
@@ -242,7 +281,7 @@ class AbyssPainter {
             paint.strokeWidth = if (i % 2 == 0) .017f else .010f
             paint.alpha = (alpha * if (i % 2 == 0) .67f else .42f).toInt()
             canvas.drawPath(thread, paint)
-            drawSignal(canvas, phase * 2.1f - .74f, .32f, (alpha * .75f).toInt())
+            if (runningSignal) drawSignal(canvas, phase * 2.1f - .74f, .32f, (alpha * .75f).toInt())
         }
     }
 
@@ -280,17 +319,61 @@ class AbyssPainter {
         paint.style = Paint.Style.FILL
         paint.shader = null
         val seed = (w / density).toInt() * 13 + (h / density).toInt() * 7
+        val layout = planktonLayout
+        layout.prepare(seed, count, compact)
+        val driftX = minOf(4f * density, w * .02f)
+        val driftY = minOf(5f * density, h * .03f)
         repeat(count) { i ->
-            val drift = AbyssMotion.phase(time, i + seed, 19000L + i * 467L)
-            val blink = AbyssMotion.phase(time, i * 3 + seed, 2300L + i % 11 * 317L)
-            val px = ((i * 53 + 11 + seed) % 113) / 113f
-            val py = ((i * 71 + 23 + seed) % 127) / 127f
-            val x = if (compact) w * (if (i % 2 == 0) .10f + px * .15f else .75f + px * .15f)
-                else w * (.04f + px * .92f) + sin(drift * tau) * minOf(4f * density, w * .02f)
-            val y = h * (.07f + py * .86f) + sin(drift * tau + i) * minOf(5f * density, h * .03f)
+            val drift = layout.driftPhase(time, i) * tau
+            val blink = layout.blinkPhase(time, i)
+            val x = if (compact) w * layout.x[i] else w * layout.x[i] + sin(drift) * driftX
+            val y = h * layout.y[i] + sin(drift + i) * driftY
             val light = AbyssMotion.sparkle(blink)
-            val radius = density * (if (compact) .65f + i % 3 * .20f else .48f + i % 5 * .23f)
-            drawSparkle(canvas, x, y, radius, blink, light, i, alpha)
+            drawSparkle(canvas, x, y, density * layout.radius[i], blink, light, i, alpha)
+        }
+    }
+
+    /** Fixed particle positions, sizes and phase offsets. Reuse arrays even during resizing. */
+    private class PlanktonLayout {
+        private val capacity = AbyssMotion.planktonCount(SceneMotion.FULL)
+        val x = FloatArray(capacity)
+        val y = FloatArray(capacity)
+        val radius = FloatArray(capacity)
+        private val driftPeriods = LongArray(capacity) { 19000L + it * 467L }
+        private val blinkPeriods = LongArray(capacity) { 2300L + it % 11 * 317L }
+        private val driftOffsets = LongArray(capacity)
+        private val blinkOffsets = LongArray(capacity)
+        private var lastSeed = 0
+        private var lastCount = -1
+        private var lastCompact = false
+
+        fun prepare(seed: Int, count: Int, compact: Boolean) {
+            if (seed == lastSeed && count == lastCount && compact == lastCompact) return
+            lastSeed = seed
+            lastCount = count
+            lastCompact = compact
+            repeat(count) { i ->
+                val px = ((i * 53 + 11 + seed) % 113) / 113f
+                val py = ((i * 71 + 23 + seed) % 127) / 127f
+                x[i] = if (compact) {
+                    if (i % 2 == 0) .10f + px * .15f else .75f + px * .15f
+                } else .04f + px * .92f
+                y[i] = .07f + py * .86f
+                radius[i] = if (compact) .65f + i % 3 * .20f else .48f + i % 5 * .23f
+                driftOffsets[i] = ((i + seed).toLong() * 7919L) % driftPeriods[i]
+                blinkOffsets[i] = ((i * 3 + seed).toLong() * 7919L) % blinkPeriods[i]
+            }
+        }
+
+        fun driftPhase(time: Long, index: Int): Float =
+            phase(time, driftOffsets[index], driftPeriods[index])
+
+        fun blinkPhase(time: Long, index: Int): Float =
+            phase(time, blinkOffsets[index], blinkPeriods[index])
+
+        private fun phase(timeMs: Long, offset: Long, period: Long): Float {
+            val time = ((timeMs % period) + period) % period
+            return ((time + offset + period) % period).toFloat() / period
         }
     }
 

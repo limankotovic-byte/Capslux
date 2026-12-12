@@ -1,5 +1,7 @@
 package dev.kapsula.island.service.sources
 
+import dev.kapsula.island.core.model.NotificationCommand
+import dev.kapsula.island.core.model.NotificationCommandRequest
 import dev.kapsula.island.core.common.event.IslandEventBus
 import dev.kapsula.island.core.model.AlertCatalog
 import dev.kapsula.island.core.model.AlertConfig
@@ -58,5 +60,34 @@ class AlertPublisherTest {
         val publisher = AlertPublisher { KapsulaSettings() }
 
         assertFalse(publisher.publish(kind = dev.kapsula.island.core.model.IslandKind("unknown")))
+    }
+
+    @Test
+    fun slowVisualConsumerCannotLoseCommandsSilently() = runTest {
+        val job = launch { IslandEventBus.events.collect { kotlinx.coroutines.delay(1000) } }
+        testScheduler.runCurrent()
+        val before = IslandEventBus.dropped.get()
+        repeat(40) { IslandEventBus.publish(IslandEvent(kind, "test")) }
+        assertTrue(IslandEventBus.dropped.get() > before)
+        val command = NotificationCommandRequest("test", NotificationCommand.OPEN)
+        try {
+            assertFalse(IslandEventBus.requestNotificationAction(command))
+            IslandEventBus.commandHandler = { it == command }
+            assertTrue(IslandEventBus.requestNotificationAction(command))
+        } finally {
+            IslandEventBus.commandHandler = null
+            job.cancel()
+        }
+    }
+
+    @Test
+    fun screenshotNeedsBothPermissionAndConsumer() {
+        val alert = AlertConfig(kind = AlertCatalog.SCREENSHOT_TAKEN.kind, enabled = true)
+        val settings = KapsulaSettings(alerts = listOf(alert))
+        assertFalse("screenshot" in sourceDemand(settings, false))
+        assertTrue("screenshot" in sourceDemand(settings, true))
+        val disabled = settings.copy(alerts = listOf(alert.copy(enabled = false)))
+        assertFalse("screenshot" in sourceDemand(disabled, true))
+        assertTrue(sourceDemand(settings.copy(island = settings.island.copy(enabled = false)), true).isEmpty())
     }
 }

@@ -96,4 +96,5 @@
     <string name="symphony_count">Notifiche: %1$d</string>
     <string name="store_card_open_app">Apri app</string>
     <string name="store_card_app_info">Informazioni app</string>
+    <string name="command_unavailable">Azione non disponibile</string>
 </resources>

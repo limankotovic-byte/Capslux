@@ -124,6 +124,7 @@ fun ReliabilityScreen(
             RunningNotificationCard()
             SectionLabel(stringResource(R.string.gold_diagnostics))
             GoldChecksCard(diagnostics)
+            RuntimeCounters(refresh)
             TextButton(
                 enabled = diagnostics != null && snapshot != null,
                 onClick = {

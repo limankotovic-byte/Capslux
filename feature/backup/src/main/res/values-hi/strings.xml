@@ -22,4 +22,6 @@
     <string name="backup_failed_message">विफल: %1$s</string>
     <string name="backup_missing_file">चुनी गई फ़ाइल तक पहुँच नहीं है</string>
     <string name="backup_unreadable_file">चुनी गई फ़ाइल पढ़ी नहीं जा सकी</string>
+    <string name="backup_rebind">आयात पूरा हुआ। विजेट फिर चुनें।</string>
+    <string name="backup_too_large">फ़ाइल 2 MiB से बड़ी है</string>
 </resources>

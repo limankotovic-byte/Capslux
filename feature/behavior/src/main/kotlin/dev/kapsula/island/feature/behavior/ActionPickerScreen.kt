@@ -34,7 +34,6 @@ fun ActionPickerScreen(
     val current = if (slot != null) settings.behavior.slots()[slot]
         else settings.gestures.configuredGestureAction(requireNotNull(gesture))
     val title = if (slot != null) "Quick Dock · ${slot + 1}" else gestureTitle(requireNotNull(gesture))
-    val apps = rememberBehaviorApps()
     fun select(action: ActionSpec) {
         updater.update { value ->
             if (slot != null) {
@@ -54,7 +53,7 @@ fun ActionPickerScreen(
     ) {
         Column(Modifier.fillMaxWidth().padding(horizontal = LocalKapsulaDimens.current.pageMargin)) {
             KapsulaCard {
-                InlineActionPicker(current, slot != null, apps, ::select)
+                InlineActionPicker(current, slot != null, ::select)
             }
         }
     }

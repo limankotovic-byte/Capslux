@@ -35,7 +35,7 @@ class AlertPublisher(
     ): Boolean {
         val resolved = AlertResolver.resolve(kind, settingsProvider())
         if (resolved == null || !resolved.enabled) return false
-        KapsulaLog.d(TAG, "publish kind=${kind.id} value=$value")
+        KapsulaLog.d("$TAG.${resolved.descriptor.kind.id}", "published")
         IslandEventBus.publish(
             IslandEvent(
                 kind = kind,

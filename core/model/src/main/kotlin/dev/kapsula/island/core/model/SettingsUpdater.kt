@@ -5,6 +5,8 @@ package dev.kapsula.island.core.model
  * UI не пишет поля напрямую: он просит применить изменение к текущему значению,
  * поэтому параллельные правки разных экранов не затирают друг друга.
  */
-fun interface SettingsUpdater {
+interface SettingsUpdater {
+    suspend fun commit(transform: (KapsulaSettings) -> KapsulaSettings): KapsulaSettings
+
     fun update(transform: (KapsulaSettings) -> KapsulaSettings)
 }

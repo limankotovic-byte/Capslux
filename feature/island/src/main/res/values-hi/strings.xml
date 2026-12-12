@@ -403,4 +403,7 @@
     <string name="halo_guide_profile_music">जब तक ट्रांसफ़र पिन न हो, बजता संगीत रिंग बनाए रखता है।</string>
     <string name="halo_guide_profile_minimal">एक मुख्य इवेंट; सामान्य सूचनाएँ इतिहास में।</string>
     <string name="island_animation_phoenix_hint">अंगारों की बहती लहर लेंस से कार्ड दिखाती है और बंद होने पर उलटी दिशा में उसे जला देती है।</string>
+    <string name="power_smooth">अधिकतम सुगमता</string>
+    <string name="power_balanced">संतुलित</string>
+    <string name="power_saver">बैटरी सेवर</string>
 </resources>

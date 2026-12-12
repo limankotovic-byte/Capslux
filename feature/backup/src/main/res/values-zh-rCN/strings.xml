@@ -22,4 +22,6 @@
     <string name="backup_failed_message">操作失败：%1$s</string>
     <string name="backup_missing_file">无法访问所选文件</string>
     <string name="backup_unreadable_file">无法读取所选文件</string>
+    <string name="backup_rebind">已导入。请重新选择小组件。</string>
+    <string name="backup_too_large">文件超过 2 MiB</string>
 </resources>

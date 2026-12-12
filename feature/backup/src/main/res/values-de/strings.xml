@@ -22,4 +22,6 @@
     <string name="backup_failed_message">Fehler: %1$s</string>
     <string name="backup_missing_file">kein Zugriff auf die ausgewählte Datei</string>
     <string name="backup_unreadable_file">ausgewählte Datei konnte nicht gelesen werden</string>
+    <string name="backup_rebind">Importiert. Widget erneut wählen.</string>
+    <string name="backup_too_large">Datei größer als 2 MiB</string>
 </resources>

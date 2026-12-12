@@ -43,6 +43,7 @@ import dev.kapsula.island.core.ui.components.KapsulaCard
 import dev.kapsula.island.core.ui.components.NavRow
 import dev.kapsula.island.core.ui.components.ScreenHeader
 import dev.kapsula.island.core.ui.theme.LocalKapsulaDimens
+import dev.kapsula.island.core.ui.theme.LocalTabActive
 
 /**
  * Вкладка «Настройки» (02 §6): центр надёжности, оформление и справка.
@@ -63,7 +64,7 @@ fun SettingsScreen(
 ) {
     val context = LocalContext.current
     val dimens = LocalKapsulaDimens.current
-    val serviceEnabled = PermissionStatus.accessibilityEnabled(context)
+    val serviceEnabled = remember(context, LocalTabActive.current) { PermissionStatus.accessibilityEnabled(context) }
 
     Column(modifier = modifier.fillMaxWidth()) {
         ScreenHeader(

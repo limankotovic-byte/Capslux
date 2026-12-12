@@ -8,6 +8,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharedFlow
 import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.asStateFlow
+import java.util.concurrent.atomic.AtomicLong
 
 /**
  * Шина событий острова: источники (модуль `sources`), медиа и прослушиватель уведомлений
@@ -17,6 +18,14 @@ import kotlinx.coroutines.flow.asStateFlow
  * работают в одном процессе, поэтому шина общая. Данные никуда не отправляются.
  */
 object IslandEventBus {
+    @Volatile var activeSources = emptyList<String>()
+    val locked = MutableStateFlow(false)
+    val permissionChanges = MutableStateFlow(0L)
+    val frames = AtomicLong()
+
+    @Volatile var visibility = "offline"
+    val dropped = AtomicLong()
+    val rejected = AtomicLong()
     private const val EXTRA_CAPACITY = 16
 
     private val mutableEvents =
@@ -53,24 +62,20 @@ object IslandEventBus {
 
     /** Публикация события; при переполнении буфера событие отбрасывается, поток не блокируется. */
     fun publish(event: IslandEvent) {
-        mutableEvents.tryEmit(event)
+        if (!mutableEvents.tryEmit(event)) dropped.incrementAndGet()
     }
 
     /** Снять с острова событие указанного типа. */
     fun clear(kind: IslandKind) {
-        mutableClears.tryEmit(kind)
+        if (!mutableClears.tryEmit(kind)) dropped.incrementAndGet()
     }
 
-    /** Listener owns notification PendingIntents. Android objects never cross this bus. */
-    private val mutableNotificationCommands =
-        MutableSharedFlow<NotificationCommandRequest>(
-            replay = 0,
-            extraBufferCapacity = EXTRA_CAPACITY,
-        )
-    val notificationCommands: SharedFlow<NotificationCommandRequest> =
-        mutableNotificationCommands.asSharedFlow()
+    // UI and listener run on the main thread. Never queue commands across a reconnect.
+    var commandHandler: ((NotificationCommandRequest) -> Boolean)? = null
 
-    fun requestNotificationAction(request: NotificationCommandRequest) {
-        mutableNotificationCommands.tryEmit(request)
+    fun requestNotificationAction(request: NotificationCommandRequest): Boolean {
+        val sent = runCatching { commandHandler?.invoke(request) == true }.getOrDefault(false)
+        if (!sent) rejected.incrementAndGet()
+        return sent
     }
 }

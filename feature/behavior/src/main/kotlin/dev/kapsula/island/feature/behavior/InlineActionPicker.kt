@@ -46,7 +46,7 @@ import kotlinx.coroutines.withContext
 
 /** Query labels away from the UI thread; decode only currently visible app icons. */
 @Composable
-internal fun rememberBehaviorApps(): List<InstalledApp>? {
+private fun rememberBehaviorApps(): List<InstalledApp>? {
     val context = LocalContext.current.applicationContext
     val apps by produceState<List<InstalledApp>?>(null, context) {
         value = withContext(Dispatchers.IO) {
@@ -65,7 +65,6 @@ private val pickerIds = listOf(
 internal fun InlineActionPicker(
     current: ActionSpec?,
     dockSlot: Boolean,
-    apps: List<InstalledApp>?,
     onSelect: (ActionSpec) -> Unit,
 ) {
     val context = LocalContext.current
@@ -95,6 +94,7 @@ internal fun InlineActionPicker(
         }
     }
     if (choosingApp) {
+        val apps = rememberBehaviorApps()
         BehaviorAppWindow(apps, current?.params?.get("package"), onDismiss = { choosingApp = false }) { packageName ->
             choosingApp = false
             onSelect(ActionSpec("open_app", mapOf("package" to packageName)))

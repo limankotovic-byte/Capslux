@@ -106,6 +106,10 @@
     <string name="about_interval_24">24 Stunden</string>
     <string name="about_interval_72">3 Tage</string>
     <string name="about_interval_168">1 Woche</string>
+    <string name="about_092_title">%1$s · Leistung und Optimierung</string>
+    <string name="about_092_motion">Visuelle Designs und Animationen überarbeitet und optimiert. Die Leistung der Benutzeroberfläche und die Navigation zwischen Bereichen verbessert.</string>
+    <string name="about_092_power">Drei Energieprofile für Smart Halo hinzugefügt und die Hintergrundaktivität reduziert.</string>
+    <string name="about_092_fixes">Mediensteuerung, Datenschutz auf dem Sperrbildschirm und Zuverlässigkeit des Einstellungsimports verbessert.</string>
     <string name="about_public_release_title">%1$s · Erste öffentliche Version</string>
     <string name="about_public_updates">Wählbare Intervalle für automatische Updateprüfungen.</string>
     <string name="about_public_diagnostics">Optionale Diagnoseberichte mit Vorschau.</string>

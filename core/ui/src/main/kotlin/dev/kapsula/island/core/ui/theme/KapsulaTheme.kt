@@ -4,14 +4,19 @@
 
 package dev.kapsula.island.core.ui.theme
 
+import androidx.compose.foundation.LocalIndication
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.LocalRippleConfiguration
+import androidx.compose.material3.RippleConfiguration
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.Shapes
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.compositionLocalOf
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.staticCompositionLocalOf
@@ -26,6 +31,10 @@ import android.os.SystemClock
 import kotlinx.coroutines.delay
 import dev.kapsula.island.core.model.SakuraPetals
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.luminance
+import dev.kapsula.island.core.ui.components.TactileIndication
+import dev.kapsula.island.core.ui.components.LocalAbyssAtlas
+import dev.kapsula.island.core.ui.components.rememberAbyssAtlas
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
@@ -47,6 +56,7 @@ import dev.kapsula.island.core.model.ThemePreset
  * (восемь встроенных + «своя» из одного цвета), поддерживает светлый и тёмный
  * режим, а также динамические цвета обоев (Material You) на Android 12+.
  */
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun KapsulaTheme(
     theme: ThemeConfig = ThemeConfig(),
@@ -63,6 +73,10 @@ fun KapsulaTheme(
     val configuration = LocalConfiguration.current
     val colors = remember(context, configuration, preset) { resolveThemeColors(context, preset) }
     val scheme = remember(theme, dark, colors) { buildScheme(theme, dark, colors) }
+    val accent = tactileColor(colors?.let { Color(it.primary) } ?: scheme.primary, scheme.secondary)
+    val secondary = tactileColor(colors?.let { Color(it.secondary) } ?: scheme.secondary, accent)
+    val touch = remember(accent, secondary, colors?.studio) { TactileIndication(accent, secondary, colors?.studio) }
+    val materialRipple = remember(accent) { RippleConfiguration(color = accent) }
     val sakuraClock = if (colors?.studio?.livingScene == true && theme.sceneMotion != SceneMotion.STATIC)
         rememberSakuraClock(theme.sceneMotion) else null
     CompositionLocalProvider(
@@ -76,6 +90,7 @@ fun KapsulaTheme(
         LocalDualToneTheme provides colors,
         LocalSceneMotion provides theme.sceneMotion,
         LocalSakuraClock provides sakuraClock,
+        LocalAbyssAtlas provides rememberAbyssAtlas(colors?.studio, theme.sceneMotion),
         LocalContentColor provides scheme.onSurface,
     ) {
         MaterialTheme(
@@ -88,9 +103,19 @@ fun KapsulaTheme(
                     extraLarge = RoundedCornerShape((material.cardRadiusDp + 4).dp))
             } ?: KapsulaShapes,
         ) {
-            content()
+            CompositionLocalProvider(
+                LocalIndication provides touch,
+                LocalRippleConfiguration provides materialRipple,
+                content = content,
+            )
         }
     }
+}
+
+private fun tactileColor(color: Color, fallback: Color): Color = when {
+    color.luminance() < .86f -> color
+    fallback.luminance() < .86f -> fallback
+    else -> Color(0xFF8D9AAB)
 }
 
 /** Enabled only for the user-selected app Neon palette. */
@@ -99,6 +124,7 @@ val LocalKapsulaCoral = staticCompositionLocalOf { false }
 val LocalDualToneTheme = staticCompositionLocalOf<ThemeColors?> { null }
 val LocalSceneMotion = staticCompositionLocalOf { SceneMotion.ECO }
 val LocalSakuraClock = staticCompositionLocalOf<State<Long>?> { null }
+val LocalTabActive = compositionLocalOf { true }
 
 @Composable
 private fun rememberSakuraClock(mode: SceneMotion): State<Long> {

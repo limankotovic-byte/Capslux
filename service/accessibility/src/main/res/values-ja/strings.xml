@@ -96,4 +96,5 @@
     <string name="symphony_count">通知：%1$d 件</string>
     <string name="store_card_open_app">アプリを開く</string>
     <string name="store_card_app_info">アプリ情報</string>
+    <string name="command_unavailable">操作できません</string>
 </resources>

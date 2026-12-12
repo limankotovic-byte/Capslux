@@ -10,7 +10,6 @@ import android.os.SystemClock
 import android.util.Log
 import dev.kapsula.island.core.common.event.HaloEventStore
 import dev.kapsula.island.core.common.event.IslandEventBus
-import dev.kapsula.island.core.common.log.KapsulaLog
 import dev.kapsula.island.core.model.IslandEvent
 import dev.kapsula.island.core.model.IslandKind
 import dev.kapsula.island.core.model.LyricLine
@@ -37,16 +36,29 @@ class MediaSource(
 
     private var controllers: List<MediaController> = emptyList()
     private var selectedSession: android.media.session.MediaSession.Token? = null
-    private var lastUri: String? = null
+    private var enabled = false
+    private var cached: MediaInfo? = null
+    private var trackId = ""
+
+    fun setEnabled(value: Boolean) {
+        if (enabled == value) return
+        enabled = value
+        if (enabled) start() else detach()
+    }
+
     private val presentation = MediaPresentation()
 
     private val sessionsListener = MediaSessionManager.OnActiveSessionsChangedListener { sessions ->
-        bind(sessions.orEmpty())
+        if (enabled) bind(sessions.orEmpty())
     }
 
     private val controllerCallback = object : MediaController.Callback() {
         override fun onMetadataChanged(metadata: MediaMetadata?) {
-            publishCurrent()
+            refresh()
+        }
+
+        override fun onExtrasChanged(extras: android.os.Bundle?) {
+            refresh()
         }
 
         override fun onPlaybackStateChanged(state: PlaybackState?) {
@@ -54,24 +66,30 @@ class MediaSource(
         }
     }
 
-    fun start() {
+    private fun start() {
         runCatching {
             val sessionManager = manager ?: return
             sessionManager.addOnActiveSessionsChangedListener(sessionsListener, listenerComponent)
             bind(sessionManager.getActiveSessions(listenerComponent).orEmpty())
-        }.onFailure { Log.w(TAG, "медиа-сессии недоступны: ${it.message}") }
+        }.onFailure { Log.w(TAG, "медиа-сессии недоступны: ${it.javaClass.simpleName}") }
     }
 
     fun stop() {
+        enabled = false
+        detach()
+        artworkLoader.shutdown()
+    }
+
+    private fun detach() {
         runCatching { manager?.removeOnActiveSessionsChangedListener(sessionsListener) }
         controllers.forEach { runCatching { it.unregisterCallback(controllerCallback) } }
         controllers = emptyList()
-        artworkLoader.shutdown()
         clear()
     }
 
     /** Перечитать текущую сессию (после изменения уведомлений). */
     fun refresh() {
+        cached = null
         publishCurrent()
     }
 
@@ -100,46 +118,40 @@ class MediaSource(
 
     private fun bind(sessions: List<MediaController>) {
         controllers.forEach { runCatching { it.unregisterCallback(controllerCallback) } }
+        cached = null
         controllers = sessions
         sessions.forEach { runCatching { it.registerCallback(controllerCallback) } }
         publishCurrent()
     }
 
     private fun publishCurrent() {
+        if (enabled) publishSelected()
+    }
+
+    private fun publishSelected() {
         val controller = currentController()
-        val metadata = controller?.metadata
-        if (controller == null || metadata == null || controller.playbackState?.state == PlaybackState.STATE_STOPPED) {
-            KapsulaLog.d(TAG, "media: сессий нет (controllers=${controllers.size})")
-            clear()
-            return
-        }
+        val playback = controller?.playbackState
+        if (controller == null || playback?.state == PlaybackState.STATE_STOPPED) return clear()
+        if (controller.sessionToken != selectedSession) cached = null
         selectedSession = controller.sessionToken
-        val playback = controller.playbackState
-        val duration = metadata.getLong(MediaMetadata.METADATA_KEY_DURATION).coerceAtLeast(0L)
-        val extrapolated = extrapolatedPosition(playback)
-        val info = MediaMetadataMapper(metadataReader(metadata))
-            .toMediaInfo(controller.packageName ?: "")
-            .copy(
-                positionMs = extrapolated.coerceIn(0L, duration),
-                playing = playback?.state == PlaybackState.STATE_PLAYING,
-                artwork = MediaArtwork.bitmapFor(artworkUriOf(metadata)),
-                lyrics = MediaLyrics.read(metadata, controller),
-            )
-        if (info.title.isEmpty()) {
-            KapsulaLog.d(TAG, "media: пустое название (${controller.packageName})")
-            clear()
-            return
-        }
-        val uri = artworkUriOf(metadata)
-        if (uri != lastUri) {
-            lastUri = uri
-            MediaArtwork.clear()
-            artworkLoader.load(uri)
-        }
-        val trackId = metadata.getString(MediaMetadata.METADATA_KEY_MEDIA_ID).orEmpty().ifBlank { info.title }
+        val base = cached ?: readTrack(controller)?.also { cached = it } ?: return clear()
+        val uri = base.artworkUri
+        artworkLoader.load(uri)
+        val info = base.copy(
+            positionMs = extrapolatedPosition(playback).coerceIn(0L, base.durationMs.coerceAtLeast(0L)),
+            playing = playback?.state == PlaybackState.STATE_PLAYING,
+        )
         val event = mediaEvent(info, playback, uri, trackId)
-        publishHalo(controller, playback, metadata, trackId, event)
+        publishHalo(controller, playback, info.durationMs, trackId, event)
         IslandEventBus.publish(event)
+    }
+
+    private fun readTrack(controller: MediaController): MediaInfo? {
+        val metadata = controller.metadata ?: return null
+        val info = MediaMetadataMapper(metadataReader(metadata)).toMediaInfo(controller.packageName)
+        trackId = metadata.getString(MediaMetadata.METADATA_KEY_MEDIA_ID).orEmpty().ifBlank { info.title }
+        if (MediaArtwork.bitmapFor(info.artworkUri) == null) MediaArtwork.clear()
+        return info.takeIf { it.title.isNotEmpty() }?.copy(lyrics = MediaLyrics.read(metadata, controller))
     }
 
     private fun extrapolatedPosition(playback: PlaybackState?): Long {
@@ -188,12 +200,12 @@ class MediaSource(
     private fun publishHalo(
         controller: MediaController,
         playback: PlaybackState?,
-        metadata: MediaMetadata,
+        durationMs: Long,
         trackId: String,
         event: IslandEvent,
     ) {
         val now = SystemClock.elapsedRealtime()
-        val duration = metadata.getLong(MediaMetadata.METADATA_KEY_DURATION).takeIf { it > 0L }
+        val duration = durationMs.takeIf { it > 0L }
         val key = "flow:media:${controller.packageName}:${controller.sessionToken.hashCode()}:$trackId:$duration"
         val started = HaloEventStore.flow.value.music?.takeIf { it.key == key }?.startedAt ?: now
         HaloEventStore.setMusic(
@@ -204,9 +216,6 @@ class MediaSource(
             ),
         )
     }
-
-    private fun artworkUriOf(metadata: MediaMetadata): String? =
-        MediaMetadataMapper(metadataReader(metadata)).toMediaInfo("").artworkUri
 
     /** `MediaMetadata` не отдаёт значения универсальным get — читаем по типу ключа. */
     private fun metadataReader(metadata: MediaMetadata): (String) -> Any? = { key ->
@@ -220,7 +229,8 @@ class MediaSource(
         presentation.clear()
         selectedSession = null
         HaloEventStore.setMusic(null)
-        lastUri = null
+        cached = null
+        artworkLoader.clear()
         MediaArtwork.clear()
         IslandEventBus.clear(MEDIA_KIND)
     }
@@ -228,7 +238,6 @@ class MediaSource(
     companion object {
         private const val TAG = "KapsulaMediaSource"
 
-        /** Core-событие острова: медиа включено всегда (05 §1, вне каталога из 32 строк). */
         val MEDIA_KIND: IslandKind = IslandKind("media")
 
     }

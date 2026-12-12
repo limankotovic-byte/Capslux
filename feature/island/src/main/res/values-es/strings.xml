@@ -404,4 +404,7 @@
     <string name="halo_guide_profile_music">La música conserva el anillo mientras suena, salvo si se fija una transferencia.</string>
     <string name="halo_guide_profile_minimal">Un evento principal; las notificaciones normales van al historial.</string>
     <string name="island_animation_phoenix_hint">Una ola de brasas revela la tarjeta desde el objetivo y la consume al cerrarse.</string>
+    <string name="power_smooth">Máxima fluidez</string>
+    <string name="power_balanced">Equilibrado</string>
+    <string name="power_saver">Ahorro de batería</string>
 </resources>

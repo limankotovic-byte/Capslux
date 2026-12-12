@@ -99,4 +99,5 @@
     <string name="symphony_count">Уведомления: %1$d</string>
     <string name="store_card_open_app">Открыть</string>
     <string name="store_card_app_info">Сведения</string>
+    <string name="command_unavailable">Действие недоступно</string>
 </resources>

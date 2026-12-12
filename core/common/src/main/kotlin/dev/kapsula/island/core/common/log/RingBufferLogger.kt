@@ -11,6 +11,7 @@ class RingBufferLogger(
     override val capacity: Int = DEFAULT_CAPACITY,
     private val clock: () -> Long = System::currentTimeMillis,
     private val sink: Sink? = null,
+    private val redact: Boolean = false,
 ) : KapsulaLogger {
     init {
         require(capacity > 0) { "Ёмкость буфера должна быть положительной, получено: $capacity" }
@@ -72,7 +73,15 @@ class RingBufferLogger(
         message: String,
         error: Throwable?,
     ) {
-        val entry = LogEntry(timestampMs = clock(), level = level, tag = tag, message = message, error = error)
+        val safe = if (error == null) level.name else error.javaClass.simpleName
+        val entry =
+            LogEntry(
+                timestampMs = clock(),
+                level = level,
+                tag = tag,
+                message = if (redact) safe else message,
+                error = if (redact) null else error,
+            )
         synchronized(this) {
             buffer[writeIndex] = entry
             writeIndex = (writeIndex + 1) % capacity

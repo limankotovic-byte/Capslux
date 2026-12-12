@@ -1,6 +1,13 @@
 # Changelog
 
-## [0.9.1] - Unreleased
+## [0.9.2] - 2026-12-12
+
+- Refined and optimized visual themes and their animations.
+- Improved interface performance and navigation between sections.
+- Added three Smart Halo power profiles and reduced background work.
+- Improved media controls, lock-screen privacy and the reliability of settings imports.
+
+## [0.9.1] - 2026-12-06
 
 First public edition of Capslux.
 

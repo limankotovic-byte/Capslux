@@ -96,4 +96,5 @@
     <string name="symphony_count">Bildirimler: %1$d</string>
     <string name="store_card_open_app">Uygulamayı aç</string>
     <string name="store_card_app_info">Uygulama bilgileri</string>
+    <string name="command_unavailable">İşlem kullanılamıyor</string>
 </resources>

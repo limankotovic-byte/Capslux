@@ -434,4 +434,7 @@
     <string name="island_position_preset_update">Update preset</string>
     <string name="island_position_preset_restore">Apply saved preset</string>
     <string name="island_position_preset_delete">Delete preset</string>
+    <string name="power_smooth">Maximum smoothness</string>
+    <string name="power_balanced">Balanced</string>
+    <string name="power_saver">Battery saver</string>
 </resources>
