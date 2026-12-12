@@ -73,20 +73,6 @@ class WinterPainter {
         moveTo(20f,-25f);quadTo(16f,-27f,16f,-31f)
         moveTo(22f,-29f);quadTo(27f,-30f,28f,-34f)
     }
-    // Four authored joint poses: reach, sweep, tuck and recovery. Each row
-    // contains three joints relative to the shoulder/hip, not a rotated rigid leg.
-    private val forePoses = arrayOf(
-        floatArrayOf(3f, 5f, 11f, 7f, 20f, 11f),
-        floatArrayOf(-2f, 7f, -5f, 12f, -10f, 17f),
-        floatArrayOf(-2f, 6f, 6f, 10f, 1f, 14f),
-        floatArrayOf(3f, 5f, 9f, 10f, 13f, 6f),
-    )
-    private val hindPoses = arrayOf(
-        floatArrayOf(6f, 5f, -3f, 10f, -16f, 15f),
-        floatArrayOf(1f, 6f, -10f, 10f, -20f, 12f),
-        floatArrayOf(7f, 6f, 1f, 11f, 12f, 14f),
-        floatArrayOf(8f, 4f, 5f, 9f, 15f, 8f),
-    )
     private val limb = Path()
     private val joints = FloatArray(8)
     private val normals = FloatArray(8)
@@ -456,19 +442,8 @@ class WinterPainter {
         ink(flightInk,255);canvas.drawPath(shape,paint)
     }
 
-    private fun flightLimb(canvas:Canvas,poses:Array<FloatArray>,x:Float,y:Float,phase:Float,far:Boolean) {
-        val cycle=(phase%4f+4f)%4f
-        val frame=cycle.toInt()
-        val t=cycle-frame
-        val a=poses[(frame+3)%4];val b=poses[frame]
-        val c=poses[(frame+1)%4];val next=poses[(frame+2)%4]
-        joints[0]=0f;joints[1]=-2f
-        for(i in 0..5) {
-            // Periodic Catmull-Rom interpolation keeps velocity continuous at pose boundaries.
-            joints[i+2]=.5f*((2f*b[i])+(-a[i]+c[i])*t+
-                (2f*a[i]-5f*b[i]+4f*c[i]-next[i])*t*t+
-                (-a[i]+3f*b[i]-3f*c[i]+next[i])*t*t*t)
-        }
+    private fun flightLimb(canvas:Canvas,front:Boolean,x:Float,y:Float,phase:Float,far:Boolean) {
+        ReindeerGait.pose(phase,front,joints)
         for(i in 0..3) {
             val before=(i-1).coerceAtLeast(0)*2
             val after=(i+1).coerceAtMost(3)*2
@@ -487,9 +462,11 @@ class WinterPainter {
                 (joints[j+1]+normals[j+1]+joints[j+3]+normals[j+3])*.5f)
         }
         val hx=joints[6];val hy=joints[7]
-        limb.quadTo(hx+normals[6],hy+normals[7],hx+2.1f,hy+1.5f)
-        limb.quadTo(hx+3.2f,hy+1.1f,hx+2.1f,hy-.9f)
-        limb.lineTo(hx-normals[6],hy-normals[7])
+        // The hoof turns with the pastern, with a small forward toe.
+        val nx=normals[6];val ny=normals[7]
+        val tipX=hx+ny*2.2f;val tipY=hy-nx*2.2f
+        limb.quadTo(tipX+nx,tipY+ny,tipX-nx*.8f,tipY-ny*.8f)
+        limb.quadTo(tipX-nx*2f,tipY-ny*2f,hx-nx,hy-ny)
         for(i in 2 downTo 1) {
             val j=i*2
             limb.quadTo(joints[j]-normals[j],joints[j+1]-normals[j+1],
@@ -504,24 +481,27 @@ class WinterPainter {
 
     private fun sleigh(canvas:Canvas,x:Float,y:Float,s:Float,time:Long) {
         val save=canvas.save();canvas.translate(x,y);canvas.scale(s,s)
+        // Leave clearance between a reaching foreleg and the next deer's backward kick.
+        val first = 58f
+        val spacing = 54f
         // One continuous harness, behind the silhouettes. Thin warm rim remains legible off the moon.
         ink(flightEdge,155,1.5f)
-        path.rewind();path.moveTo(24f,-13f);path.quadTo(40f,-8f,55f,-15f)
-        path.lineTo(102f,-19f);path.lineTo(149f,-23f)
+        path.rewind();path.moveTo(24f,-13f);path.quadTo(40f,-8f,first,-15f)
+        path.lineTo(first+spacing,-19f);path.lineTo(first+2f*spacing,-23f)
         canvas.drawPath(path,paint)
         ink(flightInk,255,.85f);canvas.drawPath(path,paint)
 
         for(i in 0..2) {
-            val phase=(time%960L).toFloat()/960f*4f+i*1.12f
-            val lift=sin(phase*1.5707963f)
+            val phase=(time%960L).toFloat()/960f*4f+i*1.38f
+            val lift=-cos(phase*1.5707963f)
             val d=canvas.save()
-            canvas.translate(55f+i*47f,-7f-i*4f+lift*1.5f)
+            canvas.translate(first+i*spacing,-7f-i*4f+lift*1.5f)
             canvas.rotate(lift*2.8f)
             // Offset near/far and fore/hind timing: a gallop, not four rigid paddles.
-            flightLimb(canvas,hindPoses,-8f,2f,phase+.46f,true)
-            flightLimb(canvas,forePoses,9f,0f,phase+1.33f,true)
-            flightLimb(canvas,hindPoses,-10f,2f,phase,false)
-            flightLimb(canvas,forePoses,10f,0f,phase+.87f,false)
+            flightLimb(canvas,false,-8f,2f,phase+.46f,true)
+            flightLimb(canvas,true,9f,0f,phase+.38f,true)
+            flightLimb(canvas,false,-10f,2f,phase,false)
+            flightLimb(canvas,true,10f,0f,phase,false)
             flightSilhouette(canvas,deer)
             ink(flightEdge,145,2.6f);canvas.drawPath(antlers,paint)
             ink(flightInk,255,1.6f);canvas.drawPath(antlers,paint)

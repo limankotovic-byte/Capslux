@@ -44,6 +44,11 @@ internal class TabSlide(
     }
 
     fun retarget(tab: Int, sign: Int, hold: Float, themed: Boolean): TabSlide {
+        // A settled page has no outgoing sheet to inherit an offset from.
+        if (from == to) {
+            val direction = if (tab > to) sign else -sign
+            return TabSlide(to, tab, direction, hold = hold, decorated = themed)
+        }
         val progress = fraction()
         val reverse = tab == from
         // A third tap must not promote a barely visible intermediate tab to full screen.
